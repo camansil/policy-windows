@@ -1,0 +1,798 @@
+{
+ "week": {
+  "id": "W11",
+  "label": "20–26 Nov",
+  "start": "2026-11-20",
+  "end": "2026-11-26"
+ },
+ "generated": "2026-11-26",
+ "protocol": "v0.4",
+ "reviewStatus": "proposed",
+ "partial": true,
+ "coveredTo": "2026-11-26",
+ "note": "Partial week (Thursday run, part 1): the sources that need transcription (talk shows, radio, podcasts, morning shows) for 20–26 Nov, coded D312–D343. Levels are carried from W10 unchanged; Friday's run adds the text sources, the completeness check, concept checks and levels, and replaces this file. Most audio and video could only be read through write-ups and episode descriptions; what a person should obtain is in requests.",
+ "levels": {
+  "T01": [
+   2,
+   1
+  ],
+  "T02": [
+   1,
+   3
+  ],
+  "T03": [
+   1,
+   1
+  ],
+  "T04": [
+   3,
+   2
+  ],
+  "T05": [
+   1,
+   2
+  ],
+  "T06": [
+   2,
+   1
+  ],
+  "T07": [
+   2,
+   3
+  ],
+  "T08": [
+   3,
+   3
+  ],
+  "T09": [
+   1,
+   2
+  ],
+  "T10": [
+   1,
+   1
+  ],
+  "T11": [
+   1,
+   2
+  ],
+  "T12": [
+   0,
+   1
+  ],
+  "T13": [
+   1,
+   2
+  ],
+  "T14": [
+   2,
+   3
+  ],
+  "T15": [
+   1,
+   1
+  ],
+  "T16": [
+   1,
+   2
+  ],
+  "T17": [
+   1,
+   2
+  ],
+  "T18": [
+   1,
+   1
+  ],
+  "T19": [
+   0,
+   1
+  ],
+  "T20": [
+   0,
+   0
+  ],
+  "T21": [
+   3,
+   3
+  ],
+  "T22": [
+   3,
+   1
+  ],
+  "T23": [
+   1,
+   0
+  ],
+  "T24": [
+   1,
+   2
+  ],
+  "T25": [
+   0,
+   2
+  ]
+ },
+ "items": [
+  {
+   "id": "D312",
+   "date": "2026-11-23",
+   "source": "CNN Chile (Tolerancia Cero)",
+   "type": "Interview",
+   "url": "https://www.cnnchile.com/lodijeronencnn/pamela-jiles-por-votos-del-pdg-a-ac-de-rabat-existen-menos-votos-afirmativos/",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Pamela Jiles (PDG deputy)",
+   "strength": 3,
+   "note": "Jiles said the PDG has fewer votes in principle for the accusation against Rabat than a week earlier and may decide at the last moment; Franco Parisi asked for a bloc vote. She said losing the accusation through PDG votes would be hard to explain to voters.",
+   "context": "Tolerancia Cero (CNN Chile), main interview, Pamela Jiles (PDG deputy), Mon 23 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D313",
+   "date": "2026-11-23",
+   "source": "CNN Chile (Tolerancia Cero)",
+   "type": "Interview",
+   "url": "https://www.cnnchile.com/lodijeronencnn/pamela-jiles-por-votos-del-pdg-a-ac-de-rabat-existen-menos-votos-afirmativos/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "actor": "Pamela Jiles (PDG deputy)",
+   "strength": 2,
+   "note": "Jiles said the Kast government has failed eight months in, citing the fuel price rise as its first failed measure, and regretted voting in general for the government's megarreforma (Plan de Reconstrucción Nacional).",
+   "context": "Tolerancia Cero (CNN Chile), main interview, Pamela Jiles (PDG deputy), Mon 23 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D314",
+   "date": "2026-11-24",
+   "source": "CNN Chile",
+   "type": "News",
+   "url": "https://www.cnnchile.com/pais/licencia-medica-de-pamela-jiles-deja-en-duda-su-participacion-en-votacion-de-la-ac-contra-ministro-rabat/",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Pamela Jiles (PDG deputy)",
+   "strength": 2,
+   "note": "A day after her Tolerancia Cero interview, Jiles filed a 14-day medical leave from 24 Nov that covers the Chamber vote on the Rabat accusation (expected 30 Nov); CNN reported Zandra Parisi (PDG) would also file one. Each absence lowers the yes count the accusation needs.",
+   "context": "CNN Chile news article, Tue 24 Nov 2026, follow-up to the Tolerancia Cero interview",
+   "quote": ""
+  },
+  {
+   "id": "D315",
+   "date": "2026-11-23",
+   "source": "CNN Chile (Tolerancia Cero)",
+   "type": "Commentary",
+   "url": "https://www.cnnchile.com/lodijeronencnn/pepe-auth-critica-manejo-politico-de-kast-no-asoma-el-estadista-que-se-requiere-en-un-contexto-tan-complejo-como-el-de-hoy/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "actor": "Pepe Auth (Tolerancia Cero panellist)",
+   "strength": 2,
+   "note": "In his Minuto de confianza Auth explained Kast's loss of support by unmet economic expectations, made worse by near-absent presidential leadership, an incohesive coalition and a 'vacío de poder'; he said Kast's optimism about 2027 has no roadmap.",
+   "context": "Tolerancia Cero (CNN Chile), closing Minuto de confianza, Pepe Auth, Mon 23 Nov 2026",
+   "quote": "No asoma el estadista que se requiere"
+  },
+  {
+   "id": "D316",
+   "date": "2026-11-23",
+   "source": "CNN Chile (Tolerancia Cero)",
+   "type": "Commentary",
+   "url": "https://www.cnnchile.com/lodijeronencnn/pepe-auth-critica-manejo-politico-de-kast-no-asoma-el-estadista-que-se-requiere-en-un-contexto-tan-complejo-como-el-de-hoy/",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Pepe Auth (Tolerancia Cero panellist)",
+   "strength": 2,
+   "note": "Auth put Kast's first-year growth 'con suerte' above 0% and unemployment near double digits, against 2.5% growth and 8.6% unemployment in Boric's last year, which Kast had called mediocre.",
+   "context": "Tolerancia Cero (CNN Chile), closing Minuto de confianza, Pepe Auth, Mon 23 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D317",
+   "date": "2026-11-23",
+   "source": "CNN Chile (Tolerancia Cero)",
+   "type": "Commentary",
+   "url": "https://www.cnnchile.com/lodijeronencnn/pepe-auth-critica-manejo-politico-de-kast-no-asoma-el-estadista-que-se-requiere-en-un-contexto-tan-complejo-como-el-de-hoy/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Pepe Auth (Tolerancia Cero panellist)",
+   "strength": 2,
+   "note": "Auth called for leaving the 'segundo piso' design, a more experienced political team to balance Hacienda and a stronger, more communicative cabinet, and questioned keeping a minister after a self-admitted 'gravísimo error': pressure for a cabinet change.",
+   "context": "Tolerancia Cero (CNN Chile), closing Minuto de confianza, Pepe Auth, Mon 23 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D318",
+   "date": "2026-11-23",
+   "source": "CNN Chile (Tolerancia Cero)",
+   "type": "Commentary",
+   "url": "https://www.cnnchile.com/lodijeronencnn/daniel-mansuy-cuestiona-a-la-oposicion-por-el-caso-firmas-esta-completamente-desorientada/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Daniel Mansuy (Tolerancia Cero panellist)",
+   "strength": 2,
+   "note": "Mansuy said Caso Firmas split the PPD and PS and left the PS Senate caucus divided between Castro's and Vodanovic's accounts; he called the opposition 'completamente desorientada', without diagnosis or alternative project.",
+   "context": "Tolerancia Cero (CNN Chile), closing Minuto de confianza, Daniel Mansuy, Mon 23 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D319",
+   "date": "2026-11-23",
+   "source": "CNN Chile (Tolerancia Cero)",
+   "type": "Commentary",
+   "url": "https://www.cnnchile.com/lodijeronencnn/daniel-mansuy-cuestiona-a-la-oposicion-por-el-caso-firmas-esta-completamente-desorientada/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "National mood",
+   "actor": "Daniel Mansuy (Tolerancia Cero panellist)",
+   "strength": 2,
+   "note": "Mansuy framed Caso Firmas as widening the distance between politics and citizens, since legislators sought a privilege ordinary citizens lack, and read the quorum change against the government as one more parliamentary trick.",
+   "context": "Tolerancia Cero (CNN Chile), closing Minuto de confianza, Daniel Mansuy, Mon 23 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D320",
+   "date": "2026-11-23",
+   "source": "CNN Chile (Tolerancia Cero)",
+   "type": "Commentary",
+   "url": "https://www.cnnchile.com/lodijeronencnn/rocio-montes-y-el-caso-firmas-que-habria-opinado-allende-de-lo-que-ocurre-hoy-en-su-partido/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "National mood",
+   "actor": "Rocío Montes (Tolerancia Cero panellist)",
+   "strength": 2,
+   "note": "Montes said the unauthorised use of two senators' signatures, aimed at the Budget vote and quorums, deepens distrust of Congress and shows how lost the left is; she said it also pushed the Rabat case out of the conversation.",
+   "context": "Tolerancia Cero (CNN Chile), closing Minuto de confianza, Rocío Montes, Mon 23 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D321",
+   "date": "2026-11-23",
+   "source": "CNN Chile (Tolerancia Cero)",
+   "type": "Commentary",
+   "url": "https://www.cnnchile.com/lodijeronencnn/monica-rincon-por-intento-de-limitar-acceso-a-terapias-hormonales-es-discriminatorio-que-solo-quienes-tengan-dinero-puedan-acceder/",
+   "topic": "T25",
+   "stream": "Problem",
+   "concept": "Frame consensus",
+   "actor": "Mónica Rincón (Tolerancia Cero panellist)",
+   "strength": 2,
+   "note": "Rincón opposed restricting hormone therapy for trans minors through the Budget Law, which funds policies rather than creating them; the matter belongs in the Gender Identity Law, and a restriction would leave access only to those who can pay. She cited a 2016 Minsal circular (from age 16, with parental consent).",
+   "context": "Tolerancia Cero (CNN Chile), closing Minuto de confianza, Mónica Rincón, Mon 23 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D322",
+   "date": "2026-11-22",
+   "source": "Mesa Central (Canal 13)",
+   "type": "Interview",
+   "url": "https://www.t13.cl/noticia/politica/senador-ossandon-rn-cuestiona-liderazgo-kast-le-ha-costado-sintonizar-problemas-22-11-2026",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Manuel José Ossandón (RN senator, governing coalition)",
+   "strength": 2,
+   "note": "A coalition senator criticised Kast's leadership: the government struggles to connect with people's problems, Kast should demand results from ministers, and as President he would change the cabinet, though the main problem is strategy. The write-up cites Criteria at 23% approval (up from 18%) and 68% disapproval.",
+   "context": "Mesa Central (Canal 13), interview, Sen. Manuel José Ossandón (RN), Sun 22 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D323",
+   "date": "2026-11-22",
+   "source": "Mesa Central (Canal 13)",
+   "type": "Interview",
+   "url": "https://www.t13.cl/noticia/politica/yo-creo-quiroz-se-le-agoto-linea-credito-ossandon-cuestiona-estrategia-del-mini-22-11-2026",
+   "topic": "T22",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Manuel José Ossandón (RN senator)",
+   "strength": 2,
+   "note": "Ossandón said Finance Minister Quiroz has used up his political credit after the austerity measures and must turn to a social focus, criticising the government for repeating 2027 as the recovery horizon while unemployment stays high.",
+   "context": "Mesa Central (Canal 13), interview, Sen. Ossandón (RN), Sun 22 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D324",
+   "date": "2026-11-22",
+   "source": "Mesa Central (Canal 13)",
+   "type": "Interview",
+   "url": "https://www.t13.cl/noticia/politica/yo-creo-quiroz-se-le-agoto-linea-credito-ossandon-cuestiona-estrategia-del-mini-22-11-2026",
+   "topic": "T21",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Manuel José Ossandón (RN senator)",
+   "strength": 2,
+   "note": "Ossandón called the fuel price rise an 'error inmenso' that should have been gradual, said the minister was dogmatic and ended up paying out over a strike (his estimate US$800–900m for truckers), and said colectivo taxis and school transport got no similar relief.",
+   "context": "Mesa Central (Canal 13), interview, Sen. Ossandón (RN), Sun 22 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D325",
+   "date": "2026-11-22",
+   "source": "Mesa Central (Canal 13)",
+   "type": "Interview",
+   "url": "https://www.t13.cl/noticia/politica/senador-ossandon-rn-cuestiona-liderazgo-kast-le-ha-costado-sintonizar-problemas-22-11-2026",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Manuel José Ossandón (RN senator)",
+   "strength": 2,
+   "note": "Ossandón said that as President he would have removed Justice Minister Rabat 'the first minute', on grounds of public sensitivity rather than legality: a coalition senator breaking with Kast's backing of the minister.",
+   "context": "Mesa Central (Canal 13), interview, Sen. Ossandón (RN), Sun 22 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D326",
+   "date": "2026-11-22",
+   "source": "Mesa Central (Canal 13)",
+   "type": "Interview",
+   "url": "https://www.t13.cl/noticia/politica/raul-soto-emplaza-al-pdg-por-acusacion-contra-rabat-tiene-decidir-si-se-va-pone-22-11-2026",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Raúl Soto (PPD deputy and party president)",
+   "strength": 3,
+   "note": "Soto said the vote on the accusation against Rabat is practically tied and depends on Parisi and the PDG; he called the three chapters robust and the defence fragile. The review committee was due to meet Mon 23 Nov.",
+   "context": "Mesa Central (Canal 13), interview, Dep. Raúl Soto (PPD), Sun 22 Nov 2026",
+   "quote": "El PDG tiene que decidir si se va a poner del lado de las víctimas"
+  },
+  {
+   "id": "D327",
+   "date": "2026-11-22",
+   "source": "Mesa Central (Canal 13)",
+   "type": "Interview",
+   "url": "https://www.t13.cl/noticia/politica/diputado-soto-ppd-por-caso-firmas-esta-no-una-practica-habitual-22-11-2026",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Raúl Soto (PPD president)",
+   "strength": 2,
+   "note": "Soto called the use of Sen. Ximena Órdenes's signature, allegedly without consent, to withdraw her constitutional leave during the Asia tour 'de la máxima gravedad', backed Órdenes and said Congress should cooperate with the prosecutor (Caso Firmas).",
+   "context": "Mesa Central (Canal 13), interview, Dep. Raúl Soto (PPD), Sun 22 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D328",
+   "date": "2026-11-22",
+   "source": "Mesa Central (Canal 13)",
+   "type": "Interview",
+   "url": "https://www.t13.cl/noticia/politica/senador-ossandon-sobre-caso-firmas-venga-senador-decir-esto-recurrente-no-asi-22-11-2026",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Manuel José Ossandón (RN senator, former Senate president)",
+   "strength": 1,
+   "note": "Ossandón rejected the claim that signing for colleagues is routine, said the leave withdrawal altered quorums during the Budget 2027 debate and asked the Senate board to hand over all records (Caso Firmas).",
+   "context": "Mesa Central (Canal 13), interview, Sen. Ossandón (RN), Sun 22 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D329",
+   "date": "2026-11-22",
+   "source": "Estado Nacional (TVN)",
+   "type": "Interview",
+   "url": "https://www.24horas.cl/programas/estado-nacional/reformulacion-arzola-explica-futuro-yo-elijo-mi-pc",
+   "topic": "T14",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "actor": "María Paz Arzola (Minister of Education)",
+   "strength": 2,
+   "note": "Arzola explained the U-turn on Yo Elijo Mi PC: funding partly restored after Congress pushed back (El Mostrador: CLP 35bn agreed in the Senate), teacher training in 2027 and a redesign for 2028. She said the original cut sought spending with more educational effect, not savings.",
+   "context": "Estado Nacional (TVN), interview, Min. María Paz Arzola, Sun 22 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D330",
+   "date": "2026-11-22",
+   "source": "Estado Nacional (TVN)",
+   "type": "Interview",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/11/22/ministra-arzola-confirma-recorte-de-personal-en-educacion-publica-y-reformulacion-de-yo-elijo-mi-pc/",
+   "topic": "T14",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "María Paz Arzola (Minister of Education)",
+   "strength": 2,
+   "note": "Arzola confirmed a cut to maximum staffing in public education (SLEP) through voluntary retirement, with about 4,000 retirement bonuses, blaming SLEP finances on hiring before the transfer from municipalities; she defended the law allowing transfers to be postponed.",
+   "context": "Estado Nacional (TVN), interview, Min. Arzola, Sun 22 Nov 2026 (El Mostrador write-up)",
+   "quote": ""
+  },
+  {
+   "id": "D331",
+   "date": "2026-11-22",
+   "source": "Estado Nacional (TVN)",
+   "type": "Interview",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/22/arzola-y-marcha-nacional-del-colegio-de-profesores-no-podemos-darnos-el-lujo-de-perder-clases.shtml",
+   "topic": "T14",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "actor": "María Paz Arzola (Minister of Education); Colegio de Profesores",
+   "strength": 2,
+   "note": "Ahead of the Colegio de Profesores' national mobilisation against the education cuts on Tue 24 Nov, Arzola accepted the right to protest but warned against lost classes, and answered union president Mario Aguilar's criticism.",
+   "context": "Estado Nacional (TVN), interview, Min. Arzola, Sun 22 Nov 2026 (BioBioChile write-up)",
+   "quote": ""
+  },
+  {
+   "id": "D332",
+   "date": "2026-11-22",
+   "source": "Estado Nacional (TVN)",
+   "type": "Interview",
+   "url": "https://www.24horas.cl/programas/estado-nacional/gael-yeomans-caso-firmas",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Gael Yeomans (Frente Amplio deputy and party president)",
+   "strength": 1,
+   "note": "Yeomans spoke on Caso Firmas while the judicial investigation is open; only the headline line (responsibilities are personal) is available.",
+   "context": "Estado Nacional (TVN), interview, Gael Yeomans (FA), Sun 22 Nov 2026",
+   "quote": "Las responsabilidades son personales"
+  },
+  {
+   "id": "D333",
+   "date": "2026-11-20",
+   "source": "Los Columnistas de Mesa Central (Tele13 Radio podcast)",
+   "type": "Podcast",
+   "url": "https://playpodcasts.com/podcasts/los-columnistas-de-mesa-central/ministerio-de-ciencia-las-reiteradas-diferencias-con-la-ministra-lincolao-bc386be488",
+   "topic": "T24",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Columnists of Mesa Central (not named)",
+   "strength": 1,
+   "note": "Episode on the repeated disagreements with Science Minister Lincolao after Undersecretary Rossi's resignation. Coded from the title only; audio not transcribed.",
+   "context": "Los Columnistas de Mesa Central (Tele13 Radio), Fri 20 Nov 2026, 'Ministerio de Ciencia: las reiteradas diferencias con la ministra Lincolao'",
+   "quote": ""
+  },
+  {
+   "id": "D334",
+   "date": "2026-11-23",
+   "source": "Los Columnistas de Mesa Central (Tele13 Radio podcast)",
+   "type": "Podcast",
+   "url": "https://playpodcasts.com/podcasts/los-columnistas-de-mesa-central/economia-chilena-como-debe-el-gobierno-enfrentar-la-desaceleracion-d599bfbdb7",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Salience",
+   "actor": "Columnists of Mesa Central (not named)",
+   "strength": 1,
+   "note": "Episode on how the government should respond to the economic slowdown. Coded from the title only.",
+   "context": "Los Columnistas de Mesa Central (Tele13 Radio), Mon 23 Nov 2026, 'Economía chilena: ¿cómo debe el Gobierno enfrentar la desaceleración?'",
+   "quote": ""
+  },
+  {
+   "id": "D335",
+   "date": "2026-11-24",
+   "source": "Los Columnistas de Mesa Central (Tele13 Radio podcast)",
+   "type": "Podcast",
+   "url": "https://playpodcasts.com/podcasts/los-columnistas-de-mesa-central/caso-firmas-quien-es-responsable-de-las-firmas-falsas-3fa873a8cb",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Columnists of Mesa Central (not named)",
+   "strength": 1,
+   "note": "Two consecutive episodes (24 and 25 Nov) on Caso Firmas: who is responsible for the false signatures, and the consequences for the PS and the opposition. Coded from the titles only.",
+   "context": "Los Columnistas de Mesa Central (Tele13 Radio), Tue 24 and Wed 25 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D336",
+   "date": "2026-11-23",
+   "source": "Animales Políticos (podcast)",
+   "type": "Podcast",
+   "url": "https://podcasts.apple.com/cl/podcast/ep-38-kast-d%C3%B3nde-est%C3%A1-mi-gente-animales-pol%C3%ADticos-segunda/id1831788874?i=1000803683383",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "actor": "Juan Pablo Lavín (Panel Ciudadano UDD); hosts Daniel Matamala and Cristóbal Bellolio",
+   "strength": 1,
+   "note": "Main segment of Ep. 38 'Kast: ¿dónde está mi gente?' profiles the about 20% who still back the government and the Kast voters who left over eight months, with Panel Ciudadano data. Known from the episode description only; the figures need the audio.",
+   "context": "Animales Políticos Ep. 38, interview with Lavín, Mon 23 Nov 2026 (description only)",
+   "quote": ""
+  },
+  {
+   "id": "D337",
+   "date": "2026-11-23",
+   "source": "Animales Políticos (podcast)",
+   "type": "Podcast",
+   "url": "https://poderato.com/shows/animales-pol-ticos/ep-38-kast-d-nde-est-mi-gente-animales-pol-ticos-segunda-temporada",
+   "topic": "T25",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Daniel Matamala and Cristóbal Bellolio (hosts)",
+   "strength": 1,
+   "note": "A listed segment covers the debate inside the ruling coalition over therapies for trans minors; another covers recurring disagreements in the cabinet and the PS dispute over Caso Firmas. Description only.",
+   "context": "Animales Políticos Ep. 38, hosts' segments, Mon 23 Nov 2026 (description only)",
+   "quote": ""
+  },
+  {
+   "id": "D338",
+   "date": "2026-11-20",
+   "source": "Radio Duna (Hablemos en Off)",
+   "type": "Interview",
+   "url": "https://poderato.com/shows/hablemos-en-off/javier-couso-y-los-detalles-de-la-acusaci-n-constitucional-contra-el-ministro-rabat",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Javier Couso (constitutional lawyer, UDP)",
+   "strength": 1,
+   "note": "Guest interview devoted to the accusation against Rabat and the sentence reductions; the hosts' analysis also covered the Science ministry crisis and the possible forgery of signatures in the Senate. Description only.",
+   "context": "Hablemos en Off (Radio Duna), Matías del Río and Mónica Pérez with Javier Couso, Fri 20 Nov 2026 (description only)",
+   "quote": ""
+  },
+  {
+   "id": "D339",
+   "date": "2026-11-23",
+   "source": "Radio Duna (Hablemos en Off)",
+   "type": "Interview",
+   "url": "https://poderato.com/shows/hablemos-en-off/juan-ignacio-pi-a-aborda-la-defensa-del-ministro-de-justicia-ante-la-acusaci-n-constitucional-y-sebasti-n-izquierdo-analiza-la-situaci-n-de-la-miner-a",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Juan Ignacio Piña (Rabat's defence counsel)",
+   "strength": 1,
+   "note": "Rabat's defence lawyer interviewed on the accusation and his defence; a second interview with Sebastián Izquierdo (CEP) covered mining as a drag on the economy (T22). Description only.",
+   "context": "Hablemos en Off (Radio Duna), interviews with Piña and Izquierdo, Mon 23 Nov 2026 (description only)",
+   "quote": ""
+  },
+  {
+   "id": "D340",
+   "date": "2026-11-24",
+   "source": "Radio Duna (Hablemos en Off)",
+   "type": "Interview",
+   "url": "https://poderato.com/shows/hablemos-en-off/el-vicepresidente-nacional-del-partido-socialista-y-las-responsabilidades-pol-ticas-por-el-caso-firmas-en-el-senado",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Arturo Barrios (PS national vice-president)",
+   "strength": 1,
+   "note": "The PS vice-president was asked about political responsibility for Caso Firmas in the Senate. Description only.",
+   "context": "Hablemos en Off (Radio Duna), interview with Arturo Barrios, Tue 24 Nov 2026 (description only)",
+   "quote": ""
+  },
+  {
+   "id": "D341",
+   "date": "2026-11-26",
+   "source": "Radio Duna (Hablemos en Off)",
+   "type": "Interview",
+   "url": "https://poderato.com/shows/hablemos-en-off/andrea-repetto-y-c-mo-impactar-sala-cuna-universal-en-el-mercado-laboral",
+   "topic": "T07",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Andrea Repetto (economist); Luciano Cruz-Coke (Evópoli senator, 25 Nov)",
+   "strength": 2,
+   "note": "The hosts' 26 Nov analysis refers to the approval of Sala Cuna Universal, followed by Repetto on its implementation and labour-market effects; on 25 Nov Sen. Cruz-Coke discussed the bill's future and the government's relations with its coalition. Description and title only: Friday's run must confirm the vote and its date.",
+   "context": "Hablemos en Off (Radio Duna), Wed 25 Nov (Cruz-Coke, title only) and Thu 26 Nov 2026 (Repetto, description)",
+   "quote": ""
+  },
+  {
+   "id": "D342",
+   "date": "2026-11-23",
+   "source": "Chilevisión (Contigo en la Mañana)",
+   "type": "News",
+   "url": "https://www.chilevision.cl/programas/contigo-en-la-manana/venden-drogas-vecinos-acusan-intencionalidad-de-incendio-que-afecto-6-casas-en-independencia/",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Residents of calle Barnechea, Independencia",
+   "strength": 1,
+   "note": "Both morning shows opened 23 Nov with a fire that hit six homes in Independencia; neighbours said the squatted house where it began was used for drug dealing and that authorities ignored repeated complaints (also TVN's Buenos Días a Todos).",
+   "context": "Contigo en la Mañana (CHV) and Buenos Días a Todos (TVN), neighbour testimonies, Mon 23 Nov 2026",
+   "quote": ""
+  },
+  {
+   "id": "D343",
+   "date": "2026-11-26",
+   "source": "EL PAÍS / Radio ADN (De esto se habla)",
+   "type": "Interview",
+   "url": "https://enfoquedigital.cl/diplomacia-chilena-en-asia-expertos-analizan-el-equilibrio-entre-china-y-ee-uu/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Fernando Reyes Matta (former ambassador to China)",
+   "strength": 1,
+   "note": "In an episode on Kast's Asia tour, Reyes Matta argued copper and lithium give Chile leverage with Beijing while it balances China and the United States. Secondary coverage only; air date unconfirmed.",
+   "context": "De esto se habla (EL PAÍS and Radio ADN), guest interview, reported Thu 26 Nov 2026",
+   "quote": ""
+  }
+ ],
+ "frame": [
+  {
+   "theme": "Caso Firmas: a split opposition and distrust of Congress",
+   "sources": [
+    "Tolerancia Cero 23 Nov (Mansuy, Montes)",
+    "Mesa Central 22 Nov (Soto, Ossandón)",
+    "Estado Nacional 22 Nov (Yeomans)",
+    "Los Columnistas de Mesa Central 24–25 Nov",
+    "Hablemos en Off 20, 23, 24 Nov",
+    "Animales Políticos 23 Nov"
+   ],
+   "said": "The use of senators' signatures without consent to withdraw constitutional leave during the Asia tour, which changed Budget quorums, was the week's most discussed political story. Panellists read it as an opposition without a project, a PS–PPD split and a further loss of trust in Congress.",
+   "use": "Coded: Cross-cutting coalition or vote and national mood (D318, D319, D320, D322 in part, D327, D328, D332, D335, D340). Friday decides whether Caso Firmas needs its own topic."
+  },
+  {
+   "theme": "Kast's lost support and a leadership vacuum; pressure for a cabinet change",
+   "sources": [
+    "Tolerancia Cero 23 Nov (Auth; Jiles interview)",
+    "Mesa Central 22 Nov (Ossandón)",
+    "Animales Políticos 23 Nov (Lavín)"
+   ],
+   "said": "Auth spoke of a 'vacío de poder' and no statesman in sight; Ossandón, from the coalition, said he would change the cabinet; Jiles said the government has failed. Coverage cites Criteria at 23% (up from 18%).",
+   "use": "Coded: Cross-cutting approval and events within government (D313, D315, D317, D322, D336). Criteria's new figure to be confirmed and added to approval on Friday."
+  },
+  {
+   "theme": "Rabat accusation: the PDG decides, and its votes are slipping",
+   "sources": [
+    "Mesa Central 22 Nov (Soto)",
+    "Tolerancia Cero 23 Nov (Jiles)",
+    "CNN Chile 24 Nov (Jiles's medical leave)",
+    "Hablemos en Off 20 and 23 Nov (Couso; Piña, Rabat's defence)"
+   ],
+   "said": "Soto called the vote practically tied and in the PDG's hands; Jiles said PDG yes votes had fallen, then filed a medical leave covering the vote expected 30 Nov. Ossandón (RN) said he would have removed Rabat at once.",
+   "use": "Coded under T04 politics, coalition or vote (D312, D314, D325, D326, D338, D339)."
+  },
+  {
+   "theme": "Austerity has run out of credit: Quiroz, the fuel rise and the recession",
+   "sources": [
+    "Mesa Central 22 Nov (Ossandón)",
+    "Tolerancia Cero 23 Nov (Auth)",
+    "Los Columnistas de Mesa Central 23 Nov",
+    "Hablemos en Off 23 Nov (Izquierdo, mining)"
+   ],
+   "said": "A coalition senator said the Finance Minister has exhausted his political credit and called the fuel rise an immense error; Auth set near-zero growth and near double-digit unemployment against the government's promises.",
+   "use": "Coded under T22 (D316 indicator change, D323 events within government, D334 salience) and T21 problem feedback (D324)."
+  },
+  {
+   "theme": "Education cuts and the teachers' mobilisation",
+   "sources": [
+    "Estado Nacional 22 Nov (Minister Arzola)"
+   ],
+   "said": "The minister defended reformulating Yo Elijo Mi PC and cutting SLEP staffing through voluntary retirement, and warned against lost classes before the Colegio de Profesores' national march of 24 Nov.",
+   "use": "Coded under T14 politics (D329, D330, D331). Friday checks the 24 Nov march in written sources."
+  },
+  {
+   "theme": "Gender-affirming care for minors restricted through the Budget",
+   "sources": [
+    "Tolerancia Cero 23 Nov (Rincón)",
+    "Animales Políticos 23 Nov"
+   ],
+   "said": "Rincón argued a Budget Law glosa is the wrong vehicle and that a restriction discriminates by income; Animales Políticos covered the dispute inside the ruling coalition.",
+   "use": "Coded under T25 (D321 frame consensus, D337 coalition or vote)."
+  },
+  {
+   "theme": "Science ministry after Rossi",
+   "sources": [
+    "Los Columnistas de Mesa Central 20 Nov",
+    "Hablemos en Off 20 Nov"
+   ],
+   "said": "Two programmes returned to the disagreements with Minister Lincolao after the undersecretary's resignation. No replacement was named in the material read.",
+   "use": "Coded under T24 politics, events within government (D333). Lead 1 (Rossi's replacement, Senate science line) left for Friday's text sources."
+  },
+  {
+   "theme": "Sala Cuna Universal approved?",
+   "sources": [
+    "Hablemos en Off 25 Nov (Cruz-Coke) and 26 Nov (Repetto)"
+   ],
+   "said": "Duna's 26 Nov description refers to the approval of Sala Cuna Universal and discusses its labour-market effects.",
+   "use": "Coded under T07 politics (D341, description only). Friday must confirm the vote in written sources."
+  },
+  {
+   "theme": "Morning TV: heat, mourning and local crime",
+   "sources": [
+    "Buenos Días a Todos (TVN) 20–26 Nov",
+    "Contigo en la Mañana (CHV) 20–26 Nov"
+   ],
+   "said": "Neither morning show interviewed a minister or legislator this week. Rundowns were led by the heat wave, Delfina Guzmán's death and funeral (Kast and Bachelet present), the Independencia fire, Barrio Meiggs street trade and a threat of cyberattacks on banks.",
+   "use": "Independencia fire coded under T01 feedback (D342). Heat wave, Barrio Meiggs street trade and the banking cyber threat set aside for Friday's discovery net; the funeral set aside (no policy content)."
+  },
+  {
+   "theme": "Asia tour and the China–US balance",
+   "sources": [
+    "De esto se habla, reported 26 Nov (Reyes Matta)"
+   ],
+   "said": "A former ambassador to China argued copper and lithium give Chile leverage while it balances China and the United States.",
+   "use": "Coded: Cross-cutting government intention (D343, secondary coverage)."
+  }
+ ],
+ "coverage": {
+  "CL-T02": {
+   "scanned": 6,
+   "note": "Tolerancia Cero, Mon 23 Nov: four closing Minutos de confianza read in full on cnnchile.com/lodijeronencnn (Mansuy, Montes, Auth, Rincón); the Pamela Jiles interview through CNN's write-up, plus the 24 Nov follow-up on her medical leave. No minute from Joignant or Sepúlveda published for 23 Nov. The opening review of the week and the full YouTube video were not found or could not be opened. Listed in requests."
+  },
+  "CL-T01": {
+   "scanned": 3,
+   "note": "Estado Nacional, Sun 22 Nov: 24horas.cl episode page, the Arzola interview (24horas, El Mostrador, BioBioChile write-ups) and the Yeomans clip (headline only). Panel review and closing commentary not read: YouTube (watch?v=eSbY2kw5AwI) rate-limited. Estado Nacional Prime of 19 Nov is W10 background."
+  },
+  "CL-T03": {
+   "scanned": 6,
+   "note": "Mesa Central, Sun 22 Nov: t13.cl episode page and five write-ups of the Ossandón (RN) and Soto (PPD) interviews, plus La Tercera and El Mostrador coverage. Panel review and editorial closing not read (YouTube blocked); tele13radio.cl weekday pages load no content."
+  },
+  "CL-T05": {
+   "scanned": 1,
+   "note": "De esto se habla: one episode found through secondary coverage (enfoquedigital, 26 Nov; Fernando Reyes Matta on the Asia tour). Not watched; YouTube and elpais.com links not found."
+  },
+  "CL-P02": {
+   "scanned": 1,
+   "note": "Animales Políticos Ep. 38 'Kast: ¿dónde está mi gente?' (23 Nov, guest Juan Pablo Lavín): description and segment list read on poderato, Apple Podcasts and panelciudadano.cl. Audio and video not reachable (YouTube error, RSS blocked); no transcript."
+  },
+  "CL-P04": {
+   "scanned": 0,
+   "note": "Los Columnistas de Mesa Central: four episodes listed through a feed mirror (20, 23, 24, 25 Nov), titles only; no descriptions, columnist names or transcripts; poderato blocked. Coded from titles at strength 1. Listed in requests."
+  },
+  "CL-P06": {
+   "scanned": 0,
+   "note": "Conversaciones sin Pauta: no episode dated 20–26 Nov; pauta.cl lists 12 Nov (David Gallagher) as the latest."
+  },
+  "CL-N11": {
+   "scanned": 0,
+   "note": "Radio Teletrece original podcasts: tele13radio.cl/category/podcast-originales and the Spotify show page were blocked; no episode identified. Listed in requests."
+  },
+  "CL-N13": {
+   "scanned": 5,
+   "note": "Radio Duna, Hablemos en Off: descriptions of 20 Nov (Couso), 23 Nov (Piña, Izquierdo), 24 Nov (Barrios) and 26 Nov (Repetto) read on poderato; 25 Nov (Cruz-Coke) known from its title only. Audio not transcribed; no written coverage of what guests said. First week read after two weeks unread."
+  },
+  "CL-N19": {
+   "scanned": 7,
+   "note": "Buenos Días a Todos (name current; TVN): episode pages for 20, 23, 24, 25 and 26 Nov (descriptions only) and two segment pages. No minister or legislator interview found. Rundowns: Independencia fire, a small plane crash in Peñalolén, threats of cyberattacks on banks, Delfina Guzmán, forest-fire prevention, the 25 Nov campaign against violence towards women."
+  },
+  "CL-N21": {
+   "scanned": 4,
+   "note": "Contigo en la Mañana (name current; CHV): about 30 programme headlines for 20–26 Nov and three segment articles (Barrio Meiggs, Independencia fire). No minister or legislator interview found. Heat wave the most covered subject; two Hospital El Carmen articles blocked (listed in requests)."
+  },
+  "CL-E02": {
+   "scanned": 0,
+   "note": "No ICARE event with speeches 20–26 Nov found. ENADE 2026 was held on 28 Oct (background). A sponsored La Tercera piece on ICARE's Congreso AMPLIFICAR (24 Nov) could not be opened."
+  }
+ },
+ "requests": [
+  {
+   "source": "CL-T02",
+   "item": "Tolerancia Cero, Mon 23 Nov 2026, full episode on CNN Chile's YouTube (link not found; Jiles interview embed: https://www.youtube.com/embed/JKzPWJ8tV-s)",
+   "need": "The link to the full video and a transcript or notes of the opening review of the week; confirm whether Joignant or Sepúlveda gave a Minuto de confianza (none published)."
+  },
+  {
+   "source": "CL-T01",
+   "item": "Estado Nacional, Sun 22 Nov 2026, https://www.youtube.com/watch?v=eSbY2kw5AwI (also https://www.24horas.cl/programas/estado-nacional/estado-nacional-domingo-22-noviembre-2026-)",
+   "need": "Panel names and a transcript or notes of the review of the week and the closing commentary; the full Yeomans segment."
+  },
+  {
+   "source": "CL-T03",
+   "item": "Mesa Central, Sun 22 Nov 2026, https://www.t13.cl/videos/politica/mesa-central-capitulo-22-noviembre-2026-22-11-2026",
+   "need": "Panellists' names and a transcript of the review of the week and the editorial closing (only the Ossandón and Soto interviews were read)."
+  },
+  {
+   "source": "CL-P02",
+   "item": "Animales Políticos Ep. 38, 23 Nov 2026, https://www.youtube.com/watch?v=Qb55HR0hHMc",
+   "need": "Transcript or captions: Lavín's figures on the 20% core and on Kast voters who left, and the hosts' segments on trans-minors therapies, cabinet disagreements and Caso Firmas."
+  },
+  {
+   "source": "CL-P04",
+   "item": "Los Columnistas de Mesa Central, 20, 23, 24 and 25 Nov 2026 (https://poderato.com/shows/los-columnistas-de-mesa-central)",
+   "need": "Columnists' names and main arguments of each episode (audio or transcript); check for a 26 Nov episode."
+  },
+  {
+   "source": "CL-N11",
+   "item": "Radio Teletrece original podcasts, https://tele13radio.cl/category/podcast-originales and https://open.spotify.com/show/1THuP9nJ6tSAQBbXbpfqvz",
+   "need": "List of episodes published 20–26 Nov with titles and guests; both pages blocked this run."
+  },
+  {
+   "source": "CL-N13",
+   "item": "Hablemos en Off (Radio Duna), 25 Nov (Cruz-Coke, https://poderato.com/shows/hablemos-en-off/senador-cruz-coke-el-futuro-del-proyecto-de-sala-cuna-universal-y-la-relaci-n-del-gobierno-con-el-oficialismo) and 26 Nov (Repetto, https://poderato.com/shows/hablemos-en-off/andrea-repetto-y-c-mo-impactar-sala-cuna-universal-en-el-mercado-laboral)",
+   "need": "Audio or transcript; above all, confirm what vote on Sala Cuna Universal the hosts refer to and its date."
+  },
+  {
+   "source": "CL-T05",
+   "item": "De esto se habla with Fernando Reyes Matta (reported 26 Nov), and any other episode 20–26 Nov",
+   "need": "YouTube or elpais.com link and air date; chapter list for any domestic-policy content."
+  },
+  {
+   "source": "CL-N21",
+   "item": "Contigo en la Mañana, 23 Nov, Hospital El Carmen segments, https://www.chilevision.cl/programas/contigo-en-la-manana/negligencia-en-hospital-el-carmen-medico-que-habria-amputado-dedo-por-error-a-hombre-no-presento-respaldos-clinicos/",
+   "need": "Text of the segments (blocked): any reference to the public health system or a Minsal response."
+  },
+  {
+   "source": "CL-T02",
+   "item": "Criteria director Cristián Valdivieso on Tolerancia Cero (approval 23%), https://www.cnnchile.com/lodijeronencnn/director-de-criteria-y-los-factores-detras-de-la-caida-del-presidente-kast-en-las-encuestas-el-gobierno-ha-manejado-mal-las-expectativas/",
+   "need": "Air date (the page is undated); if within 20–26 Nov it will be coded on Friday with the Criteria poll."
+  }
+ ]
+}
