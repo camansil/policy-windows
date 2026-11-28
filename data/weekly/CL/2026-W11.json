@@ -5,36 +5,36 @@
   "start": "2026-11-20",
   "end": "2026-11-26"
  },
- "generated": "2026-11-26",
+ "generated": "2026-11-27",
  "protocol": "v0.4",
  "reviewStatus": "proposed",
- "partial": true,
+ "partial": false,
  "coveredTo": "2026-11-26",
- "note": "Partial week (Thursday run, part 1): the sources that need transcription (talk shows, radio, podcasts, morning shows) for 20–26 Nov, coded D312–D343. Levels are carried from W10 unchanged; Friday's run adds the text sources, the completeness check, concept checks and levels, and replaces this file. Most audio and video could only be read through write-ups and episode descriptions; what a person should obtain is in requests.",
+ "note": "Full week 20–26 Nov, completed on Fri 27 Nov from the Thursday partial file (items D312–D343 kept, ids unchanged). The Friday run added the text sources, polls, data, Congress and executive sources and the remaining audio and video (D344–D459), the completeness check, concept checks and levels. Three windows closed with decisions taken on 25 Nov: the 2027 Budget (T08), the Education budget (T14) and Sala Cuna Universal (T07). The Rabat accusation window (T04) starts closing as the vote count turned against it before the 30 Nov floor vote; the employment window (T06) reopens on the executive's 100-day jobs push. New topic T26 (medical-leave reform). The carry rule was applied to eleven dormant topic streams. No reviewer decisions, week notes or source notes were found for W11, and W10 was already reviewed, so step 0 changed no earlier file. Events dated 27 Nov (INE unemployment 10.0%, the committee's 3–2 report on Rabat, the 4.6% public-sector pay deal) belong to W12.",
  "levels": {
   "T01": [
    2,
-   1
+   0
   ],
   "T02": [
    1,
-   3
+   2
   ],
   "T03": [
-   1,
-   1
+   0,
+   2
   ],
   "T04": [
    3,
-   2
+   1
   ],
   "T05": [
    1,
-   2
+   1
   ],
   "T06": [
    2,
-   1
+   2
   ],
   "T07": [
    2,
@@ -49,52 +49,52 @@
    2
   ],
   "T10": [
-   1,
-   1
+   0,
+   0
   ],
   "T11": [
-   1,
-   2
-  ],
-  "T12": [
    0,
    1
   ],
+  "T12": [
+   0,
+   0
+  ],
   "T13": [
    1,
-   2
+   1
   ],
   "T14": [
-   2,
+   3,
    3
   ],
   "T15": [
-   1,
+   0,
    1
   ],
   "T16": [
    1,
-   2
+   1
   ],
   "T17": [
-   1,
+   0,
    2
   ],
   "T18": [
-   1,
+   2,
    1
   ],
   "T19": [
    0,
-   1
+   2
   ],
   "T20": [
    0,
    0
   ],
   "T21": [
-   3,
-   3
+   1,
+   2
   ],
   "T22": [
    3,
@@ -109,8 +109,12 @@
    2
   ],
   "T25": [
-   0,
+   1,
    2
+  ],
+  "T26": [
+   2,
+   1
   ]
  },
  "items": [
@@ -337,7 +341,7 @@
    "strength": 3,
    "note": "Soto said the vote on the accusation against Rabat is practically tied and depends on Parisi and the PDG; he called the three chapters robust and the defence fragile. The review committee was due to meet Mon 23 Nov.",
    "context": "Mesa Central (Canal 13), interview, Dep. Raúl Soto (PPD), Sun 22 Nov 2026",
-   "quote": "El PDG tiene que decidir si se va a poner del lado de las víctimas"
+   "quote": "la votación está prácticamente empatada"
   },
   {
    "id": "D327",
@@ -438,9 +442,9 @@
    "topic": "T24",
    "stream": "Politics",
    "concept": "Events within government",
-   "actor": "Columnists of Mesa Central (not named)",
+   "actor": "Daniel Mansuy and Jorge Navarrete (columnists); Iván Valenzuela (host)",
    "strength": 1,
-   "note": "Episode on the repeated disagreements with Science Minister Lincolao after Undersecretary Rossi's resignation. Coded from the title only; audio not transcribed.",
+   "note": "Episode on the repeated disagreements with Science Minister Lincolao after Undersecretary Rossi's resignation. Columnists' names from the Poderato listing (Friday recheck); audio not transcribed.",
    "context": "Los Columnistas de Mesa Central (Tele13 Radio), Fri 20 Nov 2026, 'Ministerio de Ciencia: las reiteradas diferencias con la ministra Lincolao'",
    "quote": ""
   },
@@ -453,7 +457,7 @@
    "topic": "T22",
    "stream": "Problem",
    "concept": "Salience",
-   "actor": "Columnists of Mesa Central (not named)",
+   "actor": "Carolina Tohá and Julio Isamit (columnists)",
    "strength": 1,
    "note": "Episode on how the government should respond to the economic slowdown. Coded from the title only.",
    "context": "Los Columnistas de Mesa Central (Tele13 Radio), Mon 23 Nov 2026, 'Economía chilena: ¿cómo debe el Gobierno enfrentar la desaceleración?'",
@@ -468,7 +472,7 @@
    "topic": "Cross-cutting",
    "stream": "Politics",
    "concept": "Coalition or vote",
-   "actor": "Columnists of Mesa Central (not named)",
+   "actor": "María José Hoffmann and Tati Klima (24 Nov); Rodrigo Álvarez and another columnist (25 Nov)",
    "strength": 1,
    "note": "Two consecutive episodes (24 and 25 Nov) on Caso Firmas: who is responsible for the false signatures, and the consequences for the PS and the opposition. Coded from the titles only.",
    "context": "Los Columnistas de Mesa Central (Tele13 Radio), Tue 24 and Wed 25 Nov 2026",
@@ -560,7 +564,7 @@
    "concept": "Coalition or vote",
    "actor": "Andrea Repetto (economist); Luciano Cruz-Coke (Evópoli senator, 25 Nov)",
    "strength": 2,
-   "note": "The hosts' 26 Nov analysis refers to the approval of Sala Cuna Universal, followed by Repetto on its implementation and labour-market effects; on 25 Nov Sen. Cruz-Coke discussed the bill's future and the government's relations with its coalition. Description and title only: Friday's run must confirm the vote and its date.",
+   "note": "The hosts' 26 Nov episode on Sala Cuna Universal followed the Senate's approval on 25 Nov (27–13–1, D370); Repetto discussed its labour-market effects and Sen. Cruz-Coke (25 Nov) the bill and the government's relations with its coalition. Titles and description only; the vote is confirmed in written sources.",
    "context": "Hablemos en Off (Radio Duna), Wed 25 Nov (Cruz-Coke, title only) and Thu 26 Nov 2026 (Repetto, description)",
    "quote": ""
   },
@@ -593,6 +597,1746 @@
    "note": "In an episode on Kast's Asia tour, Reyes Matta argued copper and lithium give Chile leverage with Beijing while it balances China and the United States. Secondary coverage only; air date unconfirmed.",
    "context": "De esto se habla (EL PAÍS and Radio ADN), guest interview, reported Thu 26 Nov 2026",
    "quote": ""
+  },
+  {
+   "date": "2026-11-20",
+   "source": "La Tercera",
+   "type": "Vote",
+   "url": "https://www.latercera.com/nacional/noticia/despachan-del-senado-presupuesto-2027-aprueban-partidas-de-educacion-y-mujer-pero-rechazan-fondos-de-agricultura/",
+   "topic": "T08",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Senate floor; Sen. María José Gatica (RN)",
+   "strength": 2,
+   "note": "The Senate dispatched Budget 2027 early on 20 Nov and rejected what remained of the Agriculture line after two 14–14 ties, over cuts to Indap and Prodesal; Gatica (RN) voted against with the opposition. A whole ministry line rejected counts as a budget focusing event under the reviewer's rule.",
+   "context": "Nacional, report on the Senate's second reading, Fri 20 Nov 2026",
+   "quote": "",
+   "id": "D344"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "Emol",
+   "type": "Vote",
+   "url": "https://www.emol.com/noticias/Nacional/2026/11/20/1217659/senado-presupuesto-2027.html",
+   "topic": "T08",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Senate floor",
+   "strength": 2,
+   "note": "After a 15-hour session the Senate rejected the Agriculture line (two 14–14 ties; Indap/Prodesal cuts and the closure of Prodemu), restored seven lines (Interior, Education, Women, Culture, Science among them) and approved the borrowing authorisation 31–10. Mixed-committee report due before 29 Nov.",
+   "context": "Nacional, Fri 20 Nov 2026",
+   "quote": "",
+   "id": "D345"
+  },
+  {
+   "date": "2026-11-22",
+   "source": "Cooperativa",
+   "type": "News",
+   "url": "https://www.cooperativa.cl/noticias/economia/presupuesto/no-los-podemos-dejar-sin-plata-presupuesto-de-agricultura-enfrenta/2026-11-22/151247.html",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Dep. Daniel Lilayu (UDI); Sen. Loreto Carvajal (PPD)",
+   "strength": 2,
+   "note": "Some governing-coalition votes joined the rejection of the Agriculture line over the Indap/Prodesal cuts and Prodemu's closure. The Senate restored about CLP 84bn net to unblock seven lines; three employment subsidies worth nearly CLP 90bn were dropped.",
+   "context": "Economía/Presupuesto, Sun 22 Nov 2026",
+   "quote": "",
+   "id": "D346"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "BioBioChile",
+   "type": "Vote",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/23/presupuesto-2027-pasa-a-comision-mixta-tras-rechazo-a-4-ministerios-completos-y-10-partidas.shtml",
+   "topic": "T08",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Chamber of Deputies",
+   "strength": 3,
+   "note": "At third reading the Chamber backed most Senate amendments (138–0) but, in about 40 separate votes, rejected four whole ministries (Culture, Agriculture, Women, Interior) and other lines (ex-presidents' allowances, memory sites, Sence, Serviu subsidy, IND, municipal security), sending ten lines to a mixed committee. The borrowing authorisation passed by one vote.",
+   "context": "Nacional, Mon 23 Nov 2026, 22:16",
+   "quote": "",
+   "id": "D347"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "Emol",
+   "type": "Vote",
+   "url": "https://www.emol.com/noticias/Nacional/2026/11/23/1217970/presupuesto-2027-comision-mixta-camara.html",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Chamber of Deputies; mixed committee",
+   "strength": 2,
+   "note": "Ten lines went to a mixed committee whose members were deputies Romero, Weisse, Brito, Manouchehri and Schalper and senators Macaya, Vodanovic, Cicardini, Carter and Gatica: six of ten seats on the government side.",
+   "context": "Nacional, Mon 23 Nov 2026",
+   "quote": "",
+   "id": "D348"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "BioBioChile",
+   "type": "Vote",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/24/comision-mixta-despacha-acuerdo-por-presupuesto-2027-con-reposicion-de-partidas-clave.shtml",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "actor": "Jorge Quiroz (Finance Minister); mixed committee",
+   "strength": 3,
+   "note": "On 24 Nov the mixed committee accepted Hacienda's proposals restoring the rejected lines: Interior/Senapred 6–3–1, memory sites CLP 1,879m (6–2–2), Sence employment programmes CLP 131,008m; Agriculture, municipal security and Serviu subsidies unanimously; ex-presidents' allowances moved to Segpres with quarterly reporting.",
+   "context": "Nacional, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D349"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "El Mostrador",
+   "type": "Vote",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/11/25/congreso-despacha-primer-presupuesto-de-kast-tras-acuerdo-para-reponer-recursos-a-programas-sociales/",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Congress; Jorge Quiroz (Finance Minister); Sen. Claudia Pascual (PC)",
+   "strength": 3,
+   "note": "Congress dispatched the 2027 Budget on 25 Nov, four days before the 29 Nov deadline: Chamber 113–9–9 and Senate 44–4 (Flores, Kaiser, Bianchi, Kusanovic against; some outlets report 43–4). The decision closes the budget window.",
+   "context": "País, Wed 25 Nov 2026 (quote: Sen. Claudia Pascual, PC)",
+   "quote": "No puedo estar contenta, no puedo estar conforme",
+   "id": "D350"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "Radio Universidad de Chile",
+   "type": "Vote",
+   "url": "https://radio.uchile.cl/2026/11/25/senado-despacha-presupuesto-2027-primer-erario-del-presidente-kast-supera-su-ultimo-tramite/",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Dep. Karol Cariola (PC)",
+   "strength": 2,
+   "note": "Total spending CLP 105.8 trillion plus US$6,297m. Cariola voted in favour but called the budget regressive: the opposition says it resisted cuts rather than won gains.",
+   "context": "National news, Wed 25 Nov 2026",
+   "quote": "lo que hemos hecho es resistir, y recuperar lo que se había perdido",
+   "id": "D351"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "Radio Pauta",
+   "type": "Interview",
+   "url": "https://www.pauta.cl/economia/2026/11/25/presupuesto-2027-juan-ortiz-dice-que-el-mayor-gasto-acordado-en-el-congreso-no-pone-en-riesgo-la-meta-fiscal.html",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "actor": "Juan Ortiz (economist, OCEC-UDP)",
+   "strength": 2,
+   "note": "After the congressional deals, real spending growth for 2027 rises from 1.5% to 1.7%, a net cost of just over CLP 100bn; the structural deficit moves from 1.75% to 1.80% of GDP, within the 1.8% target.",
+   "context": "Radio Pauta interview, Wed 25 Nov 2026",
+   "quote": "",
+   "id": "D352"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "Diario Financiero",
+   "type": "News",
+   "url": "https://www.df.cl/economia-y-politica/laboral-personas/gobierno-entrega-primera-oferta-de-reajuste-salarial-a-los-funcionarios",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "actor": "Government; ANEF and the Mesa del Sector Público",
+   "strength": 2,
+   "note": "First public-sector pay offer of 4.6% nominal (about flat in real terms against 4.5% CPI) against the unions' 6.3%; no deal on 26 Nov; the government will send the bill regardless. (A 4.6% deal with 13 of 16 unions came on 27 Nov: next week.)",
+   "context": "Laboral, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D353"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "El Dínamo",
+   "type": "News",
+   "url": "https://www.eldinamo.cl/politica/2026/11/26/la-circular-de-hacienda-sobre-no-renovacion-de-funcionarios-a-contrata-que-abre-disputa-con-mesa-del-sector-publico/",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "actor": "Mesa del Sector Público (CUT); Jorge Quiroz",
+   "strength": 2,
+   "note": "A Hacienda circular sets the procedure for not renewing contrata staff whose contracts end on 31 Dec; the Mesa del Sector Público rejected it as unilateral and said it damages trust in the pay talks.",
+   "context": "Política, Thu 26 Nov 2026",
+   "quote": "rechazamos categóricamente la actuación unilateral del gobierno",
+   "id": "D354"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "Noticias Los Ríos",
+   "type": "Data",
+   "url": "https://www.noticiaslosrios.cl/2026/11/25/presupuesto-2027-gobierno-de-kast-propuso-reducir-en-un-35-los-recursos-de-prodesal-y-en-un-17-los-de-indap/",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "actor": "Mixed committee; Indap",
+   "strength": 2,
+   "note": "The bill cut Indap 17.6% in real terms, Prodesal 35.5%, PDTI 43.8% and SAT 42.5%; the 24 Nov mixed committee restored CLP 10bn (5bn irrigation, 5bn Prodesal).",
+   "context": "Regional news, Wed 25 Nov 2026",
+   "quote": "",
+   "id": "D355"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "El Desconcierto",
+   "type": "News",
+   "url": "https://eldesconcierto.cl/medio-ambiente/presupuesto-2027-deja-al-sbap-46-menos-recursos-que-el-estado-estimo-necesarios-su-implementacion-n5464454",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "actor": "Mixed committee; SBAP",
+   "strength": 1,
+   "note": "The biodiversity service (SBAP) gets CLP 23,685m in 2027, 46% below the Dipres estimate for its implementation; the mixed committee added CLP 1,381m.",
+   "context": "Medio ambiente, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D356"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "T13 (Hablemos a las 12)",
+   "type": "Interview",
+   "url": "https://www.t13.cl/videos/programas/hablemos-a-las-12/rol-ministro-quiroz-leyes-sala-cuna-universal-presupuesto-hablemos-las-12-26-11-2026",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Pepe Auth (political analyst)",
+   "strength": 1,
+   "note": "Segment on Finance Minister Quiroz's role in passing the Budget 2027 and Sala Cuna laws. Description only.",
+   "context": "Hablemos a las 12, T13 en Vivo, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D357"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "La Tercera",
+   "type": "Vote",
+   "url": "https://www.latercera.com/nacional/noticia/despachan-del-senado-presupuesto-2027-aprueban-partidas-de-educacion-y-mujer-pero-rechazan-fondos-de-agricultura/",
+   "topic": "T14",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "actor": "Jorge Quiroz; Senate floor",
+   "strength": 2,
+   "note": "A substitute Executive indication added CLP 47,927m to Education, restoring Yo Elijo Mi PC and university funds and adding money for Liceos Bicentenario and Junji; Education passed 25–2 after midnight.",
+   "context": "Nacional, Senate session of 19–20 Nov 2026",
+   "quote": "",
+   "id": "D358"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "El Mostrador",
+   "type": "News",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/11/23/presupuesto-2027-pasa-a-comision-mixta-camara-mantiene-discrepancias-en-diez-partidas/",
+   "topic": "T14",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "actor": "Chamber of Deputies",
+   "strength": 2,
+   "note": "The Chamber approved the Senate's restoration of CLP 35,000m for Yo Elijo Mi PC plus SLEP and Liceos Bicentenario funds; Education was not among the ten disputed lines.",
+   "context": "País, Mon 23 Nov 2026",
+   "quote": "",
+   "id": "D359"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "Radio Universidad de Chile",
+   "type": "News",
+   "url": "https://radio.uchile.cl/2026/11/25/senado-despacha-presupuesto-2027-primer-erario-del-presidente-kast-supera-su-ultimo-tramite/",
+   "topic": "T14",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "actor": "Mixed committee",
+   "strength": 2,
+   "note": "The mixed committee committed up to 40,000 additional teaching hours for the SLEPs and a SLEP transfer schedule; the Education line passed with the final budget on 25 Nov.",
+   "context": "National news, Wed 25 Nov 2026",
+   "quote": "",
+   "id": "D360"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "Cooperativa",
+   "type": "News",
+   "url": "https://www.cooperativa.cl/noticias/pais/educacion/profesores/profesores-marcharon-por-la-alameda-contra-los-recortes-en-educacion/2026-11-24/130523.html",
+   "topic": "T14",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Mario Aguilar (Colegio de Profesores); Silvia Silva (Ajunji)",
+   "strength": 3,
+   "note": "National teachers' strike on 24 Nov: thousands marched from Baquedano to Los Héroes against the 2027 education cuts; Ajunji reported layoffs already under way at Junji. Hooded groups clashed with police at the end of the march. A strike against a budget cut that draws national coverage is a focusing event under the budget rule.",
+   "context": "País/Educación, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D361"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "Radio Universidad de Chile",
+   "type": "News",
+   "url": "https://radio.uchile.cl/2026/11/24/profesores-marchan-contra-los-recortes-presupuestarios-la-educacion-publica-esta-seriamente-amenazada/",
+   "topic": "T14",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "actor": "Mario Aguilar (president, Colegio de Profesores)",
+   "strength": 2,
+   "note": "The union put turnout above 10,000 (no independent count; El Mostrador estimated about 1,000). Demands: reverse the 2027 cuts and the loss of 83,000 SLEP teaching hours. Backed by CUT, Confech and ACES.",
+   "context": "National news, Tue 24 Nov 2026",
+   "quote": "La educación pública está seriamente amenazada",
+   "id": "D362"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "El Mostrador",
+   "type": "News",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/11/24/paro-nacional-docente-marcha-contra-recortes-en-educacion-registra-incidentes-en-la-alameda/",
+   "topic": "T14",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Colegio de Profesores",
+   "strength": 2,
+   "note": "The march along the Alameda ended with clashes between hooded groups and Carabineros; Los Héroes Metro closed. El Mostrador estimated about 1,000 marchers; no adherence figure.",
+   "context": "País, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D363"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "Radio Pauta",
+   "type": "News",
+   "url": "https://www.pauta.cl/actualidad/2026/11/24/profesores-marchan-contra-recortes-en-educacion-y-advierten-posibles-despidos-y-fusion-de-cursos.html",
+   "topic": "T14",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "actor": "Mario Aguilar (Colegio de Profesores)",
+   "strength": 2,
+   "note": "The union warned of an 83,000-hour cut in SLEPs and merged classes of 40–45 pupils, and called the ministry's 'staff adjustment' a euphemism for layoffs; Mineduc had not responded.",
+   "context": "Actualidad, Tue 24 Nov 2026",
+   "quote": "Eso es un eufemismo, está hablando de despidos.",
+   "id": "D364"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "T13",
+   "type": "News",
+   "url": "https://www.t13.cl/noticia/politica/udi-pide-sostenedores-colegios-descontar-remuneraciones-paro-profesores-23-11-2026",
+   "topic": "T14",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Deps. Sergio Bobadilla and Ricardo Neumann (UDI)",
+   "strength": 1,
+   "note": "UDI deputies asked school providers to dock strikers' pay, citing a 2025 Contraloría opinion.",
+   "context": "Política, Mon 23 Nov 2026",
+   "quote": "",
+   "id": "D365"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "El Mostrador",
+   "type": "News",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/11/26/reves-para-la-oposicion-tc-despeja-el-camino-para-postergar-traspasos-a-los-slep/",
+   "topic": "T14",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Constitutional Court; 47 opposition deputies",
+   "strength": 2,
+   "note": "The Constitutional Court rejected the challenge by 47 opposition deputies to the bill allowing SLEP transfers to be postponed (rescheduling the 12 SLEPs not yet created to 2030; one-year delays). 36 of 70 SLEPs operate. The law must be published before 1 Dec for municipalities to apply.",
+   "context": "País, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D366"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "Emol",
+   "type": "News",
+   "url": "https://www.emol.com/noticias/Nacional/2026/11/26/1218325/oposicion-tc-slep-mala-noticia.html",
+   "topic": "T14",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Dep. Emilia Schneider (FA); Min. María Paz Arzola",
+   "strength": 2,
+   "note": "Opposition deputies called the TC ruling bad news for public education; Minister Arzola celebrated it.",
+   "context": "Nacional, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D367"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "CIPER",
+   "type": "Opinion",
+   "url": "https://www.ciperchile.cl/2026/11/24/4-000-profesores-menos-no-es-un-record/",
+   "topic": "T14",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Irma Iglesias (Fundación Down 21)",
+   "strength": 1,
+   "note": "Letter rejecting the minister's description of nearly 4,000 teacher retirement bonuses as a record; warns merged classes will hurt pupils with disabilities.",
+   "context": "Cartas, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D368"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "T13",
+   "type": "News",
+   "url": "https://www.t13.cl/noticia/politica/aplazan-para-este-miercoles-votacion-del-proyecto-sala-cuna-universal-senado-24-11-2026",
+   "topic": "T07",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Yasna Provoste (DC); Tomás Rau (Labour Minister)",
+   "strength": 1,
+   "note": "Provoste requested a second discussion, moving the Senate vote to 25 Nov; the bill carried 'discusión inmediata'. Rau criticised the delay.",
+   "context": "Política, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D369"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "T13",
+   "type": "Vote",
+   "url": "https://www.t13.cl/noticia/politica/tras-casi-cinco-anos-tramitacion-senado-aprueba-sala-cuna-universal-queda-listo-25-11-2026",
+   "topic": "T07",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Senate floor",
+   "strength": 3,
+   "note": "On 25 Nov the Senate approved Sala Cuna Universal (Boletín 14.782-13) 27–13–1 and it was dispatched to become law: promulgation, Contraloría review and publication remain. Financing: a 0.30% contribution offset by 0.15% from individual unemployment accounts and 0.15% from the Fondo de Cesantía Solidario; phased in over up to four years.",
+   "context": "Política, Wed 25 Nov 2026",
+   "quote": "",
+   "id": "D370"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "BioBioChile",
+   "type": "Vote",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/25/senado-despacha-a-ley-la-sala-cuna-universal-tras-cuatro-anos-de-debate-en-el-congreso.shtml",
+   "topic": "T07",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Senate; Tomás Rau; José García (Segpres)",
+   "strength": 3,
+   "note": "The Senate completed the third reading with no mixed committee; separate votes 28–17 (workers' right), 29–13 (copayment), 24–14 (copayment cap). The executive committed to a 20% cap on family copayments before year-end.",
+   "context": "Nacional, Wed 25 Nov 2026",
+   "quote": "",
+   "id": "D371"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "El Mostrador",
+   "type": "Official",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/11/25/kast-celebra-avances-legislativos-en-cadena-nacional-y-ordena-a-su-gabinete-difundir-y-acelerar/",
+   "topic": "T07",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "José Antonio Kast (President)",
+   "strength": 2,
+   "note": "In a national broadcast on 25 Nov Kast celebrated Sala Cuna and the Budget, credited the Piñera and Boric governments, ordered ministers to 'difundir y acelerar' and set an 11 March 2027 first-year report.",
+   "context": "País, presidential address of Wed 25 Nov 2026",
+   "quote": "no es de un solo gobierno",
+   "id": "D372"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "Diario Financiero (Editorial)",
+   "type": "Editorial",
+   "url": "https://www.df.cl/opinion/editorial/aprobar-sala-cuna-para-impulsar-el-crecimiento",
+   "topic": "T07",
+   "stream": "Problem",
+   "concept": "Frame consensus",
+   "actor": "DF editorial board",
+   "strength": 2,
+   "note": "A business-paper editorial backs passing Sala Cuna Universal as a growth and female-employment measure: unemployment 10.5% for women, female participation 53.1% against 70.4% for men.",
+   "context": "Editorial, Fri 20 Nov 2026",
+   "quote": "",
+   "id": "D373"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "La Tercera (Editorial)",
+   "type": "Editorial",
+   "url": "https://www.latercera.com/editorial/noticia/aprobacion-de-la-ley-de-sala-cuna-universal/",
+   "topic": "T07",
+   "stream": "Problem",
+   "concept": "Frame consensus",
+   "actor": "La Tercera editorial board",
+   "strength": 2,
+   "note": "Welcomes the law after eight years of initiatives under three governments (the bill began under Piñera); the remaining questions are supply quality and copayments.",
+   "context": "Editorial, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D374"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "La Tercera",
+   "type": "News",
+   "url": "https://www.latercera.com/politica/noticia/la-moneda-intenta-capitalizar-la-aprobacion-de-sala-cuna-universal-y-extender-su-despliegue-hasta-regiones/",
+   "topic": "T07",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Kast; Ministers Tomás Rau and Judith Marín",
+   "strength": 1,
+   "note": "La Moneda staged a celebration on 26 Nov and plans a regional rollout through presidential delegates.",
+   "context": "Política, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D375"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "Los Columnistas de Mesa Central (Tele13 Radio podcast)",
+   "type": "Podcast",
+   "url": "https://poderato.com/shows/los-columnistas-de-mesa-central/la-aprobaci-n-de-la-sala-cuna-universal-tras-ocho-a-os-de-debate",
+   "topic": "T07",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Iván Valenzuela (host); columnists not named",
+   "strength": 1,
+   "note": "Episode 'La aprobación de la Sala Cuna Universal tras ocho años de debate'. Title only.",
+   "context": "Los Columnistas de Mesa Central, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D376"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "Radio Pauta",
+   "type": "News",
+   "url": "https://www.pauta.cl/actualidad/2026/11/23/ministro-rabat-comparece-hoy-ante-la-camara-y-su-defensa-anuncia-la-entrega-de-los-decretos-de-rebaja-de-penas.html",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Fernando Rabat; Juan Ignacio Piña (his lawyer); Raúl Soto (committee chair, PPD)",
+   "strength": 2,
+   "note": "Rabat's written defence was filed on Fri 20 Nov; he was summoned to the committee on 23 Nov and the defence announced it would hand over every reduction decree since 11 March. Report due 27 Nov; floor vote projected for 30 Nov.",
+   "context": "Actualidad, Mon 23 Nov 2026",
+   "quote": "",
+   "id": "D377"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "El Mostrador",
+   "type": "News",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/11/23/ministro-rabat-no-da-la-cara-ante-comision-que-recibe-1-886-decretos-de-rebaja-de-penas/",
+   "topic": "T04",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Raúl Soto (committee chair, PPD); Ministry of Justice",
+   "strength": 3,
+   "note": "The committee received 1,886 sentence-reduction decrees signed since 11 March, against the 56 at the origin of the case; Rabat did not attend. The scale of the reductions became a new focusing event for the problem.",
+   "context": "País, Mon 23 Nov 2026",
+   "quote": "",
+   "id": "D378"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "El Desconcierto",
+   "type": "News",
+   "url": "https://eldesconcierto.cl/actualidad/comision-ac-contra-rabat-recibe-1886-decretos-rebaja-condenas-firmadas-estos-8-meses-n5464337",
+   "topic": "T04",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Accusation committee; Ministry of Justice",
+   "strength": 2,
+   "note": "The 1,886 decrees (11 Mar–19 Nov) include sex crimes against minors, crimes against humanity, economic crimes and traffic offences: evidence on how the reduction policy was applied.",
+   "context": "Actualidad, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D379"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "Meganoticias",
+   "type": "News",
+   "url": "https://www.meganoticias.cl/nacional/537278-ultimatum-a-ministr-rabat-corte-de-valparaiso-da-72-horas-para-definir-rebaja-de-condena-a-violador-25-11-2026.html",
+   "topic": "T04",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Valparaíso Court of Appeals",
+   "strength": 2,
+   "note": "The court gave Justice 72 hours to decide a reduction for an inmate convicted of raping a 14-year-old, after the Supreme Court upheld his amparo; the decree was left unsigned when reductions were suspended.",
+   "context": "Nacional, Wed 25 Nov 2026",
+   "quote": "",
+   "id": "D380"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "24 Horas",
+   "type": "News",
+   "url": "https://www.24horas.cl/actualidad/nacional/caso-rebaja-condenas-querella-indagar-presunta-coordinacion-ministerio-justicia-abogado-defensor",
+   "topic": "T04",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Gabriel Salinas (complainant); Ricardo Bravo (defence lawyer)",
+   "strength": 1,
+   "note": "A criminal complaint asks prosecutors to investigate possible coordination between Justice officials and a lawyer who filed more than 30 reduction requests; he denies it.",
+   "context": "Nacional, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D381"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "Cooperativa",
+   "type": "News",
+   "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/gajardo-y-ac-contra-rabat-el-estado-tiene-el-deber-legal-de-priorizar/2026-11-23/210404.html",
+   "topic": "T04",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Jaime Gajardo (former Justice Minister); Pablo Mira (Human Rights Undersecretary)",
+   "strength": 2,
+   "note": "At the committee's first session the Human Rights Undersecretary admitted structural gaps in Law 19.856, such as no notification of victims; the former minister argued the child's interest must come first.",
+   "context": "Política/Cámara, Mon 23 Nov 2026",
+   "quote": "",
+   "id": "D382"
+  },
+  {
+   "date": "2026-11-22",
+   "source": "El Dínamo",
+   "type": "Poll",
+   "url": "https://www.eldinamo.cl/politica/2026/11/22/encuesta-cadem-rabat-sufre-desplome-en-su-aprobacion-y-se-convierte-en-el-ministro-peor-evaluado/",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "actor": "Cadem (minister ratings)",
+   "strength": 2,
+   "note": "Rabat's approval fell from 35% to 24%, the lowest in the cabinet, while his name recognition rose from 35% to 76% in a month (Cadem, 22 Nov). Criteria the same day put him at 17%.",
+   "context": "Cadem ministers' module, published Sun 22 Nov 2026",
+   "quote": "",
+   "id": "D383"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "La Tercera",
+   "type": "News",
+   "url": "https://www.latercera.com/politica/noticia/posibles-ausencias-del-pdg-y-de-mulet-fortalecen-expectativas-para-rabat-camara-votara-acusacion-el-lunes-tras-tironeos/",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "José García Ruminot (Segpres); Raúl Soto (PPD)",
+   "strength": 2,
+   "note": "The opposition starts from 65 votes and needs about 13 more from the PDG. Likely absences of PDG deputies Jiles and Parisi (medical leave) and of Mulet (abroad) favour Rabat. The floor vote stays on Mon 30 Nov.",
+   "context": "Política, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D384"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "La Tercera",
+   "type": "News",
+   "url": "https://www.latercera.com/politica/noticia/acusacion-pierde-piso-exrostros-de-tv-licencias-medicas-indecisos-y-un-exarbitro-fifa-definiran-la-suerte-de-rabat/",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Opposition and government benches",
+   "strength": 3,
+   "note": "Count: about 67 for the accusation against about 71 to reject or abstain, with four undecided and two coalition deputies absent ill.",
+   "context": "Política, Wed 25 Nov 2026",
+   "quote": "",
+   "id": "D385"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "El Mostrador",
+   "type": "News",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/11/26/libertarios-cuadran-votos-contra-ac-a-rabat-y-kaiser-dice-que-le-falta-carne-a-esa-cazuela/",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Hans Marowski (PNL caucus leader)",
+   "strength": 2,
+   "note": "The Partido Nacional Libertario's eight deputies will vote together against the accusation; the PDG remains undecided.",
+   "context": "País, Thu 26 Nov 2026",
+   "quote": "No va a haber libertad de acción",
+   "id": "D386"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "BioBioChile",
+   "type": "News",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/25/acusacion-contra-rabat-pierde-fuerza-entre-licencias-medicas-divisiones-y-calculos-politicos.shtml",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "PDG; PNL; RN",
+   "strength": 2,
+   "note": "The majority is no longer secure: two PDG deputies on 14-day medical leave, the PDG leaning to freedom of action, the PNL moving to reject and RN leaders encouraging abstention.",
+   "context": "Nacional, Wed 25 Nov 2026",
+   "quote": "",
+   "id": "D387"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "Cooperativa",
+   "type": "News",
+   "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/oposicion-no-cree-perdida-la-ac-contra-rabat-evalua-el-momento-actual/2026-11-26/190507.html",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Raúl Soto (PPD, committee chair)",
+   "strength": 2,
+   "note": "Soto calls the vote a technical tie; the floor vote is on Mon 30 Nov.",
+   "context": "Política/Cámara, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D388"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "La Nación",
+   "type": "Interview",
+   "url": "https://www.lanacion.cl/diputado-teao-por-ac-contra-rabat-estoy-cambiando-mi-posicion/",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Dep. Hotuiti Teao (Ind-UDI)",
+   "strength": 2,
+   "note": "Teao, who had backed the accusation, now leans to abstain.",
+   "context": "Nacional, Thu 26 Nov 2026",
+   "quote": "Hoy día estoy en duda",
+   "id": "D389"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "El Dínamo",
+   "type": "News",
+   "url": "https://www.eldinamo.cl/politica/2026/11/26/caso-firmas-2-0-odontologo-anuncia-acciones-legales-tras-polemica-por-certificado-de-diputada-parisi/",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Dep. Zandra Parisi (PDG)",
+   "strength": 2,
+   "note": "The dentist whose signature is on PDG deputy Parisi's medical certificate, which covers the 30 Nov vote, says he did not write it ('Caso Firmas 2.0').",
+   "context": "Política, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D390"
+  },
+  {
+   "date": "2026-11-21",
+   "source": "La Tercera (Editorial)",
+   "type": "Editorial",
+   "url": "https://www.latercera.com/editorial/noticia/incongruencia-frente-a-las-acusaciones-constitucionales/",
+   "topic": "T04",
+   "stream": "Problem",
+   "concept": "Frame consensus",
+   "actor": "La Tercera editorial board",
+   "strength": 2,
+   "note": "Calls the reductions for child abusers a serious error but the accusation legally weak and contrary to Congress's pledge to use accusations as a last resort.",
+   "context": "Editorial, Sat 21 Nov 2026",
+   "quote": "",
+   "id": "D391"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "Diario Financiero (Editorial)",
+   "type": "Editorial",
+   "url": "https://www.df.cl/opinion/editorial/compromiso-de-la-clase-politica-con-la-institucionalidad",
+   "topic": "T04",
+   "stream": "Problem",
+   "concept": "Frame consensus",
+   "actor": "DF editorial board",
+   "strength": 2,
+   "note": "Notes that Kast called the decision a political error and argues the accusation, on contested legal grounds, lowers the bar and harms governability.",
+   "context": "Editorial, Wed 25 Nov 2026",
+   "quote": "",
+   "id": "D392"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "Emol",
+   "type": "Interview",
+   "url": "https://www.emol.com/noticias/Nacional/2026/11/23/1217938/javier-couso-acusacion-constitucional-rabat.html",
+   "topic": "T04",
+   "stream": "Problem",
+   "concept": "Frame consensus",
+   "actor": "Javier Couso (constitutional lawyer, UDP)",
+   "strength": 2,
+   "note": "A centre-left constitutional scholar calls the reductions an error but finds it very hard to argue Rabat broke the Constitution; chapter 3 is the most plausible. He repeats the view in a CIPER column (24 Nov) adding that Rabat should resign.",
+   "context": "Nacional, Mon 23 Nov 2026",
+   "quote": "Es muy difícil plantear que el ministro violó la Constitución",
+   "id": "D393"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "El Mostrador (Al Pan Pan)",
+   "type": "Interview",
+   "url": "https://www.elmostrador.cl/noticias/multimedia/al-pan-pan/2026/11/20/diputada-tamara-ramirez-el-pdg-tiene-las-llaves-para-cualquier-iniciativa-en-el-congreso/",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Dep. Tamara Ramírez (PDG)",
+   "strength": 2,
+   "note": "The PDG had not decided; earlier counts gave the accusation 77 votes, one short. Ramírez personally backs chapters 1 and 3.",
+   "context": "Al Pan Pan, Fri 20 Nov 2026",
+   "quote": "Estamos analizando cada uno de los capítulos",
+   "id": "D394"
+  },
+  {
+   "date": "2026-11-22",
+   "source": "BioBioChile (Criteria)",
+   "type": "Poll",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/22/criteria-aprobacion-del-presidente-kast-sube-al-23-tras-estrepitosa-caida-de-la-semana-pasada.shtml",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "actor": "Criteria",
+   "strength": 2,
+   "note": "Kast approval 23% (+5 from the record low of 18%), disapproval 68% (−4); fieldwork 19–20 Nov, n=802. Top concerns: cost of living 52%, unemployment 43%, crime 42%.",
+   "context": "Weekly poll, published Sun 22 Nov 2026",
+   "quote": "",
+   "id": "D395"
+  },
+  {
+   "date": "2026-11-22",
+   "source": "24 Horas (Cadem)",
+   "type": "Poll",
+   "url": "https://www.24horas.cl/actualidad/nacional/cadem-aprobacion-de-fernando-rabat-se-desploma-11-puntos",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "actor": "Cadem Plaza Pública",
+   "strength": 2,
+   "note": "Kast approval 28% (+1), disapproval 69%, unchanged in three weeks. Asia tour 46% positive, 45% negative; 53% prefer China as strategic partner.",
+   "context": "Weekly poll, published Sun 22 Nov 2026",
+   "quote": "",
+   "id": "D396"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "BioBioChile",
+   "type": "News",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/23/100-dias-para-cambiar-el-rumbo-sin-nuevo-gabinete-kast-presiona-a-ministros-para-mostrar-resultados.shtml",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "José Antonio Kast; Gonzalo Arenas",
+   "strength": 2,
+   "note": "Back from Asia, Kast held a 3.5-hour cabinet council: no cabinet change, a 100-day push to 11 March with employment as the priority, and no new initiatives beyond speeding up existing ones.",
+   "context": "Nacional, Mon 23 Nov 2026",
+   "quote": "",
+   "id": "D397"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "Radio Pauta",
+   "type": "Interview",
+   "url": "https://www.pauta.cl/actualidad/2026/11/24/arenas-defiende-al-gabinete-de-kast-y-descarta-que-un-cambio-de-ministros-resuelva-el-desempleo.html",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Gonzalo Arenas (spokesman)",
+   "strength": 1,
+   "note": "Arenas rejected a reshuffle, saying it would not change unemployment or growth.",
+   "context": "Radio Pauta, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D398"
+  },
+  {
+   "date": "2026-11-21",
+   "source": "El Mostrador",
+   "type": "News",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/11/21/presidente-kast-vuelve-de-asia-con-varios-flancos-abiertos-en-la-moneda/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Kast cabinet",
+   "strength": 2,
+   "note": "Open fronts on Kast's return: the Rabat accusation, the Science ministry, the PDG–Arenas clash, and 61 officials gone since March (3 ministers, 9 undersecretaries, 47 seremis, 2 delegates).",
+   "context": "País, Sat 21 Nov 2026",
+   "quote": "",
+   "id": "D399"
+  },
+  {
+   "date": "2026-11-22",
+   "source": "El Mostrador",
+   "type": "Opinion",
+   "url": "https://www.elmostrador.cl/politica/2026/11/22/seis-ministros-en-aprietos-y-un-presidente-ausente/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Kast cabinet",
+   "strength": 1,
+   "note": "Analysis of six ministers in trouble (Rabat, Arenas, Lincolao, Undurraga, Campos, Chomali) and a managerial presidential style.",
+   "context": "Política, Sun 22 Nov 2026",
+   "quote": "",
+   "id": "D400"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "BioBioChile",
+   "type": "News",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/26/romero-desata-el-enojo-de-chile-vamos-y-el-rechazo-de-su-bancada-tras-cerrar-la-puerta-a-una-coalicion.shtml",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Dep. Agustín Romero (REP); Martorell (RN); Coloma (UDI)",
+   "strength": 2,
+   "note": "Romero ruled out any coalition with Chile Vamos ('agua y aceite') and criticised partners calling for cabinet changes; RN and UDI leaders rebuked him and his own bench disowned the remarks; Interior asked for unity before the Rabat vote.",
+   "context": "Nacional, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D401"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "La Tercera (Cómo te lo explico)",
+   "type": "Interview",
+   "url": "https://www.latercera.com/politica/noticia/como-el-agua-con-el-aceite-diputado-romero-rep-afirma-que-no-hay-ninguna-posibilidad-de-formar-coalicion-con-chile-vamos/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Dep. Agustín Romero (REP)",
+   "strength": 2,
+   "note": "The remarks were made on La Tercera's videopodcast, citing the dispute over votes on the Rabat accusation.",
+   "context": "Cómo te lo explico (Mónica Rincón, Paula Catena), Thu 26 Nov 2026",
+   "quote": "claramente no hay ninguna posibilidad de una coalición",
+   "id": "D402"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "BioBioChile",
+   "type": "News",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/26/el-acuerdo-con-quiroz-que-allano-el-camino-al-presupuesto-de-kast-pero-dejo-heridas-en-la-oposicion.shtml",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Iván Flores (DC); Dep. Marcos Ilabaca (PS)",
+   "strength": 2,
+   "note": "The budget deal split the opposition: PC, DC and PPD supplied debt votes while the PS was left out and called the budget impoverishing.",
+   "context": "Nacional, Thu 26 Nov 2026",
+   "quote": "No ganamos con la Ley de Presupuesto y eso es real.",
+   "id": "D403"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "Cooperativa",
+   "type": "News",
+   "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/caso-firmas-fiscalia-investiga-a-los-senadores-castro-y-vodanovic-como/2026-11-25/150312.html",
+   "topic": "Cross-cutting",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Claudio Rebeco (prosecutor); Sens. Juan Luis Castro and Paulina Vodanovic (PS)",
+   "strength": 3,
+   "note": "Prosecutors confirmed that PS senators Castro and Vodanovic (party president) are suspects in Caso Firmas: scanned signatures of two senators travelling with Kast were used to withdraw their constitutional leave during the budget vote. Possible offences: document forgery and usurpation of name.",
+   "context": "Política/Senado, Wed 25 Nov 2026",
+   "quote": "alguien, a través de algún mecanismo, insertó su firma escaneada en formato PDF",
+   "id": "D404"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "24 Horas",
+   "type": "Interview",
+   "url": "https://www.24horas.cl/actualidad/politica/en-exclusiva-fiscal-del-caso-firmas-habla-de-catalogos-de-posibles-delitos-senadores",
+   "topic": "Cross-cutting",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Claudia Perivancich (Valparaíso regional prosecutor)",
+   "strength": 2,
+   "note": "The regional prosecutor said early information points to the request being made inside the Senate, with signs of a possible crime.",
+   "context": "Política, exclusive interview, Tue 24 Nov 2026",
+   "quote": "desde una falsedad documental hasta una usurpación de nombre",
+   "id": "D405"
+  },
+  {
+   "date": "2026-11-22",
+   "source": "La Tercera",
+   "type": "News",
+   "url": "https://www.latercera.com/politica/noticia/caso-firmas-que-ocurrio-y-como-escalo-la-polemica-por-los-permisos-constitucionales-de-ordenes-y-espinoza/",
+   "topic": "Cross-cutting",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Sens. Castro, Órdenes and Espinoza",
+   "strength": 2,
+   "note": "Chronology: the leave of Órdenes and Espinoza was withdrawn on 17 Nov without their consent, raising the quorum for budget provisions; a probe opened on 18 Nov; Castro says Vodanovic knew.",
+   "context": "Política, Sun 22 Nov 2026",
+   "quote": "",
+   "id": "D406"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "CNN Chile",
+   "type": "Official",
+   "url": "https://www.cnnchile.com/pais/mesa-del-senado-anuncia-medidas-tras-caso-firmas/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Paulina Núñez (Senate president)",
+   "strength": 2,
+   "note": "The Senate board called the case 'gravísimo' and announced advanced e-signatures, no foreign-travel leave under 30 days, stronger Ethics sanctions and cooperation with prosecutors. Date inferred from an embedded post.",
+   "context": "País, Mon 23 Nov 2026",
+   "quote": "No vamos a eludir nuestra responsabilidad institucional",
+   "id": "D407"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "BioBioChile",
+   "type": "News",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/23/senador-castro-exime-a-vodanovic-y-asume-responsabilidad-en-caso-firmas-pero-aclara-paulina-sabia.shtml",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Juan Luis Castro (PS); Sen. Pedro Araya",
+   "strength": 2,
+   "note": "Castro took responsibility, called it a four-hour administrative error, denied forgery and said Vodanovic knew; PS–PPD tensions grew within the Socialismo Democrático committee.",
+   "context": "Nacional, Mon 23 Nov 2026",
+   "quote": "",
+   "id": "D408"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "Cooperativa",
+   "type": "News",
+   "url": "https://cooperativa.cl/noticias/pais/politica/partido-socialista/caso-firmas-senadores-ps-acuerdan-la-salida-de-castro-como-jefe-de-comite/2026-11-26/123947.html",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "PS senators; Sen. Iván Flores (DC)",
+   "strength": 2,
+   "note": "PS senators agreed that Castro will leave the leadership of the PS-PPD-PL committee before the end of the year; Flores warned the PS–PPD split weakens the opposition.",
+   "context": "Política, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D409"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "Meganoticias",
+   "type": "Official",
+   "url": "https://www.meganoticias.cl/nacional/537282-kast-destaca-aprobacion-sala-cuna-universal-y-presupuesto-proximo-ano-cadena-nacional-25-11-2026.html",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "José Antonio Kast (President)",
+   "strength": 2,
+   "note": "In the 25 Nov national broadcast Kast asked ministers to speed up and publicise their measures, cited falls in homicides, robberies and kidnappings, and set 11 March 2027 as his accountability date.",
+   "context": "Nacional, Wed 25 Nov 2026",
+   "quote": "Vamos a gastar bien y vamos a gastar mejor",
+   "id": "D410"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "El Mostrador (Al Pan Pan)",
+   "type": "Podcast",
+   "url": "https://www.elmostrador.cl/noticias/multimedia/al-pan-pan/2026/11/24/al-pan-pan-marcelo-mena-y-camilo-herrera-sobre-cop31-y-polarizacion-en-la-sociedad-chilena/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "National mood",
+   "actor": "Camilo Herrera (Corporación 3xi)",
+   "strength": 1,
+   "note": "Presentation of the 2026 national study on polarisation (3xi with Criteria): a tense, polarised society. No figures in the write-up.",
+   "context": "Al Pan Pan, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D411"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "El Dínamo",
+   "type": "News",
+   "url": "https://www.eldinamo.cl/politica/2026/11/26/mala-cuea-el-comentado-audio-del-director-de-la-secom/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Felipe Costabal (Secom director)",
+   "strength": 1,
+   "note": "An open microphone at the Sala Cuna celebration caught the government communications director asking for close-ups to hide empty seats; a replayed cuña.",
+   "context": "Política, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D412"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "CIPER",
+   "type": "News",
+   "url": "https://www.ciperchile.cl/2026/11/24/siete-de-18-reuniones-del-subsecretario-de-obras-publicas-en-el-chile-day-fueron-con-clientes-del-bufete-en-que-fue-socio/",
+   "topic": "Cross-cutting",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Nicolás Balmaceda (Undersecretary of Public Works)",
+   "strength": 2,
+   "note": "Investigation: the undersecretary held 18 bilateral meetings at Chile Day in May without recording them under the Lobby Law; at least 7 were with clients of the law firm where he was a partner until February.",
+   "context": "Investigación, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D413"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "El Mostrador",
+   "type": "News",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/11/23/kast-insiste-con-los-100-dias-anuncia-otra-cuenta-y-promete-que-ahora-si-redoblara-esfuerzos/",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "José Antonio Kast (President)",
+   "strength": 2,
+   "note": "Kast announced a 100-day push to 11 March 2027, promising to speed up 'Chile Despega' public works and reinforce employment measures, and admitting unemployment is still pending.",
+   "context": "País, Mon 23 Nov 2026",
+   "quote": "",
+   "id": "D414"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "Infobae",
+   "type": "News",
+   "url": "https://www.infobae.com/america/america-latina/2026/11/24/kast-pone-presion-a-su-gabinete-y-les-da-100-dias-para-mostrar-resultados-concretos-en-desempleo/",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "José Antonio Kast (President)",
+   "strength": 2,
+   "note": "At the cabinet council Kast gave ministers 100 days to show results on unemployment and named employment the government's emergency.",
+   "context": "Tue 24 Nov 2026 (outside the log)",
+   "quote": "Hoy nuestra emergencia es una: el empleo.",
+   "id": "D415"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "Radio Pauta",
+   "type": "Interview",
+   "url": "https://www.pauta.cl/actualidad/2026/11/25/gobierno-defiende-contrato-por-horas-para-enfrentar-el-desempleo-y-anuncia-nueva-etapa-de-discusion-en-el-senado.html",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Gustavo Rosende (Labour Undersecretary)",
+   "strength": 2,
+   "note": "The hourly-contract bill was approved in general by the Senate Labour Committee; 'Chile Despega con Más Pega' has about 33,000 subsidies granted (target 100,000); Empleo 360 starts in January.",
+   "context": "Radio Pauta interview, Wed 25 Nov 2026",
+   "quote": "",
+   "id": "D416"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "T13",
+   "type": "News",
+   "url": "https://www.t13.cl/noticia/negocios/presidenta-sofofa-llamado-kast-empresarios-usted-nos-ha-llamado-invertir-contra-26-11-2026",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "actor": "Rosario Navarro (Sofofa); José Antonio Kast",
+   "strength": 2,
+   "note": "At the Sofofa annual meeting Kast asked firms to invest, hire and avoid layoffs; Sofofa proposed a tripartite 'Trabajo 3x3' employment pact and urgency for job bills.",
+   "context": "Negocios, Thu 26 Nov 2026",
+   "quote": "Recibimos ese llamado con claridad",
+   "id": "D417"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "BioBioChile",
+   "type": "News",
+   "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/25/presidenta-de-la-cpc-afirma-que-factores-internacionales-y-medidas-pasadas-han-mermado-la-economia.shtml",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "actor": "Susana Jiménez (CPC president)",
+   "strength": 1,
+   "note": "The CPC president called unemployment the country's main crisis and tied hiring to reversing reforms that made hiring costlier.",
+   "context": "Economía, Wed 25 Nov 2026",
+   "quote": "",
+   "id": "D418"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "Radio Pauta",
+   "type": "Interview",
+   "url": "https://www.pauta.cl/actualidad/2026/11/26/orrego-cuestiona-que-el-gobierno-este-apostando-todo-ideologicamente-por-megaproyectos-que-podrian-generar-empleo-recien-en-dos-o-tres-anos.html",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Claudio Orrego (Metropolitan Region governor)",
+   "strength": 1,
+   "note": "Orrego put regional unemployment at 10.4% and called the government's job plan insufficient, urging fast public works.",
+   "context": "Pauta de Análisis, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D419"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "Mega (Mucho Gusto)",
+   "type": "Opinion",
+   "url": "https://www.mega.cl/programas/mucho-gusto/mejores-momentos/222888-jose-antonio-neme-critica-manejo-economico-polemicas-politicas.html",
+   "topic": "T06",
+   "stream": "Problem",
+   "concept": "Salience",
+   "actor": "José Antonio Neme (host)",
+   "strength": 1,
+   "note": "The morning-show host said politicians should be demanding a jobs agenda every day instead of the signatures scandal.",
+   "context": "Mucho Gusto, host monologue, Mon 23 Nov 2026",
+   "quote": "¿dónde están puestas las prioridades?",
+   "id": "D420"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "La Tercera (Editorial)",
+   "type": "Editorial",
+   "url": "https://www.latercera.com/editorial/noticia/el-dificil-camino-de-la-recuperacion-economica/",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "La Tercera editorial board",
+   "strength": 2,
+   "note": "Q3 activity −1.1% y/y and −1.8% q/q, mining −14.7%, investment −6.7%, unemployment 9.8%, inflation 4.5%: more reason to worry than to expect a quick recovery.",
+   "context": "Editorial, Fri 20 Nov 2026",
+   "quote": "más razones para preocuparse que para confiar en una pronta recuperación",
+   "id": "D421"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "Emol",
+   "type": "News",
+   "url": "https://www.emol.com/noticias/Economia/2026/11/26/1218302/dolar-en-niveles-historicos.html",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Economists; Central Bank",
+   "strength": 2,
+   "note": "The dollar neared the record of CLP 1,051 and closed at 1,041 on 26 Nov as copper fell about 18% in November; economists expect a December rate rise.",
+   "context": "Economía, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D422"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "La Nación",
+   "type": "News",
+   "url": "https://www.lanacion.cl/ministro-quiroz-advierte-impacto-del-alza-del-dolar-en-costos-y-metas-de-inflacion/",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Jorge Quiroz (Finance Minister)",
+   "strength": 1,
+   "note": "Quiroz warned the dollar's rise affects costs and inflation after twelve straight falls in copper.",
+   "context": "Economía, Wed 25 Nov 2026",
+   "quote": "La subida del dólar siempre representa un problema.",
+   "id": "D423"
+  },
+  {
+   "date": "2026-11-22",
+   "source": "El Mercurio (Economía y Negocios)",
+   "type": "Interview",
+   "url": "https://www.elmercurio.com/blogs/newsletterDomingo/",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Rosanna Costa (Central Bank president)",
+   "strength": 1,
+   "note": "Headline only: Costa said Q3 GDP surprised because of mining and weaker investment.",
+   "context": "Sun 22 Nov 2026, B4 (headline only, paywall)",
+   "quote": "",
+   "id": "D424"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "Diario Financiero",
+   "type": "News",
+   "url": "https://www.df.cl/economia-y-politica/laboral-personas/kast-refuerza-llamado-al-empresariado-a-dinamizar-la-economia-y-evitar",
+   "topic": "T22",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "José Antonio Kast; Rosario Navarro (Sofofa)",
+   "strength": 1,
+   "note": "At Sofofa, Kast urged business to make 2027 a year of big investment decisions; no growth plan or bill.",
+   "context": "Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D425"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "El Mostrador (ClicAM)",
+   "type": "News",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/11/20/clicam-crisis-de-lincolao-por-renuncia-de-rossi-acuerdo-con-openai-y-division-opositora/",
+   "topic": "T22",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Dep. Raúl Soto (PPD)",
+   "strength": 1,
+   "note": "After Q3 GDP, the PPD and independents said they will push an interpellation of Finance Minister Quiroz (first announced in W10).",
+   "context": "ClicAM, Fri 20 Nov 2026",
+   "quote": "",
+   "id": "D426"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "El Desconcierto",
+   "type": "News",
+   "url": "https://eldesconcierto.cl/actualidad/contraloria-da-diez-dias-lincolao-explicar-alcances-acuerdo-openai-inquietudes-proteccion-datos-n5464290",
+   "topic": "T24",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Contraloría; Ximena Lincolao; Dep. Jaime Araya",
+   "strength": 2,
+   "note": "The Comptroller gave the Science ministry ten working days to explain the scope and legality of the OpenAI memorandum signed by the minister (confidentiality clauses, data protection).",
+   "context": "Actualidad, Fri 20 Nov 2026",
+   "quote": "",
+   "id": "D427"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "Meganoticias",
+   "type": "News",
+   "url": "https://www.meganoticias.cl/nacional/536927-contraloria-ximena-lincolao-acuerdo-openai-ministerio-ciencia-jaime-araya-20-11-2026.html",
+   "topic": "T24",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Contraloría; Ximena Lincolao",
+   "strength": 2,
+   "note": "The Comptroller's request (oficio of 18 Nov) followed a deputy's questions on legality and the absence of procurement; Carolina Calvo is acting undersecretary.",
+   "context": "Nacional, Fri 20 Nov 2026",
+   "quote": "",
+   "id": "D428"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "Radio Universidad de Chile",
+   "type": "News",
+   "url": "https://radio.uchile.cl/2026/11/20/salida-de-la-subsecretaria-de-ciencia-ministra-lincolao-le-gano-el-gallito-a-rossi/",
+   "topic": "T24",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Ximena Lincolao; Claudio Alvarado (Interior)",
+   "strength": 2,
+   "note": "Lincolao stays with La Moneda's backing; the spokesman admitted the ministry had not worked as expected. Rossi was the second undersecretary to leave in eight months.",
+   "context": "Nacional, Fri 20 Nov 2026",
+   "quote": "la ministra cuenta con todo nuestro respaldo",
+   "id": "D429"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "BioBioChile",
+   "type": "Interview",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/20/rossi-revela-que-llevaba-semanas-pensando-en-renunciar-y-apunta-a-diferencias-con-lincolao.shtml",
+   "topic": "T24",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Carolina Rossi (former undersecretary)",
+   "strength": 2,
+   "note": "Rossi said she had weighed quitting for weeks over policy differences and the dismissal of officials close to her. No permanent replacement named in 20–26 Nov.",
+   "context": "Nacional, Fri 20 Nov 2026 (from an El Mercurio interview)",
+   "quote": "",
+   "id": "D430"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "La Tercera",
+   "type": "Vote",
+   "url": "https://www.latercera.com/nacional/noticia/despachan-del-senado-presupuesto-2027-aprueban-partidas-de-educacion-y-mujer-pero-rechazan-fondos-de-agricultura/",
+   "topic": "T24",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "actor": "Executive; Senate",
+   "strength": 2,
+   "note": "The Science line, unfunded on arrival in the Senate, was restored by the Executive and approved 26–0; Fondequip got CLP 5,000m.",
+   "context": "Nacional, Senate session of 19–20 Nov 2026",
+   "quote": "",
+   "id": "D431"
+  },
+  {
+   "date": "2026-11-22",
+   "source": "Emol",
+   "type": "Interview",
+   "url": "https://www.emol.com/noticias/Nacional/2026/11/22/1217840/ximena-lincolao-ciencias-open-ia.html",
+   "topic": "T24",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Ximena Lincolao (Science Minister)",
+   "strength": 1,
+   "note": "Lincolao defended the OpenAI memorandum and denied any data exchange.",
+   "context": "Nacional, Sun 22 Nov 2026",
+   "quote": "",
+   "id": "D432"
+  },
+  {
+   "date": "2026-11-22",
+   "source": "T13",
+   "type": "News",
+   "url": "https://www.t13.cl/noticia/politica/a-pesar-del-rechazo-eliminar-fondos-terapias-hormonales-minsal-revisara-indicac-22-11-2026",
+   "topic": "T25",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Ministry of Health (Min. May Chomali)",
+   "strength": 2,
+   "note": "After the Senate rejected the glosa, Minsal said it will revise its technical guidelines and circulars on hormone therapy for minors. The glosa was not among the mixed committee's disputes, so the budget law carries no ban.",
+   "context": "Política, Sun 22 Nov 2026",
+   "quote": "considerando en este análisis la mejor y más reciente evidencia científica disponible",
+   "id": "D433"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "24 Horas",
+   "type": "News",
+   "url": "https://www.24horas.cl/actualidad/politica/tratamientos-hormonales-gobierno-responde-a-amenaza-de-libertarios-chomali",
+   "topic": "T25",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "PNL; Gonzalo Arenas; Vicente Bruna (REP)",
+   "strength": 2,
+   "note": "The PNL threatened a constitutional accusation against Health Minister Chomali; the spokesman offered administrative changes instead.",
+   "context": "Política, Fri 20 Nov 2026",
+   "quote": "",
+   "id": "D434"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "Lo Que Importa (Daniel Matamala podcast)",
+   "type": "Podcast",
+   "url": "https://poderato.com/shows/lo-que-importa-con-daniel-matamala/debate-trans-discutir-en-serio-lo-que-importa-t03e37",
+   "topic": "T25",
+   "stream": "Problem",
+   "concept": "Salience",
+   "actor": "Daniel Matamala; Sofía Salas (UDD); Alessia Injoque (Iguales); Josefina Araos (IES)",
+   "strength": 1,
+   "note": "An 87-minute episode on the trans debate prompted by the budget glosa, covering clinical evidence and current rules (from 16 with parental consent). Description only.",
+   "context": "Lo Que Importa T03E37, Wed 25 Nov 2026",
+   "quote": "",
+   "id": "D435"
+  },
+  {
+   "date": "2026-11-22",
+   "source": "El Mercurio (Carlos Peña)",
+   "type": "Opinion",
+   "url": "https://www.elmercurio.com/blogs/2026/11/22/136705/vivir-en-cuerpo-ajeno.aspx",
+   "topic": "T25",
+   "stream": "Problem",
+   "concept": "Frame consensus",
+   "actor": "Carlos Peña (columnist)",
+   "strength": 2,
+   "note": "If gender dysphoria is a health problem, its treatment should depend on severity, not age: a Sunday El Mercurio column converging with Rincón's 23 Nov argument (D321) from a different side. Summary only (paywall).",
+   "context": "Reportajes p.6, Sun 22 Nov 2026",
+   "quote": "no parece razonable subordinar su tratamiento a la mayoría de edad",
+   "id": "D436"
+  },
+  {
+   "date": "2026-11-22",
+   "source": "Cooperativa",
+   "type": "Official",
+   "url": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/inundaciones/deshielos-crecidas-de-rios-dejan-2-032-aislados-y-diversos-danos-en/2026-11-22/101523.html",
+   "topic": "T18",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Senapred",
+   "strength": 3,
+   "note": "Snowmelt floods left 2,032 people isolated (1,117 in Atacama, 915 in Coquimbo) and 38 homes damaged; red alert in Alto del Carmen; rural water systems out.",
+   "context": "Desastres naturales, Sun 22 Nov 2026",
+   "quote": "",
+   "id": "D437"
+  },
+  {
+   "date": "2026-11-21",
+   "source": "BioBioChile",
+   "type": "Official",
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-de-atacama/2026/11/21/gobierno-declara-emergencia-preventiva-en-atacama-y-coquimbo-por-riesgo-de-crecidas.shtml",
+   "topic": "T18",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Máximo Pavez (acting Interior Minister); Senapred",
+   "strength": 2,
+   "note": "The government declared a preventive emergency in Atacama and Coquimbo for snowmelt flooding, valid to 31 Jan 2027.",
+   "context": "Región de Atacama, Sat 21 Nov 2026",
+   "quote": "",
+   "id": "D438"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "Cooperativa",
+   "type": "News",
+   "url": "https://www.cooperativa.cl/noticias/pais/tiempo/senapred-declaro-alertas-por-ola-de-calor-entre-atacama-y-los-rios/2026-11-24/214456.html",
+   "topic": "T18",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Senapred; Conaf",
+   "strength": 2,
+   "note": "Heat wave from Atacama to Los Ríos (25–27 Nov, above 36°C in Maule and Ñuble); Conaf suspended agricultural burning; preventive forest-fire alert in the Metropolitan Region. No major fire reported.",
+   "context": "Tiempo, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D439"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "La Tercera (Editorial)",
+   "type": "Editorial",
+   "url": "https://www.latercera.com/editorial/noticia/chile-frente-a-los-incendios-forestales/",
+   "topic": "T18",
+   "stream": "Problem",
+   "concept": "Salience",
+   "actor": "La Tercera editorial board",
+   "strength": 2,
+   "note": "Warns of a hard fire season (abundant fuel after El Niño rains) and notes there is no central coordinating body; 60% of fires start at the urban–rural interface.",
+   "context": "Editorial, Mon 23 Nov 2026",
+   "quote": "",
+   "id": "D440"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "BioBioChile",
+   "type": "Official",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/23/chile-suma-avion-hercules-c-130-para-reforzar-capacidad-de-respuesta-ante-incendios-forestales.shtml",
+   "topic": "T18",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "José Antonio Kast; Conaf",
+   "strength": 1,
+   "note": "A C-130 air tanker joins a 77-aircraft fire fleet for the season.",
+   "context": "Nacional, Mon 23 Nov 2026",
+   "quote": "",
+   "id": "D441"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "24 Horas",
+   "type": "News",
+   "url": "https://www.24horas.cl/regiones/zona-centro/valparaiso/siete-de-los-nueve-acusados-por-el-megaincendio-de-valparaiso-culpables",
+   "topic": "T18",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Valparaíso oral criminal court",
+   "strength": 1,
+   "note": "Seven of nine defendants in the February 2024 megafire (138 dead) found guilty, including former Conaf brigade members.",
+   "context": "Regiones, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D442"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "La Tercera (Editorial)",
+   "type": "Editorial",
+   "url": "https://www.latercera.com/editorial/noticia/entrega-de-datos-sobre-crimen-organizado/",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Ministerio Público (third organised-crime report)",
+   "strength": 2,
+   "note": "The prosecutors' report: organised-crime homicides fell to 5.4 per 100,000, kidnappings flat, drug-market crimes and adolescent involvement up.",
+   "context": "Editorial, Wed 25 Nov 2026",
+   "quote": "",
+   "id": "D443"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "Cooperativa",
+   "type": "News",
+   "url": "https://www.cooperativa.cl/noticias/pais/policial/crimen-organizado/operacion-ganaderos-15-de-los-88-imputados-quedaron-en-prision/2026-11-26/220539.html",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Temuco court; PDI",
+   "strength": 2,
+   "note": "Operación Ganaderos (fraud, laundering and cattle theft at livestock fairs in four southern regions): 88 charged, 15 in pretrial detention.",
+   "context": "Policial/Crimen organizado, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D444"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "Meganoticias",
+   "type": "News",
+   "url": "https://www.meganoticias.cl/nacional/537178-pdi-detiene-presunto-lider-organizacion-criminal-secuestro-homicidio-colombianos-24-11-2026.html",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "PDI; prosecutor José Uribe",
+   "strength": 1,
+   "note": "Arrest of the alleged leader of a gang charged over the 2025 kidnapping and murder of four Colombians in Valparaíso region.",
+   "context": "Nacional, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D445"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "Meganoticias",
+   "type": "Data",
+   "url": "https://www.meganoticias.cl/nacional/537109-robos-violencia-disminuyen-19-por-ciento-robos-vehiculos-bajan-24-por-ciento-23-11-2026.html",
+   "topic": "T02",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Martín Arrau (Public Security Minister)",
+   "strength": 1,
+   "note": "Government balance: violent robberies −19%, violent vehicle robberies −24%, homicide victims −18% to 8 Nov. Government figures only.",
+   "context": "Nacional, Mon 23 Nov 2026",
+   "quote": "",
+   "id": "D446"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "Cooperativa",
+   "type": "Official",
+   "url": "https://www.cooperativa.cl/noticias/pais/poblacion/inmigrantes/gobierno-concreto-decimo-tercer-vuelo-de-expulsion-con-55-extranjeros/2026-11-20/161950.html",
+   "topic": "T03",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Máximo Pavez; Frank Sauerbaum (Migration Service)",
+   "strength": 2,
+   "note": "13th expulsion flight with 55 people; 1,972 expulsions since 11 March and 12,488 voluntary departures.",
+   "context": "País/Inmigrantes, Fri 20 Nov 2026",
+   "quote": "",
+   "id": "D447"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "BioBioChile",
+   "type": "Interview",
+   "url": "https://www.biobiochile.cl/noticias/entrevistas-bbcl/entrevista-nacional/2026/11/24/sauerbaum-aborda-promesa-de-expulsiones-de-kast-no-va-haber-un-perdonazo-migratorio.shtml",
+   "topic": "T03",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Frank Sauerbaum (director, Servicio Nacional de Migraciones)",
+   "strength": 2,
+   "note": "Sauerbaum announced a voluntary-departure bill, ruled out an amnesty and said no Venezuelans have been expelled for lack of consular ties.",
+   "context": "Radio Bío Bío interview, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D448"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "Diario Financiero (Editorial)",
+   "type": "Editorial",
+   "url": "https://www.df.cl/opinion/editorial/costo-fiscal-de-las-pensiones",
+   "topic": "T05",
+   "stream": "Politics",
+   "concept": "National mood",
+   "actor": "DF editorial board",
+   "strength": 1,
+   "note": "Warns that pension commitments must hold under low growth; fiscal pension spending projected to rise from 2.2% to 3.2% of GDP by 2050.",
+   "context": "Editorial, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D449"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "Emol",
+   "type": "Vote",
+   "url": "https://www.emol.com/noticias/Nacional/2026/11/20/1217659/senado-presupuesto-2027.html",
+   "topic": "T09",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "actor": "Senate",
+   "strength": 1,
+   "note": "Net +CLP 5,464m for Ley Ricarte Soto in the Senate's version (fiscal contribution +28,208m).",
+   "context": "Nacional, Fri 20 Nov 2026",
+   "quote": "",
+   "id": "D450"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "Meganoticias",
+   "type": "Data",
+   "url": "https://www.meganoticias.cl/nacional/537179-sii-recauda-casi-670-mil-millones-sistema-trazabilidad-tabaco-primer-semestre-24-11-2026.html",
+   "topic": "T13",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "SII",
+   "strength": 1,
+   "note": "Headline only: the SII collected nearly CLP 670bn in H1 2026 through tobacco traceability.",
+   "context": "Nacional, Tue 24 Nov 2026 (headline only)",
+   "quote": "",
+   "id": "D451"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "CIPER",
+   "type": "Opinion",
+   "url": "https://www.ciperchile.cl/2026/11/23/cae-20-anos-de-una-deuda-ilegitima/",
+   "topic": "T15",
+   "stream": "Politics",
+   "concept": "National mood",
+   "actor": "Columnist (not identified)",
+   "strength": 1,
+   "note": "Headline only: 'CAE: 20 años de una deuda ilegítima'.",
+   "context": "Columnas, Mon 23 Nov 2026",
+   "quote": "",
+   "id": "D452"
+  },
+  {
+   "date": "2026-11-25",
+   "source": "Meganoticias",
+   "type": "Official",
+   "url": "https://www.meganoticias.cl/nacional/537282-kast-destaca-aprobacion-sala-cuna-universal-y-presupuesto-proximo-ano-cadena-nacional-25-11-2026.html",
+   "topic": "T16",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "José Antonio Kast (President)",
+   "strength": 1,
+   "note": "In the national broadcast Kast promised lower TAG tolls and electricity bills from January. The sixth electricity-subsidy round opens 7 Dec (24 Horas, background).",
+   "context": "Nacional, Wed 25 Nov 2026",
+   "quote": "",
+   "id": "D453"
+  },
+  {
+   "date": "2026-11-24",
+   "source": "BioBioChile",
+   "type": "Vote",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/24/comision-mixta-despacha-acuerdo-por-presupuesto-2027-con-reposicion-de-partidas-clave.shtml",
+   "topic": "T17",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "actor": "Sen. Rodolfo Carter; mixed committee",
+   "strength": 1,
+   "note": "The Interior line, which carries Ley Cholito funding, was restored after Carter warned of an unfunded law; a ~7% cut to regional governments was reversed after talks with Agorechi.",
+   "context": "Nacional, Tue 24 Nov 2026",
+   "quote": "",
+   "id": "D454"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "El Mostrador",
+   "type": "Vote",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/11/20/secretismo-de-estado-oea-aprueba-iniciativa-de-chile-vinculada-al-escudo-de-las-americas/",
+   "topic": "T19",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "José Miguel Castro (ambassador to the OAS)",
+   "strength": 2,
+   "note": "The OAS approved 14–2–1 Chile's draft, on behalf of 12 countries, convening the TIAR consultation organ on non-military measures against transnational organised crime, linked to the 'Escudo de las Américas'; foreign ministers must meet within 75 days.",
+   "context": "País, Fri 20 Nov 2026",
+   "quote": "",
+   "id": "D455"
+  },
+  {
+   "date": "2026-11-22",
+   "source": "BioBioChile (Criteria)",
+   "type": "Poll",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/22/criteria-aprobacion-del-presidente-kast-sube-al-23-tras-estrepitosa-caida-de-la-semana-pasada.shtml",
+   "topic": "T21",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Criteria",
+   "strength": 2,
+   "note": "Among those aware, 59% disagree with the government's deal with the truckers and 55% say it is of little or no benefit to the country: feedback on the decision behind Ley 21.857. Same Criteria release as the approval item, counted here once for T21.",
+   "context": "Weekly poll, published Sun 22 Nov 2026",
+   "quote": "",
+   "id": "D456"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "La Tercera (Editorial)",
+   "type": "Editorial",
+   "url": "https://www.latercera.com/editorial/noticia/presiones-para-frenar-reforma-a-licencias-medicas/",
+   "topic": "T26",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "actor": "Public-sector and health unions; La Tercera editorial board",
+   "strength": 2,
+   "note": "The medical-leave bill sets two unpaid days for all leaves and ends the public-sector exemption; public-sector and health unions are pressing Minsal, which is weighing changes. The editorial asks to keep the bill's core.",
+   "context": "Editorial, Fri 20 Nov 2026 (reviewer lead 5)",
+   "quote": "",
+   "id": "D457"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "Diario Financiero",
+   "type": "Data",
+   "url": "https://www.df.cl/economia-y-politica/laboral-personas/estudio-de-la-cnep-plantea-que-licencias-medicas-breves-en-sector-publico",
+   "topic": "T26",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "CNEP (National Productivity Commission)",
+   "strength": 2,
+   "note": "A CNEP study finds two unpaid days would cut short public-sector leaves by 52%; public workers average 2.09 leaves and 23.2 days a year against 0.92 and 15.1 in the private sector; leave-subsidy spending rose 59% in real terms 2018–2024.",
+   "context": "Laboral, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D458"
+  },
+  {
+   "date": "2026-11-26",
+   "source": "El Dínamo",
+   "type": "Data",
+   "url": "https://www.eldinamo.cl/economia/2026/11/26/isapres-anotan-ganancias-por-28-735-millones-este-es-el-factor-que-explica-el-repunte-de-la-industria/",
+   "topic": "T26",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Isapres; Superintendencia de Salud",
+   "strength": 2,
+   "note": "Isapres earned CLP 28,735m in H1 2026 against losses a year earlier, driven by a 22% fall in medical-leave subsidy spending.",
+   "context": "Economía, Thu 26 Nov 2026",
+   "quote": "",
+   "id": "D459"
   }
  ],
  "frame": [
@@ -691,6 +2435,57 @@
    ],
    "said": "A former ambassador to China argued copper and lithium give Chile leverage while it balances China and the United States.",
    "use": "Coded: Cross-cutting government intention (D343, secondary coverage)."
+  },
+  {
+   "theme": "Editorials: a stalled economy and a weak case against Rabat",
+   "sources": [
+    "La Tercera editorials 20, 21 Nov",
+    "DF editorials 20, 25 Nov",
+    "El Mercurio Sunday 22 Nov (Costa, Caballero; headlines)"
+   ],
+   "said": "The business and mainstream press set the economy as the priority (Q3 contraction, permits, investment) and called the Rabat accusation legally weak and harmful to governability, while calling the reductions an error.",
+   "use": "Coded: T22 indicator change (D421, D424), T04 frame consensus (D391, D392, D393)."
+  },
+  {
+   "theme": "Budget 2027: rejections, a mixed committee and a law in time",
+   "sources": [
+    "La Tercera, Emol 20 Nov",
+    "BioBio, Emol 23–24 Nov",
+    "El Mostrador, Radio UChile 25 Nov"
+   ],
+   "said": "The Senate rejected Agriculture, the Chamber four ministries; Hacienda restored everything in the mixed committee and the law passed on 25 Nov. The opposition calls it regressive and split over the deal.",
+   "use": "Coded under T08 (D344–D357), T14 (D358–D360), T24 (D431), T17 (D454), T09 (D450)."
+  },
+  {
+   "theme": "Sala Cuna Universal becomes law",
+   "sources": [
+    "T13, BioBio 25 Nov",
+    "DF editorial 20 Nov",
+    "La Tercera editorial 26 Nov",
+    "Kast's national broadcast 25 Nov"
+   ],
+   "said": "After eight years and three governments the Senate passed it 27–13–1; editorials frame it as a female-employment reform; Kast celebrated it.",
+   "use": "Coded under T07 (D369–D376); window closed with a decision taken."
+  },
+  {
+   "theme": "Fire season and floods",
+   "sources": [
+    "La Tercera editorial 23 Nov",
+    "Cooperativa 22, 24 Nov",
+    "BioBio 21, 23 Nov"
+   ],
+   "said": "Snowmelt floods in the north and a heat wave; editorials warn of a hard fire season without a central coordinating body.",
+   "use": "Coded under T18 (D437–D442)."
+  },
+  {
+   "theme": "Medical-leave reform under union pressure",
+   "sources": [
+    "La Tercera editorial 20 Nov",
+    "DF 26 Nov (CNEP)",
+    "El Dínamo 26 Nov"
+   ],
+   "said": "La Tercera asks to keep the bill's core against union pressure; CNEP data and isapre accounts show the cost of leave.",
+   "use": "New topic T26 (D457–D459)."
   }
  ],
  "coverage": {
@@ -715,8 +2510,8 @@
    "note": "Animales Políticos Ep. 38 'Kast: ¿dónde está mi gente?' (23 Nov, guest Juan Pablo Lavín): description and segment list read on poderato, Apple Podcasts and panelciudadano.cl. Audio and video not reachable (YouTube error, RSS blocked); no transcript."
   },
   "CL-P04": {
-   "scanned": 0,
-   "note": "Los Columnistas de Mesa Central: four episodes listed through a feed mirror (20, 23, 24, 25 Nov), titles only; no descriptions, columnist names or transcripts; poderato blocked. Coded from titles at strength 1. Listed in requests."
+   "scanned": 5,
+   "note": "Los Columnistas de Mesa Central (host Iván Valenzuela): Friday recheck on Poderato found the columnists of 20 Nov (Mansuy, Navarrete), 23 Nov (Tohá, Isamit), 24 Nov (Hoffmann, Klima) and 25 Nov (Rodrigo Álvarez and another); 26 Nov on Sala Cuna, title only. No transcripts."
   },
   "CL-P06": {
    "scanned": 0,
@@ -724,11 +2519,11 @@
   },
   "CL-N11": {
    "scanned": 0,
-   "note": "Radio Teletrece original podcasts: tele13radio.cl/category/podcast-originales and the Spotify show page were blocked; no episode identified. Listed in requests."
+   "note": "Radio Teletrece original podcasts: tele13radio.cl/category/podcast-originales and the Spotify show page were blocked; no episode identified. Listed in requests. Friday recheck: the site renders with JavaScript and still shows no titles."
   },
   "CL-N13": {
    "scanned": 5,
-   "note": "Radio Duna, Hablemos en Off: descriptions of 20 Nov (Couso), 23 Nov (Piña, Izquierdo), 24 Nov (Barrios) and 26 Nov (Repetto) read on poderato; 25 Nov (Cruz-Coke) known from its title only. Audio not transcribed; no written coverage of what guests said. First week read after two weeks unread."
+   "note": "Radio Duna, Hablemos en Off: descriptions of 20 Nov (Couso), 23 Nov (Piña, Izquierdo), 24 Nov (Barrios) and 26 Nov (Repetto) read on poderato; 25 Nov (Cruz-Coke) known from its title only. Audio not transcribed; no written coverage of what guests said. First week read after two weeks unread. Friday recheck: the 25 and 26 Nov Sala Cuna episodes are title only (pages failed); the vote is confirmed in written sources."
   },
   "CL-N19": {
    "scanned": 7,
@@ -741,6 +2536,198 @@
   "CL-E02": {
    "scanned": 0,
    "note": "No ICARE event with speeches 20–26 Nov found. ENADE 2026 was held on 28 Oct (background). A sponsored La Tercera piece on ICARE's Congreso AMPLIFICAR (24 Nov) could not be opened."
+  },
+  "CL-N01": {
+   "scanned": 95,
+   "note": "La Tercera Política and Nacional section pages (about 80 headlines, mostly 26–27 Nov) plus 8 articles opened (Rabat counts 24 and 25 Nov, Caso Firmas chronology, Criteria, Sala Cuna rollout) and 7 editorials of the week. Metered paywall did not block reading."
+  },
+  "CL-N02": {
+   "scanned": 36,
+   "note": "Paywall: headlines only, from El Mercurio's newsletter pages for Sun 22 and Tue 24 Nov. No Saturday edition found. Listed in requests."
+  },
+  "CL-N03": {
+   "scanned": 46,
+   "note": "Emol homepage (41 headlines, mostly 26–27 Nov); the /nacional section did not load. Seven articles read (Senate budget 20 Nov, Chamber third reading 23 Nov, Couso, Lincolao, budget deals, Rabat support, TC/SLEP, dollar). No full day-by-day sweep: the shared search budget ran out."
+  },
+  "CL-N04": {
+   "scanned": 9,
+   "note": "The Clinic refuses automated fetches: about 8 headlines seen as search titles only (budget, Caso Firmas chronology, teachers' march, Sala Cuna). No items coded. Unread for a second week in its text form; listed in requests."
+  },
+  "CL-N05": {
+   "scanned": 72,
+   "note": "BioBioChile nacional list (about 45 headlines) plus day and topic searches (about 27). Seventeen articles read in full (budget, Sala Cuna, Rabat, Caso Firmas, Criteria, Cadem, 100 days, Rossi, floods, fire alert, teachers' march, TC/SLEP, Romero)."
+  },
+  "CL-N06": {
+   "scanned": 76,
+   "note": "DF homepage (71 headlines, 23–26 Nov) and the editorial index (5 editorials in the week). Nine articles read (pay offer, contrata circular, CNEP medical-leave study, Kast at Sofofa)."
+  },
+  "CL-N07": {
+   "scanned": 0,
+   "note": "El País Chile blocked automated fetching this week and a domain search was rejected; not read. The reviewer's pasted section list (W10) was used for leads. Listed in requests."
+  },
+  "CL-N08": {
+   "scanned": 30,
+   "note": "24 Horas nacional page (only 26–27 Nov) plus about 21 headlines from searches; five articles read (Cadem, Perivancich interview, megafire verdict, Rabat complaint, hormone-therapy glosa)."
+  },
+  "CL-N09": {
+   "scanned": 70,
+   "note": "CNN Chile pais and economia pages (about 63 headlines, undated) plus searches; articles read on the Senate board's Caso Firmas measures, Lincolao and Cadem. Tolerancia Cero read on Thursday."
+  },
+  "CL-N10": {
+   "scanned": 22,
+   "note": "T13 /nacional served a stale October cache; swept through site searches by topic and day (about 22 headlines). Articles read: budget votes, Sala Cuna vote and delay, UDI on strikers, Sofofa, Minsal on hormone therapy."
+  },
+  "CL-N12": {
+   "scanned": 38,
+   "note": "Pauta homepage (21 headlines) and site searches (17); seven Radio Pauta interviews and reports read (Ortiz, teachers' strike, 1,886 decrees, Arenas, Rosende, Orrego, Cruz-Coke)."
+  },
+  "CL-N14": {
+   "scanned": 5,
+   "note": "Tu Día episode pages for 20, 23, 24, 25 and 26 Nov: descriptions and segment links only. No minister or legislator interview. Caso Firmas panel on 20 Nov; heat; Delfina Guzmán."
+  },
+  "CL-N20": {
+   "scanned": 38,
+   "note": "Mucho Gusto 'mejores momentos' pages 1–3 (about 38 clips 20–26 Nov): mostly crime, weather and Delfina Guzmán; Neme's monologue on jobs (23 Nov) coded; deputy Cuello interview (20 Nov) on parliamentary fuel spending."
+  },
+  "CL-T04": {
+   "scanned": 4,
+   "note": "Hablemos a las 12: four episodes in the week (23 Nov Mujica on the 100 days; 24 Nov Navarro; 25 Nov Rodríguez on State modernisation; 26 Nov Auth on Quiroz). Descriptions only; listed in requests."
+  },
+  "CL-P01": {
+   "scanned": 1,
+   "note": "Lo Que Importa: one episode (25 Nov, 'Debate Trans: Discutir en serio'), read through the RSS description; no transcript."
+  },
+  "CL-P03": {
+   "scanned": 1,
+   "note": "Cómo te lo explico: the tag page is stale (latest 19 Nov); the 26 Nov episode with Dep. Agustín Romero was read through two La Tercera write-ups."
+  },
+  "CL-P05": {
+   "scanned": 5,
+   "note": "Al Pan Pan: five episodes found via elmostrador.cl/vodcast (20, 24, 25, 26 Nov); write-ups read, no audio."
+  },
+  "CL-P07": {
+   "scanned": 0,
+   "note": "The Clinic's podcast pages refuse automated fetches; 'Entender es todo' may be the outlet's tagline rather than a show. Listed in requests (second week unread)."
+  },
+  "CL-S01": {
+   "scanned": 6,
+   "note": "Cadem Plaza Pública of 22 Nov read through BioBio, El Dínamo, Meganoticias, CNN and El Mostrador; fieldwork dates and the most-important-problems module not found."
+  },
+  "CL-S02": {
+   "scanned": 4,
+   "note": "Criteria of 22 Nov read through BioBio and La Tercera (fieldwork 19–20 Nov, n=802)."
+  },
+  "CL-S03": {
+   "scanned": 3,
+   "note": "Pulso Ciudadano: no edition in 20–26 Nov (last fieldwork 27–30 Oct)."
+  },
+  "CL-S04": {
+   "scanned": 3,
+   "note": "Panel Ciudadano UDD: no approval release; only a mayors' ranking (headline)."
+  },
+  "CL-S05": {
+   "scanned": 3,
+   "note": "Radar Electoral: no Chilean release found."
+  },
+  "CL-S06": {
+   "scanned": 1,
+   "note": "CEP: no survey released."
+  },
+  "CL-I01": {
+   "scanned": 3,
+   "note": "No Imacec release in the week; October Imacec due 1 Dec."
+  },
+  "CL-I02": {
+   "scanned": 2,
+   "note": "No CPI release in the week; November CPI about 7 Dec."
+  },
+  "CL-I03": {
+   "scanned": 3,
+   "note": "ENE Aug–Oct published 27 Nov (10.0%): outside the week, to be coded in W12."
+  },
+  "CL-I04": {
+   "scanned": 3,
+   "note": "No investment release; Q3 GFCF −6.7% (18 Nov) is background."
+  },
+  "CL-C01": {
+   "scanned": 34,
+   "note": "senado.cl and camara.cl refused automated fetches; votes rebuilt from the presupuestokast.cl tracker and press reports (Emol, La Tercera, El Mostrador, Radio UChile, T13, Pauta, Cooperativa). Listed in requests."
+  },
+  "CL-E01": {
+   "scanned": 12,
+   "note": "gob.cl and prensa.presidencia.cl unreachable; the cabinet council (23 Nov), the national broadcast (25 Nov) and the Sofofa speech (26 Nov) read through press reports. No weekly urgency list found; listed in requests."
+  },
+  "CL-E03": {
+   "scanned": 10,
+   "note": "cpc.cl opened but shows no dated November items; one CPC statement (25 Nov) read through BioBio."
+  },
+  "CL-L01": {
+   "scanned": 0,
+   "note": "InfoLobby opened but its search returned no records; the audiencias data is only a CSV download. Listed in requests."
+  },
+  "CL-M01": {
+   "scanned": 22,
+   "note": "Budget debate followed all week: Senate dispatch (20 Nov), third reading (23 Nov), mixed committee (24 Nov), final approval (25 Nov)."
+  },
+  "CL-M02": {
+   "scanned": 0,
+   "note": "Not in season."
+  },
+  "CL-M03": {
+   "scanned": 0,
+   "note": "Not in season."
+  },
+  "CL-M04": {
+   "scanned": 0,
+   "note": "Not in season."
+  },
+  "CL-N15": {
+   "scanned": 20,
+   "note": "CIPER homepage: 20 pieces dated 20–26 Nov (2 investigations, 10 news items, 6 columns, 2 letters); both investigations read in full (Balmaceda at Chile Day; Hermosilla–Chadwick–Penta chats)."
+  },
+  "CL-N16": {
+   "scanned": 55,
+   "note": "El Desconcierto homepage (about 45 headlines, mostly 26–27 Nov) and site searches; no per-day archive for 20–23 Nov. Five articles read."
+  },
+  "CL-D01": {
+   "scanned": 0,
+   "note": "Unholster DataDriven: the edition of about 21 Nov could not be found or reached. Listed in requests (second week without an edition read)."
+  },
+  "CL-N17": {
+   "scanned": 25,
+   "note": "ex-ante.cl refuses automated fetches; read through T13's Ex-Ante mirror (13 headlines) and search titles (12); no newsletters reachable. Listed in requests."
+  },
+  "CL-N18": {
+   "scanned": 105,
+   "note": "El Mostrador homepage including 'Lo más visto', the ClicAM newsletters of 20, 23, 24, 25 and 26 Nov, the Al Pan Pan section and nine full articles."
+  },
+  "CL-O01": {
+   "scanned": 22,
+   "note": "El Mercurio Sunday 22 Nov newsletter (Reportajes, Economía y Negocios, Opinión titles) and Carlos Peña's 20 and 22 Nov column summaries. Saturday 21 Nov not found. Paywalled; listed in requests."
+  },
+  "CL-O02": {
+   "scanned": 6,
+   "note": "La Tercera Sunday editorial (22 Nov) and Ascanio Cavallo's Saturday column (21 Nov) read; the full weekend column list was not obtained (index shows recent dates only). No opinion digest was pasted on the review page this week."
+  },
+  "CL-O03": {
+   "scanned": 27,
+   "note": "La Tercera editorials (7 in the week, all read), DF editorials (5, all read), El Mercurio editorial titles for 22 and 24 Nov; El Mostrador had no editorial; The Clinic not reachable."
+  },
+  "CL-N22": {
+   "scanned": 140,
+   "note": "Meganoticias day archive (hemeroteca) for 20–26 Nov, page 1 of each day (about 20 headlines a day); ten articles read."
+  },
+  "CL-N23": {
+   "scanned": 32,
+   "note": "El Dínamo homepage (32 headlines dated 20–26 Nov) and site searches; five articles read (contrata circular, Parisi certificate, isapres, Secom audio, Arzola on the TC)."
+  },
+  "CL-N24": {
+   "scanned": 70,
+   "note": "La Nación homepage (about 70 headlines, about 25 national); dates checked by opening articles; six read (budget, Quiroz on the dollar, CEPI poll, Teao)."
+  },
+  "CL-N25": {
+   "scanned": 34,
+   "note": "Cooperativa país page (26–27 Nov only) and day and topic searches; eight articles read (Rabat committee, floods, Agriculture budget, expulsion flight, teachers' march, Caso Firmas suspects, technical tie, Operación Ganaderos)."
   }
  },
  "requests": [
@@ -767,17 +2754,12 @@
   {
    "source": "CL-P04",
    "item": "Los Columnistas de Mesa Central, 20, 23, 24 and 25 Nov 2026 (https://poderato.com/shows/los-columnistas-de-mesa-central)",
-   "need": "Columnists' names and main arguments of each episode (audio or transcript); check for a 26 Nov episode."
+   "need": "Audio or transcript of the main arguments of each episode (columnists' names now known except 26 Nov)."
   },
   {
    "source": "CL-N11",
    "item": "Radio Teletrece original podcasts, https://tele13radio.cl/category/podcast-originales and https://open.spotify.com/show/1THuP9nJ6tSAQBbXbpfqvz",
    "need": "List of episodes published 20–26 Nov with titles and guests; both pages blocked this run."
-  },
-  {
-   "source": "CL-N13",
-   "item": "Hablemos en Off (Radio Duna), 25 Nov (Cruz-Coke, https://poderato.com/shows/hablemos-en-off/senador-cruz-coke-el-futuro-del-proyecto-de-sala-cuna-universal-y-la-relaci-n-del-gobierno-con-el-oficialismo) and 26 Nov (Repetto, https://poderato.com/shows/hablemos-en-off/andrea-repetto-y-c-mo-impactar-sala-cuna-universal-en-el-mercado-laboral)",
-   "need": "Audio or transcript; above all, confirm what vote on Sala Cuna Universal the hosts refer to and its date."
   },
   {
    "source": "CL-T05",
@@ -793,6 +2775,1941 @@
    "source": "CL-T02",
    "item": "Criteria director Cristián Valdivieso on Tolerancia Cero (approval 23%), https://www.cnnchile.com/lodijeronencnn/director-de-criteria-y-los-factores-detras-de-la-caida-del-presidente-kast-en-las-encuestas-el-gobierno-ha-manejado-mal-las-expectativas/",
    "need": "Air date (the page is undated); if within 20–26 Nov it will be coded on Friday with the Criteria poll."
+  },
+  {
+   "source": "CL-N13",
+   "item": "Hablemos en Off (Radio Duna), 25 Nov (Cruz-Coke) and 26 Nov (Repetto) on Sala Cuna",
+   "need": "Audio or transcript: Evópoli's stance towards the government and the expected labour-market effects (the vote itself is confirmed)."
+  },
+  {
+   "source": "CL-N02",
+   "item": "El Mercurio, Sun 22 Nov: Rosanna Costa interview (B4), 'Cinco momentos desconocidos del caso Firmas' (Reportajes p.2); Tue 24 Nov C3 'Kast ordena a su gabinete hacerse cargo de los costos políticos de la situación económica'",
+   "need": "Full text (paywall)."
+  },
+  {
+   "source": "CL-O01",
+   "item": "El Mercurio opinion pages and editorials of Sat 21 and Sun 22 Nov, and editorials of 20, 23, 25 and 26 Nov",
+   "need": "Titles, authors and first paragraphs; nothing for Saturday was found online."
+  },
+  {
+   "source": "CL-O02",
+   "item": "La Tercera weekend columns 21–22 Nov and the weekly opinion digest newsletter",
+   "need": "Paste the digest on the review page, as in W10; the column list could not be read."
+  },
+  {
+   "source": "CL-N07",
+   "item": "El País Chile section list for 20–26 Nov (https://elpais.com/chile/)",
+   "need": "The site blocked automated fetching this week; a pasted list, as in W10, would do."
+  },
+  {
+   "source": "CL-N04",
+   "item": "The Clinic, 20–26 Nov: Caso Firmas chronology (21 Nov), teachers' march incidents (24 Nov), budget dispatch (25 Nov), and its podcast ('Entender es todo')",
+   "need": "Text or headlines; the site refuses automated fetches (two weeks unread)."
+  },
+  {
+   "source": "CL-D01",
+   "item": "Unholster DataDriven newsletter, edition of about 21 Nov",
+   "need": "Forward or paste the email; no edition could be reached (two weeks unread)."
+  },
+  {
+   "source": "CL-N17",
+   "item": "Ex-Ante newsletters 20–26 Nov",
+   "need": "Forward or paste; ex-ante.cl refuses automated fetches."
+  },
+  {
+   "source": "CL-S01",
+   "item": "Cadem Plaza Pública #705 (22 Nov) full report",
+   "need": "Fieldwork dates and the most-important-problems module."
+  },
+  {
+   "source": "CL-T04",
+   "item": "Hablemos a las 12, 23 Nov (Mujica, 100 days) and 26 Nov (Auth, Quiroz), t13.cl",
+   "need": "Video or transcript: what Kast promised on unemployment; how Auth credits Quiroz."
+  },
+  {
+   "source": "CL-P01",
+   "item": "Lo Que Importa T03E37, 25 Nov, 'Debate Trans: Discutir en serio'",
+   "need": "Audio or transcript: whether the guests converge on a frame (T25)."
+  },
+  {
+   "source": "CL-P05",
+   "item": "Al Pan Pan, 25 Nov, Raúl Soto segment",
+   "need": "Audio: the PPD's vote count on Rabat and its position on a Quiroz interpellation."
+  },
+  {
+   "source": "CL-C01",
+   "item": "Senate and Chamber official vote records 20–26 Nov; the Rabat committee minutes",
+   "need": "The official sites refuse automated fetches; votes were rebuilt from press and a tracker."
+  },
+  {
+   "source": "CL-E01",
+   "item": "Weekly urgencies and bills filed 20–26 Nov (gob.cl, Segpres)",
+   "need": "A manual check; no urgency list was reachable."
+  },
+  {
+   "source": "CL-L01",
+   "item": "InfoLobby audiencias 20–26 Nov with Hacienda, Trabajo, Justicia, Ciencia, Salud and Agricultura",
+   "need": "A manual filter of the CSV."
   }
- ]
+ ],
+ "conceptSignals": [
+  {
+   "id": "W11-T08-Problem-focusing-event",
+   "topic": "T08",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "strength": 3,
+   "items": [
+    "D347",
+    "D344",
+    "D345"
+   ],
+   "rationale": "Why a focusing event: under the reviewer's budget rule only rejections and failed votes count in the problem stream, and this week had two: the Senate rejected the whole Agriculture line on two 14–14 ties (20 Nov; La Tercera, Emol) and the Chamber rejected four whole ministries and other lines at third reading (23 Nov; BioBio), sending ten lines to a mixed committee. Three independent sources; the Chamber's rejections by themselves change the stream. It falls next week: the mixed committee restored every line and the law passed on 25 Nov."
+  },
+  {
+   "id": "W11-T08-Politics-coalition-or-vote",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 3,
+   "items": [
+    "D350",
+    "D348",
+    "D346",
+    "D351",
+    "D357"
+   ],
+   "rationale": "Why coalition or vote: the decisive evidence is votes. Congress dispatched the budget on 25 Nov (Chamber 113–9–9, Senate 44–4; El Mostrador, Radio UChile), after a mixed committee where the government held six of ten seats (Emol). Some coalition votes had joined the Agriculture rejection (Cooperativa). The final vote is the decision that closes the window."
+  },
+  {
+   "id": "W11-T08-Politics-agenda-tool-used-budget",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "strength": 3,
+   "items": [
+    "D349",
+    "D352",
+    "D355",
+    "D356"
+   ],
+   "rationale": "Why agenda tool (budget): Hacienda used its proposals in the mixed committee to restore the rejected lines on 24 Nov (BioBio), including CLP 10bn for Indap (Noticias Los Ríos) and Sence employment programmes; the deals raise 2027 real spending growth from 1.5% to 1.7% within the deficit target (Pauta). SBAP stays 46% short of its estimate (El Desconcierto). Four sources."
+  },
+  {
+   "id": "W11-T08-Politics-organised-forces",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "strength": 2,
+   "items": [
+    "D353",
+    "D354"
+   ],
+   "rationale": "Why organised forces: the public-sector unions rejected the first 4.6% pay offer and a Hacienda circular on not renewing contrata staff (DF, El Dínamo, 26 Nov). Two independent sources. This is the next fiscal fight, not part of the budget decision; the 4.6% deal of 27 Nov belongs to W12."
+  },
+  {
+   "id": "W11-T14-Problem-focusing-event",
+   "topic": "T14",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "strength": 3,
+   "items": [
+    "D361",
+    "D363"
+   ],
+   "rationale": "Why a focusing event: the national teachers' strike and march of 24 Nov was a visible event against a budget cut, which the reviewer's rule counts in the problem stream; Cooperativa and El Mostrador covered it, with clashes at the end. Turnout is disputed (over 10,000 per the union, about 1,000 per El Mostrador), so the check rests on the strike itself and its national coverage, not on numbers. Would fall to 2 if read as routine union action."
+  },
+  {
+   "id": "W11-T14-Problem-feedback",
+   "topic": "T14",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "strength": 1,
+   "items": [
+    "D368"
+   ],
+   "rationale": "Why feedback: a letter on the effects of nearly 4,000 teacher retirement bonuses on pupils with disabilities. One source, a mention."
+  },
+  {
+   "id": "W11-T14-Politics-agenda-tool-used-budget",
+   "topic": "T14",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "strength": 3,
+   "items": [
+    "D358",
+    "D359",
+    "D360",
+    "D329"
+   ],
+   "rationale": "Why agenda tool (budget): the Education line was settled through the budget: CLP 47,927m restored in the Senate (25–2), the Chamber kept Yo Elijo Mi PC's CLP 35,000m, and the mixed committee added up to 40,000 SLEP teaching hours (La Tercera, El Mostrador, Radio UChile); the minister explained the redesign on Estado Nacional. Four sources and a law passed on 25 Nov."
+  },
+  {
+   "id": "W11-T14-Politics-organised-forces",
+   "topic": "T14",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "strength": 2,
+   "items": [
+    "D362",
+    "D364",
+    "D331"
+   ],
+   "rationale": "Why organised forces: the Colegio de Profesores, backed by CUT, Confech and ACES, struck against the cuts and the loss of 83,000 SLEP hours (Radio UChile, Pauta); the minister answered beforehand (Estado Nacional). Three sources."
+  },
+  {
+   "id": "W11-T14-Politics-coalition-or-vote",
+   "topic": "T14",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 2,
+   "items": [
+    "D366",
+    "D367",
+    "D365"
+   ],
+   "rationale": "Why coalition or vote: the Constitutional Court rejected the opposition's challenge to the SLEP postponement bill (El Mostrador, Emol, 26 Nov); UDI deputies asked to dock strikers' pay (T13). Two independent sources on the court ruling."
+  },
+  {
+   "id": "W11-T14-Politics-government-intention",
+   "topic": "T14",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 1,
+   "items": [
+    "D330"
+   ],
+   "rationale": "Why government intention: the minister confirmed SLEP staffing cuts through voluntary retirement (Estado Nacional, coded Thursday). One source."
+  },
+  {
+   "id": "W11-T07-Politics-coalition-or-vote",
+   "topic": "T07",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 3,
+   "items": [
+    "D370",
+    "D371",
+    "D369",
+    "D341",
+    "D376"
+   ],
+   "rationale": "Why coalition or vote: the Senate approved Sala Cuna Universal 27–13–1 on 25 Nov and dispatched it to law with no mixed committee (T13, BioBio), after a one-day delay requested by Sen. Provoste. The vote is the decision that closes the window. The Thursday item from Radio Duna (D341) is now confirmed."
+  },
+  {
+   "id": "W11-T07-Politics-government-intention",
+   "topic": "T07",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 2,
+   "items": [
+    "D372",
+    "D375"
+   ],
+   "rationale": "Why government intention: Kast celebrated the law in a national broadcast and La Moneda planned its rollout (El Mostrador, La Tercera). Two sources. It shows ownership of the decision, not a new step."
+  },
+  {
+   "id": "W11-T07-Problem-frame-consensus",
+   "topic": "T07",
+   "stream": "Problem",
+   "concept": "Frame consensus",
+   "strength": 2,
+   "items": [
+    "D373",
+    "D374"
+   ],
+   "rationale": "Why frame consensus: two editorials (DF on 20 Nov, La Tercera on 26 Nov) describe the old 20-women threshold as a barrier to female employment, the same frame the bill's left and right sponsors used across three governments. Two independent sources; keeps the problem stream at 2 after the reviewer's W10 query on the missing problem items."
+  },
+  {
+   "id": "W11-T04-Problem-focusing-event",
+   "topic": "T04",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "strength": 3,
+   "items": [
+    "D378"
+   ],
+   "rationale": "Why a focusing event: the Justice ministry's delivery of 1,886 reduction decrees on 23 Nov (against the 56 at the origin of the case) widened the scandal at once. One source coded as the event (El Mostrador); others reporting the same figure are coded as feedback on how the policy was applied."
+  },
+  {
+   "id": "W11-T04-Problem-feedback",
+   "topic": "T04",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "strength": 2,
+   "items": [
+    "D379",
+    "D382",
+    "D380",
+    "D381"
+   ],
+   "rationale": "Why feedback: evidence on how the reduction policy was applied: the range of crimes in the 1,886 decrees (El Desconcierto), the undersecretary's admission of gaps in Law 19.856 (Cooperativa), a court's 72-hour ultimatum on one reduction (Meganoticias) and a complaint over a lawyer's role (24 Horas). Four sources."
+  },
+  {
+   "id": "W11-T04-Problem-frame-consensus",
+   "topic": "T04",
+   "stream": "Problem",
+   "concept": "Frame consensus",
+   "strength": 2,
+   "items": [
+    "D391",
+    "D392",
+    "D393"
+   ],
+   "rationale": "Why frame consensus: La Tercera's and DF's editorials and a centre-left constitutionalist (Couso, also in CIPER) agree that the reductions were a serious error, while doubting the accusation's legal basis. Agreement on the problem, not on the remedy. Three sources. Responds to the open W10 question on whether disagreement figures are salience or mood: this check uses elite framing only."
+  },
+  {
+   "id": "W11-T04-Politics-coalition-or-vote",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 3,
+   "items": [
+    "D385",
+    "D384",
+    "D386",
+    "D387",
+    "D388",
+    "D389",
+    "D390",
+    "D312",
+    "D314",
+    "D326",
+    "D325",
+    "D394",
+    "D377",
+    "D338",
+    "D339"
+   ],
+   "rationale": "Why coalition or vote: the count moved against the accusation during the week. La Tercera put it at about 67 for and 71 against or abstaining (25 Nov); the PNL will vote as a bloc against (El Mostrador); two PDG deputies took medical leave covering the vote, one with a disputed certificate (CNN, El Dínamo); RN leaders encourage abstention and Teao (Ind-UDI) wavers (BioBio, La Nación); the committee chair calls it a technical tie (Cooperativa). Many independent sources; decisive for the stream."
+  },
+  {
+   "id": "W11-T04-Politics-government-approval",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "strength": 2,
+   "items": [
+    "D383"
+   ],
+   "rationale": "Why government approval: Rabat's own approval fell from 35% to 24% (Cadem), the lowest in the cabinet, while recognition rose to 76%. One poll, counted once. It shows the public against the minister, which favours action, while the votes go the other way."
+  },
+  {
+   "id": "W11-Cross-cutting-Politics-government-approval",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "strength": 2,
+   "items": [
+    "D395",
+    "D396",
+    "D313",
+    "D315",
+    "D336"
+   ],
+   "rationale": "Why government approval: two weekly polls on 22 Nov: Criteria 23% (+5 from 18%) and Cadem 28% (+1), each counted once. A partial rebound from the record low, still under 30%. Commentators (Auth, Jiles) read the loss of support as unmet economic expectations."
+  },
+  {
+   "id": "W11-Cross-cutting-Politics-events-within-government",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "strength": 2,
+   "items": [
+    "D397",
+    "D398",
+    "D399",
+    "D400",
+    "D412",
+    "D317"
+   ],
+   "rationale": "Why events within government: after Asia, Kast ruled out a cabinet change and set a 100-day push to 11 March (BioBio, Pauta), against coalition and commentator calls for changes (Auth, Ossandón) and a count of 61 officials gone since March (El Mostrador). Several sources; no change of people this week."
+  },
+  {
+   "id": "W11-Cross-cutting-Politics-coalition-or-vote",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 2,
+   "items": [
+    "D401",
+    "D402",
+    "D403",
+    "D407",
+    "D408",
+    "D409",
+    "D318",
+    "D322",
+    "D327",
+    "D328",
+    "D332",
+    "D335",
+    "D340"
+   ],
+   "rationale": "Why coalition or vote: both blocs split. On the right, a Republican deputy ruled out a coalition with Chile Vamos and was disowned (BioBio, La Tercera). On the left, the budget deal divided PC/DC/PPD from the PS (BioBio), and Caso Firmas cost Castro his committee post (Cooperativa). Many sources."
+  },
+  {
+   "id": "W11-Cross-cutting-Problem-focusing-event",
+   "topic": "Cross-cutting",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "strength": 2,
+   "items": [
+    "D404",
+    "D405",
+    "D406",
+    "D413"
+   ],
+   "rationale": "Why a focusing event: prosecutors named two PS senators, one the party president, as suspects in Caso Firmas (Cooperativa, 24 Horas, La Tercera), the week's most discussed political story in the frame. CIPER's investigation of an undersecretary's unrecorded lobby meetings adds a second probity case. It concerns trust in institutions rather than a monitored policy; kept cross-cutting, as the reviewer has not asked for a Caso Firmas topic."
+  },
+  {
+   "id": "W11-Cross-cutting-Politics-national-mood",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "National mood",
+   "strength": 1,
+   "items": [
+    "D319",
+    "D320",
+    "D411"
+   ],
+   "rationale": "Why national mood: panellists read Caso Firmas as widening the distance between politics and citizens; a polarisation study was presented without figures. Commentary only, so 1."
+  },
+  {
+   "id": "W11-Cross-cutting-Politics-government-intention",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 2,
+   "items": [
+    "D410"
+   ],
+   "rationale": "Why government intention: the 25 Nov national broadcast set 11 March 2027 as the accountability date and ordered ministers to speed up existing measures. One first-hand source. (D343, a former ambassador's commentary, was removed by the second check: it is not an executive act.)"
+  },
+  {
+   "id": "W11-T06-Politics-government-intention",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 2,
+   "items": [
+    "D414",
+    "D415",
+    "D416"
+   ],
+   "rationale": "Why government intention: the executive named employment its emergency and set a 100-day test to 11 March (El Mostrador, Infobae), and the Labour undersecretary pushed the hourly-contract bill, approved in general by the Senate Labour Committee, and hiring subsidies (Pauta). Three sources; an executive signal, though Kast added no new measure. Would fall to 1 if the push brings nothing beyond existing programmes by the next INE release."
+  },
+  {
+   "id": "W11-T06-Politics-organised-forces",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "strength": 2,
+   "items": [
+    "D417",
+    "D418"
+   ],
+   "rationale": "Why organised forces: Sofofa proposed a tripartite 'Trabajo 3x3' pact and the CPC called unemployment the main crisis (T13, BioBio). Two business groups, independent sources."
+  },
+  {
+   "id": "W11-T06-Politics-coalition-or-vote",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 1,
+   "items": [
+    "D419"
+   ],
+   "rationale": "Why coalition or vote: the Metropolitan governor (opposition) called the job plan insufficient. One source."
+  },
+  {
+   "id": "W11-T06-Problem-salience",
+   "topic": "T06",
+   "stream": "Problem",
+   "concept": "Salience",
+   "strength": 1,
+   "items": [
+    "D420"
+   ],
+   "rationale": "Why salience: a morning-show host's monologue on jobs. One source; Criteria's 43% naming unemployment is counted once, under the cross-cutting approval item, and not again here. INE's 10.0% for Aug–Oct was published on 27 Nov and belongs to W12."
+  },
+  {
+   "id": "W11-T22-Problem-indicator-change",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "strength": 3,
+   "items": [
+    "D421",
+    "D422",
+    "D316",
+    "D423",
+    "D424"
+   ],
+   "rationale": "Why indicator change: La Tercera's editorial on Q3 data, the peso at about CLP 1,041 per dollar with copper down about 18% in November (Emol, La Nación), and the Central Bank president on the GDP surprise. Several sources; the GDP release is W10's, and this week adds the currency and copper."
+  },
+  {
+   "id": "W11-T22-Problem-salience",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Salience",
+   "strength": 1,
+   "items": [
+    "D334"
+   ],
+   "rationale": "Why salience: a columnists' podcast episode on how to face the slowdown (title only)."
+  },
+  {
+   "id": "W11-T22-Politics-government-intention",
+   "topic": "T22",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 1,
+   "items": [
+    "D425"
+   ],
+   "rationale": "Why government intention: Kast's call to business to invest at Sofofa. A call, not a plan or bill; one source."
+  },
+  {
+   "id": "W11-T22-Politics-events-within-government",
+   "topic": "T22",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "strength": 2,
+   "items": [
+    "D323"
+   ],
+   "rationale": "Why events within government: a coalition senator said the Finance Minister has used up his political credit (Mesa Central, coded Thursday). One first-hand source."
+  },
+  {
+   "id": "W11-T22-Politics-coalition-or-vote",
+   "topic": "T22",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 1,
+   "items": [
+    "D426"
+   ],
+   "rationale": "Why coalition or vote: the PPD's push to interpellate Quiroz, first announced in W10. One source."
+  },
+  {
+   "id": "W11-T24-Problem-feedback",
+   "topic": "T24",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "strength": 2,
+   "items": [
+    "D427",
+    "D428"
+   ],
+   "rationale": "Why feedback: the Comptroller gave the Science ministry ten working days to explain the legality of the minister's OpenAI memorandum (El Desconcierto, Meganoticias). Two sources, one oversight body. A request for explanations, not a finding."
+  },
+  {
+   "id": "W11-T24-Politics-events-within-government",
+   "topic": "T24",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "strength": 2,
+   "items": [
+    "D429",
+    "D430",
+    "D432",
+    "D333"
+   ],
+   "rationale": "Why events within government: the minister stays with La Moneda's backing after the undersecretary's exit, and Rossi described weeks of disagreement (Radio UChile, BioBio); no permanent replacement named. Several sources."
+  },
+  {
+   "id": "W11-T24-Politics-agenda-tool-used-budget",
+   "topic": "T24",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "strength": 2,
+   "items": [
+    "D431"
+   ],
+   "rationale": "Why agenda tool (budget): the Science line was restored 26–0 in the Senate with CLP 5,000m for Fondequip (La Tercera). One source; settled in the budget law of 25 Nov."
+  },
+  {
+   "id": "W11-T25-Problem-frame-consensus",
+   "topic": "T25",
+   "stream": "Problem",
+   "concept": "Frame consensus",
+   "strength": 2,
+   "items": [
+    "D321",
+    "D436"
+   ],
+   "rationale": "Why frame consensus: from different sides, Mónica Rincón (Tolerancia Cero) and Carlos Peña (El Mercurio) argue that treatment should follow clinical need rather than an age bar set in a budget glosa. Two independent sources. Partial convergence among commentators; the coalition remains divided."
+  },
+  {
+   "id": "W11-T25-Problem-salience",
+   "topic": "T25",
+   "stream": "Problem",
+   "concept": "Salience",
+   "strength": 1,
+   "items": [
+    "D435"
+   ],
+   "rationale": "Why salience: a long Lo Que Importa episode on the debate. One source."
+  },
+  {
+   "id": "W11-T25-Politics-government-intention",
+   "topic": "T25",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 2,
+   "items": [
+    "D433"
+   ],
+   "rationale": "Why government intention: after the glosa failed, Minsal said it will revise its guidelines and circulars on hormone therapy for minors (T13; also on Al Pan Pan). One announcement."
+  },
+  {
+   "id": "W11-T25-Politics-coalition-or-vote",
+   "topic": "T25",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 2,
+   "items": [
+    "D434",
+    "D337"
+   ],
+   "rationale": "Why coalition or vote: the PNL threatened an accusation against the Health Minister and the coalition is divided (24 Horas, Animales Políticos)."
+  },
+  {
+   "id": "W11-T18-Problem-focusing-event",
+   "topic": "T18",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "strength": 3,
+   "items": [
+    "D437",
+    "D439"
+   ],
+   "rationale": "Why a focusing event: snowmelt floods isolated 2,032 people in Atacama and Coquimbo (Cooperativa, 22 Nov) and a heat wave brought fire alerts (Cooperativa, 24 Nov). The floods alone are a visible event; regional rather than national."
+  },
+  {
+   "id": "W11-T18-Problem-salience",
+   "topic": "T18",
+   "stream": "Problem",
+   "concept": "Salience",
+   "strength": 1,
+   "items": [
+    "D440"
+   ],
+   "rationale": "Why salience: La Tercera's editorial on the coming fire season and the lack of a central coordinating body. One source."
+  },
+  {
+   "id": "W11-T18-Problem-feedback",
+   "topic": "T18",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "strength": 1,
+   "items": [
+    "D442"
+   ],
+   "rationale": "Why feedback: convictions over the 2024 Viña megafire, including former Conaf brigade members. One source."
+  },
+  {
+   "id": "W11-T18-Politics-government-intention",
+   "topic": "T18",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 2,
+   "items": [
+    "D438",
+    "D441"
+   ],
+   "rationale": "Why government intention: a preventive emergency declared for Atacama and Coquimbo to 31 Jan 2027 and a new air tanker. Operational responses under existing powers; no policy change proposed."
+  },
+  {
+   "id": "W11-T01-Problem-indicator-change",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "strength": 1,
+   "items": [
+    "D443"
+   ],
+   "rationale": "Why indicator change: the prosecutors' third organised-crime report (La Tercera editorial): homicides down, drug-market crimes and youth involvement up. One source."
+  },
+  {
+   "id": "W11-T01-Problem-focusing-event",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "strength": 2,
+   "items": [
+    "D444",
+    "D445"
+   ],
+   "rationale": "Why a focusing event: Operación Ganaderos (88 charged) and an arrest in the murder of four Colombians. Two sources; police operations rather than shocks."
+  },
+  {
+   "id": "W11-T01-Problem-feedback",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "strength": 1,
+   "items": [
+    "D342"
+   ],
+   "rationale": "Why feedback: neighbours' complaints after the Independencia fire (morning shows, coded Thursday). One source."
+  },
+  {
+   "id": "W11-T02-Problem-indicator-change",
+   "topic": "T02",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "strength": 1,
+   "items": [
+    "D446"
+   ],
+   "rationale": "Why indicator change: the government's own security balance (violent robberies −19%, homicides −18%). Government figures only."
+  },
+  {
+   "id": "W11-T03-Politics-government-intention",
+   "topic": "T03",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 2,
+   "items": [
+    "D447",
+    "D448"
+   ],
+   "rationale": "Why government intention: a 13th expulsion flight and an announced voluntary-departure bill (Cooperativa, BioBio). Two sources; the bill is announced, not filed."
+  },
+  {
+   "id": "W11-T19-Politics-government-intention",
+   "topic": "T19",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 2,
+   "items": [
+    "D455"
+   ],
+   "rationale": "Why government intention: the OAS approved 14–2–1 Chile's draft convening the TIAR consultation organ against organised crime. One source, but a decision in a multilateral body."
+  },
+  {
+   "id": "W11-T21-Problem-feedback",
+   "topic": "T21",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "strength": 2,
+   "items": [
+    "D456",
+    "D324"
+   ],
+   "rationale": "Why feedback: 59% of those aware disagree with the truckers' deal (Criteria, counted once here) and a coalition senator called the fuel rise an immense error (Mesa Central). Evidence on a decision already taken."
+  },
+  {
+   "id": "W11-T26-Problem-feedback",
+   "topic": "T26",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "strength": 2,
+   "items": [
+    "D458"
+   ],
+   "rationale": "Why feedback: a CNEP study on how medical leave works in the public sector (twice as many leaves as the private sector; two unpaid days would cut short leaves by 52%). One first-hand source."
+  },
+  {
+   "id": "W11-T26-Problem-indicator-change",
+   "topic": "T26",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "strength": 2,
+   "items": [
+    "D459"
+   ],
+   "rationale": "Why indicator change: isapres' leave-subsidy spending fell 22% in H1 2026, turning losses into profits. One source."
+  },
+  {
+   "id": "W11-T26-Politics-organised-forces",
+   "topic": "T26",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "strength": 1,
+   "items": [
+    "D457"
+   ],
+   "rationale": "Why organised forces: La Tercera's editorial reports that public-sector and health unions are pressing Minsal to soften the bill. Second-hand, one source."
+  },
+  {
+   "id": "W11-T05-Politics-national-mood",
+   "topic": "T05",
+   "stream": "Politics",
+   "concept": "National mood",
+   "strength": 1,
+   "items": [
+    "D449"
+   ],
+   "rationale": "Why national mood: a DF editorial on the fiscal cost of pensions. One source."
+  },
+  {
+   "id": "W11-T09-Politics-agenda-tool-used-budget",
+   "topic": "T09",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "strength": 1,
+   "items": [
+    "D450"
+   ],
+   "rationale": "Why agenda tool (budget): the final Ricarte Soto amount in the Senate's version. One source; the window closed in W10."
+  },
+  {
+   "id": "W11-T13-Problem-indicator-change",
+   "topic": "T13",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "strength": 1,
+   "items": [
+    "D451"
+   ],
+   "rationale": "Why indicator change: SII tobacco-traceability revenue (headline only)."
+  },
+  {
+   "id": "W11-T15-Politics-national-mood",
+   "topic": "T15",
+   "stream": "Politics",
+   "concept": "National mood",
+   "strength": 1,
+   "items": [
+    "D452"
+   ],
+   "rationale": "Why national mood: one column on the CAE (headline only)."
+  },
+  {
+   "id": "W11-T16-Politics-government-intention",
+   "topic": "T16",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 1,
+   "items": [
+    "D453"
+   ],
+   "rationale": "Why government intention: Kast's broadcast promise of lower TAG tolls and electricity bills from January. One mention."
+  },
+  {
+   "id": "W11-T17-Politics-agenda-tool-used-budget",
+   "topic": "T17",
+   "stream": "Politics",
+   "concept": "Agenda tool used (budget)",
+   "strength": 1,
+   "items": [
+    "D454"
+   ],
+   "rationale": "Why agenda tool (budget): Ley Cholito funding and regional-government funds restored in the mixed committee. One source."
+  }
+ ],
+ "signals": [
+  {
+   "topic": "T08",
+   "stream": "Problem",
+   "prev": 3,
+   "proposed": 3,
+   "concepts": [
+    "Focusing event"
+   ],
+   "items": [
+    "D347",
+    "D344",
+    "D345"
+   ],
+   "rationale": "Stays 3. The Senate's rejection of Agriculture (20 Nov) and the Chamber's rejection of four ministries at third reading (23 Nov) are budget focusing events under the reviewer's rule, from three sources. With the law passed on 25 Nov the stream should fall next week."
+  },
+  {
+   "topic": "T08",
+   "stream": "Politics",
+   "prev": 3,
+   "proposed": 3,
+   "concepts": [
+    "Coalition or vote",
+    "Agenda tool used (budget)",
+    "Organised forces"
+   ],
+   "items": [
+    "D350",
+    "D348",
+    "D346",
+    "D351",
+    "D357",
+    "D349",
+    "D352",
+    "D355",
+    "D356",
+    "D353",
+    "D354"
+   ],
+   "rationale": "Stays 3, and the window closes with a decision taken: Congress dispatched Budget 2027 on 25 Nov (Chamber 113–9–9, Senate 44–4) after a mixed committee that restored every rejected line. The coalition-or-vote and budget-tool checks are each at 3; the unions' fight over pay and contrata staff (2) is the next fiscal issue and is noted for W12."
+  },
+  {
+   "topic": "T14",
+   "stream": "Problem",
+   "prev": 2,
+   "proposed": 3,
+   "concepts": [
+    "Focusing event",
+    "Feedback"
+   ],
+   "items": [
+    "D361",
+    "D363",
+    "D368"
+   ],
+   "rationale": "Raised 2→3. The national teachers' strike of 24 Nov against the cuts is a focusing event under the budget rule (Cooperativa, El Mostrador), on top of the earlier rejections. The reviewer may prefer 2 if a union strike is read as organised forces rather than a problem-stream event; the turnout is disputed."
+  },
+  {
+   "topic": "T14",
+   "stream": "Politics",
+   "prev": 3,
+   "proposed": 3,
+   "concepts": [
+    "Agenda tool used (budget)",
+    "Organised forces",
+    "Coalition or vote",
+    "Government intention"
+   ],
+   "items": [
+    "D358",
+    "D359",
+    "D360",
+    "D329",
+    "D362",
+    "D364",
+    "D331",
+    "D366",
+    "D367",
+    "D365",
+    "D330"
+   ],
+   "rationale": "Stays 3, and the window closes with a decision taken: the Education line passed within the budget law of 25 Nov with Yo Elijo Mi PC restored and up to 40,000 SLEP hours. The Constitutional Court also cleared the SLEP postponement bill (26 Nov). The teachers' mobilisation continues, so the topic may reopen over SLEP staffing in March."
+  },
+  {
+   "topic": "T07",
+   "stream": "Problem",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Frame consensus"
+   ],
+   "items": [
+    "D373",
+    "D374"
+   ],
+   "rationale": "Stays 2 on frame consensus: two editorials (DF, La Tercera) share the female-employment frame of the bill's sponsors. This answers the W10 query: the stream now has items, so the carry rule does not apply."
+  },
+  {
+   "topic": "T07",
+   "stream": "Politics",
+   "prev": 3,
+   "proposed": 3,
+   "concepts": [
+    "Coalition or vote",
+    "Government intention"
+   ],
+   "items": [
+    "D370",
+    "D371",
+    "D369",
+    "D341",
+    "D376",
+    "D372",
+    "D375"
+   ],
+   "rationale": "Stays 3, and the window closes with a decision taken: the Senate approved Sala Cuna Universal 27–13–1 on 25 Nov and sent it to promulgation. Kast's national broadcast and the rollout plan follow from the decision."
+  },
+  {
+   "topic": "T04",
+   "stream": "Problem",
+   "prev": 3,
+   "proposed": 3,
+   "concepts": [
+    "Focusing event",
+    "Feedback",
+    "Frame consensus"
+   ],
+   "items": [
+    "D378",
+    "D379",
+    "D382",
+    "D380",
+    "D381",
+    "D391",
+    "D392",
+    "D393"
+   ],
+   "rationale": "Stays 3. The 1,886 decrees handed to the committee widened the case (focusing event, 3), with feedback from four sources and cross-side agreement that the reductions were an error."
+  },
+  {
+   "topic": "T04",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 1,
+   "concepts": [
+    "Coalition or vote",
+    "Government approval"
+   ],
+   "items": [
+    "D385",
+    "D384",
+    "D386",
+    "D387",
+    "D388",
+    "D389",
+    "D390",
+    "D312",
+    "D314",
+    "D326",
+    "D325",
+    "D394",
+    "D377",
+    "D338",
+    "D339",
+    "D383"
+   ],
+   "rationale": "Proposed 2→1, and the window starts closing. Protocol: lower politics by one when coalition arithmetic suggests blocking. Counts this week put the accusation short (about 67 for against 71; La Tercera, 25 Nov), the PNL votes as a bloc against, two PDG deputies are on leave covering the vote, and Kast still backs Rabat (executive signal against the move). Public opinion is against the minister (24% in Cadem), which is why this is not lower. The floor vote on Mon 30 Nov decides: if the accusation passes the Chamber, politics returns to 2 or 3."
+  },
+  {
+   "topic": "T06",
+   "stream": "Problem",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Salience"
+   ],
+   "items": [
+    "D420"
+   ],
+   "rationale": "Stays 2 (carried, with a salience mention). INE's 10.0% for Aug–Oct, the first double-digit rate since 2021, was published on 27 Nov and will be coded in W12, where it is likely to raise the stream."
+  },
+  {
+   "topic": "T06",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 2,
+   "concepts": [
+    "Government intention",
+    "Organised forces",
+    "Coalition or vote"
+   ],
+   "items": [
+    "D414",
+    "D415",
+    "D416",
+    "D417",
+    "D418",
+    "D419"
+   ],
+   "rationale": "Proposed 1→2, so the employment window reopens. The reviewer set 1 in W10 because there was no government move; this week the executive named employment its emergency with a 100-day test (El Mostrador, Infobae), the hourly-contract bill advanced in the Senate Labour Committee (Pauta), and Sofofa and the CPC put jobs at the top of their agenda. The move is an executive priority with existing tools, no new measure; if the reviewer reads it as words only, keep 1."
+  },
+  {
+   "topic": "T22",
+   "stream": "Problem",
+   "prev": 3,
+   "proposed": 3,
+   "concepts": [
+    "Indicator change",
+    "Salience"
+   ],
+   "items": [
+    "D421",
+    "D422",
+    "D316",
+    "D423",
+    "D424",
+    "D334"
+   ],
+   "rationale": "Stays 3: the peso's slide to about 1,041 per dollar and copper's fall add to the Q3 contraction (several sources)."
+  },
+  {
+   "topic": "T22",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 1,
+   "concepts": [
+    "Government intention",
+    "Events within government",
+    "Coalition or vote"
+   ],
+   "items": [
+    "D425",
+    "D323",
+    "D426"
+   ],
+   "rationale": "Stays 1: Kast's call to invest and the PPD's interpellation push are not a growth plan; the government's employment push is coded under T06."
+  },
+  {
+   "topic": "T18",
+   "stream": "Problem",
+   "prev": 1,
+   "proposed": 2,
+   "concepts": [
+    "Focusing event",
+    "Salience",
+    "Feedback"
+   ],
+   "items": [
+    "D437",
+    "D439",
+    "D440",
+    "D442"
+   ],
+   "rationale": "Raised 1→2. Snowmelt floods isolated 2,032 people (focusing event, 3) and a heat wave brought fire alerts; La Tercera warns of a hard fire season. Kept at 2 rather than 3 because the floods are regional and the fire season has not started."
+  },
+  {
+   "topic": "T18",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 1,
+   "concepts": [
+    "Government intention"
+   ],
+   "items": [
+    "D438",
+    "D441"
+   ],
+   "rationale": "Stays 1 although the government-intention check is 2: the preventive emergency and the air tanker are operational responses under existing powers, with no policy change on the table. Raising politics to 2 would flag a window for a decision already taken."
+  },
+  {
+   "topic": "T24",
+   "stream": "Problem",
+   "prev": 1,
+   "proposed": 1,
+   "concepts": [
+    "Feedback"
+   ],
+   "items": [
+    "D427",
+    "D428"
+   ],
+   "rationale": "Stays 1 although the feedback check is 2: the Comptroller asked for explanations on the OpenAI memorandum (due about 4 Dec) without a finding. Raise to 2 if the Comptroller objects; that would make Science a potential window by rule."
+  },
+  {
+   "topic": "T24",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Events within government",
+    "Agenda tool used (budget)"
+   ],
+   "items": [
+    "D429",
+    "D430",
+    "D432",
+    "D333",
+    "D431"
+   ],
+   "rationale": "Stays 2: the minister stays with La Moneda's backing, the undersecretary post is filled on an acting basis, and the Science line was restored 26–0."
+  },
+  {
+   "topic": "T25",
+   "stream": "Problem",
+   "prev": 0,
+   "proposed": 1,
+   "concepts": [
+    "Frame consensus",
+    "Salience"
+   ],
+   "items": [
+    "D321",
+    "D436",
+    "D435"
+   ],
+   "rationale": "Raised 0→1: commentators from different sides (Rincón, Peña) converge on treating this as a clinical question rather than an age bar, and a long podcast took it up. No event, indicator or report; the W10 question on counting the failed 21–21 vote stays open."
+  },
+  {
+   "topic": "T25",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Government intention",
+    "Coalition or vote"
+   ],
+   "items": [
+    "D433",
+    "D434",
+    "D337"
+   ],
+   "rationale": "Stays 2: Minsal will revise its guidelines and circulars after the glosa failed, under a PNL threat of an accusation against the Health Minister."
+  },
+  {
+   "topic": "T01",
+   "stream": "Problem",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Indicator change",
+    "Focusing event",
+    "Feedback"
+   ],
+   "items": [
+    "D443",
+    "D444",
+    "D445",
+    "D342"
+   ],
+   "rationale": "Stays 2: the prosecutors' organised-crime report (homicides down, drug markets up) and two large police operations."
+  },
+  {
+   "topic": "T03",
+   "stream": "Problem",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0."
+  },
+  {
+   "topic": "T03",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 2,
+   "concepts": [
+    "Government intention"
+   ],
+   "items": [
+    "D447",
+    "D448"
+   ],
+   "rationale": "Raised 1→2: a 13th expulsion flight and the announced voluntary-departure bill (Cooperativa, BioBio). Problem falls to 0, so no window."
+  },
+  {
+   "topic": "T02",
+   "stream": "Politics",
+   "prev": 3,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 3→2. Only a government crime balance (problem stream) was found this week."
+  },
+  {
+   "topic": "T05",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 1,
+   "concepts": [
+    "National mood"
+   ],
+   "items": [
+    "D449"
+   ],
+   "rationale": "2→1: no politics item since W9 apart from one DF editorial on the fiscal cost of pensions (mood, 1). The window closed in W10."
+  },
+  {
+   "topic": "T09",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Agenda tool used (budget)"
+   ],
+   "items": [
+    "D450"
+   ],
+   "rationale": "Stays 2 (closed topic): the Ricarte Soto amount was confirmed in the final budget."
+  },
+  {
+   "topic": "T10",
+   "stream": "Problem",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0."
+  },
+  {
+   "topic": "T10",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0."
+  },
+  {
+   "topic": "T11",
+   "stream": "Problem",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0."
+  },
+  {
+   "topic": "T11",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 1,
+   "concepts": [],
+   "items": [],
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 2→1."
+  },
+  {
+   "topic": "T12",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0."
+  },
+  {
+   "topic": "T13",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 1,
+   "concepts": [],
+   "items": [],
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 2→1. One SII revenue headline is coded in the problem stream."
+  },
+  {
+   "topic": "T15",
+   "stream": "Problem",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0."
+  },
+  {
+   "topic": "T16",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 1,
+   "concepts": [
+    "Government intention"
+   ],
+   "items": [
+    "D453"
+   ],
+   "rationale": "2→1: the toll-refund law and No+TAG were W10; this week only Kast's broadcast promise of lower tolls and bills (1). Follows the second check's W10 suggestion."
+  },
+  {
+   "topic": "T17",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Agenda tool used (budget)"
+   ],
+   "items": [
+    "D454"
+   ],
+   "rationale": "Stays 2: Ley Cholito and regional-government funds restored in the mixed committee (one item, plus W10's items within the carry period)."
+  },
+  {
+   "topic": "T19",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 2,
+   "concepts": [
+    "Government intention"
+   ],
+   "items": [
+    "D455"
+   ],
+   "rationale": "Raised 1→2: the OAS approved Chile's TIAR initiative 14–2–1 (El Mostrador). One source but a decision in a multilateral body; problem 0, so no window."
+  },
+  {
+   "topic": "T21",
+   "stream": "Problem",
+   "prev": 3,
+   "proposed": 1,
+   "concepts": [
+    "Feedback"
+   ],
+   "items": [
+    "D456",
+    "D324"
+   ],
+   "rationale": "Proposed 3→1, as W10 anticipated: the window closed with Ley 21.857; what remains is feedback (59% disagree with the truckers' deal; a coalition senator's criticism). Kept at 1 below its feedback check (2): feedback on a decision already taken does not reopen the problem; the reviewer may prefer 2."
+  },
+  {
+   "topic": "T21",
+   "stream": "Politics",
+   "prev": 3,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Proposed 3→2 as an exception to the carry rule: no new politics item this week (the rule would carry 3), but the window closed with Ley 21.857 and the reviewer noted on 18 Nov that the agreement itself may have closed the window. The reviewer may prefer 3 (strict carry) until W13."
+  },
+  {
+   "topic": "T26",
+   "stream": "Problem",
+   "prev": null,
+   "proposed": 2,
+   "concepts": [
+    "Feedback",
+    "Indicator change"
+   ],
+   "items": [
+    "D458",
+    "D459"
+   ],
+   "rationale": "New topic at 2: a CNEP study on public-sector medical leave (DF) and a 22% fall in isapres' leave-subsidy spending (El Dínamo), two independent first-hand sources, after La Tercera's editorial (reviewer lead 5)."
+  },
+  {
+   "topic": "T26",
+   "stream": "Politics",
+   "prev": null,
+   "proposed": 1,
+   "concepts": [
+    "Organised forces"
+   ],
+   "items": [
+    "D457"
+   ],
+   "rationale": "New topic at 1: unions are pressing Minsal to soften the bill (second-hand, La Tercera's editorial); no government step or vote found this week."
+  },
+  {
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "prev": null,
+   "proposed": null,
+   "concepts": [
+    "Government approval",
+    "Events within government",
+    "Coalition or vote",
+    "National mood",
+    "Government intention"
+   ],
+   "items": [
+    "D395",
+    "D396",
+    "D313",
+    "D315",
+    "D336",
+    "D397",
+    "D398",
+    "D399",
+    "D400",
+    "D412",
+    "D317",
+    "D401",
+    "D402",
+    "D403",
+    "D407",
+    "D408",
+    "D409",
+    "D318",
+    "D322",
+    "D327",
+    "D328",
+    "D332",
+    "D335",
+    "D340",
+    "D319",
+    "D320",
+    "D411",
+    "D410",
+    "D343"
+   ],
+   "rationale": "Approval rebounded slightly (Criteria 23%, Cadem 28%) but stays under 30%, which weighs against unpopular executive moves (used to hold T04 politics down only through the vote count, not approval). Kast ruled out a cabinet change and set a 100-day test to 11 March. Both blocs split: Republicans against Chile Vamos, the PS against the PPD over Caso Firmas and against PC/DC/PPD over the budget deal. Caso Firmas is coded as a cross-cutting problem-stream event on trust in Congress; the Thursday frame asked whether it needs its own topic: proposed no, because no policy decision is attached beyond the Senate board's own measures of 23 Nov."
+  },
+  {
+   "topic": "T01",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0 (added by the second check)."
+  },
+  {
+   "topic": "T17",
+   "stream": "Problem",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0 (added by the second check)."
+  }
+ ],
+ "topicUpdates": {
+  "T04": {
+   "status": "closing",
+   "statusLabel": "Closing: votes slipping before the 30 Nov floor vote",
+   "closeWeek": 11,
+   "closing": "Coalition arithmetic suggests blocking: PDG absences, the PNL voting as a bloc against, Kast backing Rabat (D385, D386, D314, D390)",
+   "reopen": "The Chamber approving the accusation on 30 Nov, or Rabat resigning",
+   "timing": "Committee report 27 Nov (3–2 to approve, W12); Chamber floor vote Mon 30 Nov",
+   "changed": "Problem stays 3: the committee received 1,886 reduction decrees (23 Nov) and a court gave Justice 72 hours on one case. Politics proposed 2→1: counts put the accusation short (about 67 for, 71 against or abstaining), the PNL will vote against as a bloc and two PDG deputies are on medical leave covering the vote, one with a disputed certificate. Window starts closing; the 30 Nov vote decides.",
+   "politics": "Defence filed 20 Nov; committee sessions from 23 Nov. La Tercera count (25 Nov): about 67 for, 71 against or abstaining; PNL bloc against; PDG undecided with Jiles and Parisi on leave; Teao (Ind-UDI) wavering. Rabat's approval 24% (Cadem) and 17% (Criteria)."
+  },
+  "T06": {
+   "status": "problem",
+   "statusLabel": "Problem window (reopened)",
+   "type": "Problem window",
+   "openWeek": 11,
+   "closeWeek": null,
+   "closing": null,
+   "reopen": null,
+   "timing": "INE unemployment (Aug–Oct) published 27 Nov: 10.0%; 100-day test to 11 Mar 2027",
+   "changed": "Politics proposed 1→2: Kast named employment the government's emergency and set a 100-day test to 11 March; the hourly-contract bill advanced in the Senate Labour Committee; Sofofa proposed a tripartite jobs pact. With problem at 2, the window the reviewer saw closing in W10 reopens. INE's 10.0% (27 Nov) will be coded in W12.",
+   "politics": "Executive priority with existing tools: 'Chile Despega con Más Pega' hiring subsidies (about 33,000 granted), the hourly-contract bill, Empleo 360 from January. Sofofa's 'Trabajo 3x3' pact; the CPC calls unemployment the main crisis."
+  },
+  "T07": {
+   "status": "closed",
+   "statusLabel": "Closed (decision taken: Sala Cuna law dispatched 25 Nov)",
+   "closeWeek": 11,
+   "closing": "Decision taken: the Senate approved Sala Cuna Universal 27–13–1 on 25 Nov and sent it to promulgation (D370, D371)",
+   "reopen": "Delays in promulgation or implementation, or the promised 20% copayment-cap bill",
+   "timing": "Promulgation and publication pending; in force six months after publication, phased in over four years",
+   "changed": "Window closed with a decision taken: the Senate approved the bill 27–13–1 on 25 Nov after a one-day delay, with no mixed committee. Kast celebrated it in a national broadcast. Problem stays 2 on two editorials sharing the female-employment frame.",
+   "politics": "Senate 27–13–1 (25 Nov), separate votes 28–17, 29–13, 24–14. Financing: 0.30% offset by 0.15% from individual unemployment accounts and 0.15% from the solidarity fund. A 20% copayment cap promised before year-end."
+  },
+  "T08": {
+   "status": "closed",
+   "statusLabel": "Closed (decision taken: Budget 2027 dispatched 25 Nov)",
+   "closeWeek": 11,
+   "closing": "Decision taken: Congress dispatched Budget 2027 on 25 Nov (Chamber 113–9–9, Senate 44–4; D350)",
+   "reopen": "The public-sector pay bill, contrata non-renewals, or a mid-year spending cut",
+   "timing": "Budget law to be promulgated; public-sector pay bill expected about 30 Nov–1 Dec",
+   "changed": "Window closed with a decision taken. The Senate rejected Agriculture (20 Nov) and the Chamber four ministries at third reading (23 Nov); the mixed committee restored every line on 24 Nov and Congress dispatched the budget on 25 Nov. Real spending growth 1.7%, structural deficit 1.8% of GDP. Pay talks (4.6% offer, 26 Nov) and a contrata circular open the next fiscal dispute.",
+   "problem": "Senate rejected the Agriculture line on two 14–14 ties (20 Nov); the Chamber rejected four ministries (Culture, Agriculture, Women, Interior) and other lines at third reading (23 Nov).",
+   "politics": "Mixed committee restored all lines (24 Nov; Indap +CLP 10bn, Sence CLP 131bn, memory sites CLP 1,879m). Chamber 113–9–9 and Senate 44–4 on 25 Nov. Debt authorisation up to US$25bn. Opposition split over the deal."
+  },
+  "T14": {
+   "status": "closed",
+   "statusLabel": "Closed (decision taken: Education line in Budget 2027)",
+   "closeWeek": 11,
+   "closing": "Decision taken: the Education line passed within Budget 2027 on 25 Nov, with Yo Elijo Mi PC restored and up to 40,000 SLEP hours (D358, D360, D350)",
+   "reopen": "SLEP staffing cuts at the start of the school year, a new teachers' strike, or the SLEP postponement law",
+   "timing": "SLEP postponement law to be published before 1 Dec; school year starts March 2027",
+   "changed": "Window closed with a decision taken on the budget line. Problem proposed 2→3 on the national teachers' strike of 24 Nov; politics stays 3. The Constitutional Court cleared the SLEP postponement bill on 26 Nov. The teachers' mobilisation over 83,000 SLEP hours continues.",
+   "politics": "Senate +CLP 47,927m for Education (25–2); Chamber kept Yo Elijo Mi PC; mixed committee up to 40,000 SLEP hours. TC rejected the opposition's challenge to the SLEP postponement bill."
+  },
+  "T21": {
+   "changed": "Problem proposed 3→1 and politics 3→2 after the window closed with Ley 21.857: what remains is feedback on the truckers' deal (59% disagree, Criteria) and a coalition senator's criticism. No new government step."
+  },
+  "T22": {
+   "changed": "Problem stays 3: the peso slid to about 1,041 per dollar and copper fell about 18% in November. Politics stays 1: a call to invest at Sofofa and the PPD's interpellation push, no growth plan.",
+   "timing": "Imacec October 1 Dec; November CPI 7 Dec; monetary policy meeting 15 Dec"
+  },
+  "T24": {
+   "changed": "Politics stays 2: Minister Lincolao stays with La Moneda's backing; Carolina Calvo is acting undersecretary; the Science line was restored 26–0. Problem stays 1: the Comptroller gave ten working days to explain the OpenAI memorandum (about 4 Dec).",
+   "timing": "Comptroller's deadline on the OpenAI memorandum about 4 Dec"
+  },
+  "T25": {
+   "changed": "Problem 0→1 on converging commentary (Rincón, Peña); politics stays 2 as Minsal will revise its guidelines after the glosa failed, under a PNL threat of an accusation against Chomali. The final budget carries no ban.",
+   "timing": "Minsal guideline review (no date)"
+  },
+  "T18": {
+   "changed": "Problem 1→2: snowmelt floods isolated 2,032 people in Atacama and Coquimbo (preventive emergency to 31 Jan 2027) and a heat wave brought fire alerts. Politics stays 1: operational responses only.",
+   "timing": "Preventive emergency in Atacama and Coquimbo to 31 Jan 2027; fire season from December"
+  },
+  "T03": {
+   "changed": "Politics 1→2 (13th expulsion flight; voluntary-departure bill announced); problem 1→0 under the carry rule."
+  },
+  "T19": {
+   "changed": "Politics 1→2: the OAS approved Chile's TIAR initiative 14–2–1 on 20 Nov; foreign ministers must meet within 75 days."
+  },
+  "T16": {
+   "changed": "Politics 2→1: only a broadcast promise of lower tolls and bills; the sixth electricity-subsidy round opens 7 Dec."
+  },
+  "T02": {
+   "changed": "Carry rule applied: no item in the stream for three weeks or more, so the level drops one step (see the signals)."
+  },
+  "T10": {
+   "changed": "Carry rule applied: no item in the stream for three weeks or more, so the level drops one step (see the signals)."
+  },
+  "T11": {
+   "changed": "Carry rule applied: no item in the stream for three weeks or more, so the level drops one step (see the signals)."
+  },
+  "T12": {
+   "changed": "Carry rule applied: no item in the stream for three weeks or more, so the level drops one step (see the signals)."
+  },
+  "T13": {
+   "changed": "Carry rule applied: no item in the stream for three weeks or more, so the level drops one step (see the signals)."
+  },
+  "T15": {
+   "changed": "Carry rule applied: no item in the stream for three weeks or more, so the level drops one step (see the signals)."
+  },
+  "T05": {
+   "changed": "Politics 2→1: only a DF editorial on the fiscal cost of pensions; window closed in W10."
+  },
+  "T01": {
+   "changed": "Problem stays 2 (organised-crime report, two police operations). Politics 1→0 under the carry rule."
+  },
+  "T17": {
+   "changed": "Politics stays 2 (Ley Cholito funding restored). Problem 1→0 under the carry rule."
+  }
+ },
+ "newTopics": [
+  {
+   "id": "T26",
+   "name": "Medical-leave (licencias médicas) reform",
+   "short": "Medical leave",
+   "ministry": "Salud / Trabajo / Hacienda",
+   "cap": "3 Health",
+   "status": "watch",
+   "statusLabel": "Watch: problem only",
+   "type": "—",
+   "coupling": "—",
+   "opened": null,
+   "timing": "No vote scheduled; Minsal weighing changes",
+   "openWeek": null,
+   "closeWeek": null,
+   "problem": "A CNEP study finds public workers take twice as many leaves as private-sector workers and that two unpaid days would cut short leaves by 52% (DF, 26 Nov); isapres' leave-subsidy spending fell 22% in H1 2026 (El Dínamo).",
+   "politics": "The bill (two unpaid days for all leaves, ending the public-sector exemption) is under pressure from public-sector and health unions; La Tercera's editorial (20 Nov) asks to keep its core. No government step found this week.",
+   "frames": "Abuse and fiscal cost (business press, CNEP) vs. workers' health and rights (unions). Not converging.",
+   "brokers": [],
+   "entrepreneurs": [
+    "CNEP",
+    "La Tercera editorial board"
+   ],
+   "changed": "New topic from reviewer lead 5 (La Tercera editorial) confirmed by two further sources this week (DF, El Dínamo); the PDG deputies' medical leaves before the Rabat vote kept the subject in the news."
+  }
+ ],
+ "policyChecks": {
+  "T06": {
+   "ideas": [
+    "Hiring subsidies ('Chile Despega con Más Pega', about 33,000 granted of 100,000)",
+    "Hourly-contract bill (approved in general in the Senate Labour Committee)",
+    "Empleo 360 programme from January 2027",
+    "Sofofa's tripartite 'Trabajo 3x3' pact: training, reconversion, flexibility",
+    "Faster public works and investment permits",
+    "Sala Cuna Universal as a female-employment measure"
+   ],
+   "entrepreneurs": [
+    "José Antonio Kast (100-day test)",
+    "Gustavo Rosende (Labour Undersecretary)",
+    "Rosario Navarro (Sofofa)",
+    "Susana Jiménez (CPC)",
+    "Claudio Orrego (RM governor, critic)"
+   ],
+   "bills": [
+    "Hourly-contract bill: approved in general by the Senate Labour Committee (Pauta, 25 Nov); boletín to verify"
+   ],
+   "evidence": "Several systematic reviews exist",
+   "applicability": "Medium",
+   "evidenceNote": "Meta-analyses of active labour-market programmes find hiring subsidies and training raise employment more over two to three years than in the first year; effects depend on targeting. No synthesis found on hourly contracts."
+  }
+ },
+ "approval": [
+  {
+   "poll": "Criteria",
+   "date": "2026-11-22",
+   "approve": 23,
+   "disapprove": 68
+  },
+  {
+   "poll": "Cadem",
+   "date": "2026-11-22",
+   "approve": 28,
+   "disapprove": 69
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-11-30",
+   "end": null,
+   "label": "Rabat accusation: Chamber floor vote (Mon 30 Nov, noon); committee report 3–2 to approve on 27 Nov",
+   "short": "Floor vote",
+   "lane": "Sentence reductions",
+   "topic": "T04",
+   "key": true
+  },
+  {
+   "date": "2026-11-30",
+   "end": "2026-12-01",
+   "label": "Public-sector pay bill to be filed (4.6% agreed with 13 of 16 unions on 27 Nov)",
+   "short": "Pay bill",
+   "lane": "Fiscal",
+   "topic": "T08",
+   "key": true
+  },
+  {
+   "date": "2026-12-01",
+   "end": null,
+   "label": "Deadline for municipalities to request postponement of SLEP transfers (law must be published first)",
+   "short": "SLEP deadline",
+   "lane": "Education",
+   "topic": "T14"
+  },
+  {
+   "date": "2026-12-01",
+   "end": null,
+   "label": "Imacec, October (Banco Central)",
+   "short": "Imacec",
+   "lane": "Growth and employment",
+   "topic": "T22",
+   "key": true
+  },
+  {
+   "date": "2026-12-04",
+   "end": null,
+   "label": "Comptroller's deadline for the Science ministry on the OpenAI memorandum (about ten working days from 18–20 Nov)",
+   "short": "Comptroller",
+   "lane": "Science ministry",
+   "topic": "T24"
+  },
+  {
+   "date": "2026-12-04",
+   "end": null,
+   "label": "INE wages and labour costs, October",
+   "short": "Wages",
+   "lane": "Growth and employment",
+   "topic": "T06"
+  },
+  {
+   "date": "2026-12-07",
+   "end": null,
+   "label": "November CPI (INE, 08:00)",
+   "short": "CPI",
+   "lane": "Growth and employment",
+   "topic": "T22"
+  },
+  {
+   "date": "2026-12-07",
+   "end": null,
+   "label": "Sixth electricity-subsidy application round opens",
+   "short": "Subsidy",
+   "lane": "Tolls and electricity",
+   "topic": "T16"
+  },
+  {
+   "date": "2026-12-15",
+   "end": null,
+   "label": "Monetary policy meeting (rate 4.5%; a rise is expected after the peso's slide)",
+   "short": "Rate decision",
+   "lane": "Growth and employment",
+   "topic": "T22",
+   "key": true
+  },
+  {
+   "date": "2026-12-16",
+   "end": null,
+   "label": "December Monetary Policy Report (IPoM), date to confirm",
+   "short": "IPoM",
+   "lane": "Growth and employment",
+   "topic": "T22"
+  },
+  {
+   "date": "2026-12-30",
+   "end": null,
+   "label": "INE unemployment, Sep–Nov (09:00), date to confirm",
+   "short": "INE",
+   "lane": "Growth and employment",
+   "topic": "T06",
+   "key": true
+  },
+  {
+   "date": "2026-11-21",
+   "end": "2027-01-31",
+   "label": "Preventive emergency for snowmelt floods in Atacama and Coquimbo",
+   "short": "Emergency",
+   "lane": "Emergencies",
+   "topic": "T18"
+  },
+  {
+   "date": "2027-02-03",
+   "end": null,
+   "label": "TIAR consultation organ: foreign ministers to meet within 75 days of 20 Nov (about 3 Feb)",
+   "short": "TIAR",
+   "lane": "Coalición de las Américas",
+   "topic": "T19"
+  },
+  {
+   "date": "2027-03-11",
+   "end": null,
+   "label": "Kast's first-year report; end of the 100-day test on employment",
+   "short": "100 days",
+   "lane": "Growth and employment",
+   "topic": "T06",
+   "key": true
+  },
+  {
+   "date": "2027-04-07",
+   "end": null,
+   "label": "Fuel price cap of Ley 21.857 expires",
+   "short": "Cap expires",
+   "lane": "Fuel prices",
+   "topic": "T21",
+   "key": true
+  }
+ ],
+ "context": {
+  "approvalNote": "Criteria 23% (+5) and Cadem 28% (+1) on 22 Nov: a small rebound from the record low of the previous week, still under 30%. Rabat is the lowest-rated minister (Cadem 24%, Criteria 17%).",
+  "problems": [
+   "Q3 GDP −1.1% y/y (18 Nov); the peso near CLP 1,041–1,050 per dollar and copper down about 18% in November.",
+   "Unemployment 9.8% in Jul–Sep; INE reported 10.0% for Aug–Oct on 27 Nov (W12).",
+   "Snowmelt floods isolated 2,032 people in Atacama and Coquimbo; heat wave and fire alerts from 24 Nov."
+  ],
+  "budget": "Budget 2027 dispatched on 25 Nov (Chamber 113–9–9, Senate 44–4) after the Senate rejected Agriculture (20 Nov), the Chamber rejected four ministries at third reading (23 Nov) and a mixed committee restored every line (24 Nov). Real spending growth 1.7%; structural deficit 1.8% of GDP. Public-sector pay: 4.6% offer on 26 Nov, deal on 27 Nov.",
+  "cabinet": "Back from Asia on 22 Nov, Kast ruled out a cabinet change and set a 100-day test to 11 March with employment first. Science: Undersecretary Rossi out (19 Nov), Carolina Calvo acting, Minister Lincolao stays. Caso Firmas: PS senators Castro and Vodanovic named suspects (25 Nov); Castro to leave the PS-PPD committee leadership."
+ },
+ "completeness": [
+  {
+   "story": "Rabat accusation: 1,886 decrees, Rabat absent, PDG medical leaves, PNL bloc; vote 30 Nov",
+   "status": "coded",
+   "items": [
+    "D378",
+    "D385",
+    "D386",
+    "D314"
+   ]
+  },
+  {
+   "story": "Caso Firmas: Castro takes responsibility; Castro and Vodanovic named suspects; PS removes Castro",
+   "status": "coded",
+   "items": [
+    "D404",
+    "D408",
+    "D409",
+    "D318"
+   ]
+  },
+  {
+   "story": "Budget 2027: Agriculture rejected, four ministries to a mixed committee, law dispatched 25 Nov",
+   "status": "coded",
+   "items": [
+    "D344",
+    "D347",
+    "D349",
+    "D350"
+   ]
+  },
+  {
+   "story": "Sala Cuna Universal becomes law (25 Nov); Kast's national broadcast",
+   "status": "coded",
+   "items": [
+    "D370",
+    "D371",
+    "D372"
+   ]
+  },
+  {
+   "story": "Sunday polls: Criteria 23%, Cadem 28%; Rabat the lowest-rated minister",
+   "status": "coded",
+   "items": [
+    "D395",
+    "D396",
+    "D383"
+   ]
+  },
+  {
+   "story": "Teachers' national strike (24 Nov); SLEP cuts; TC clears SLEP postponement",
+   "status": "coded",
+   "items": [
+    "D361",
+    "D362",
+    "D366"
+   ]
+  },
+  {
+   "story": "Kast back from Asia: 100-day test on employment, no cabinet change",
+   "status": "coded",
+   "items": [
+    "D397",
+    "D414",
+    "D415"
+   ]
+  },
+  {
+   "story": "Cabinet troubles: Science ministry (Lincolao, OpenAI), Chomali and the hormone-therapy rules",
+   "status": "coded",
+   "items": [
+    "D427",
+    "D429",
+    "D433"
+   ]
+  },
+  {
+   "story": "OAS approves Chile's TIAR initiative against organised crime",
+   "status": "coded",
+   "items": [
+    "D455"
+   ]
+  },
+  {
+   "story": "Coalition rifts: Republicans vs Chile Vamos; opposition split over the budget deal; peso above 1,040",
+   "status": "coded",
+   "items": [
+    "D401",
+    "D403",
+    "D422"
+   ]
+  },
+  {
+   "story": "Runners-up: Danstar freighter dispute with Argentina; cyberattack on the Foreign Ministry's visa system",
+   "status": "set aside",
+   "reason": "Foreign-policy and security incidents with no monitored policy decision; watch for a topic if either reaches Congress or a budget line."
+  },
+  {
+   "story": "Note",
+   "status": "set aside",
+   "reason": "Round-ups used: El Mostrador's ClicAM and 'Lo más visto', Ex-Ante via T13 and the talk shows coded on Thursday. Unholster and Ex-Ante's own newsletters could not be read (requests)."
+  }
+ ],
+ "discovery": [
+  "New topic T26 (medical-leave reform): reviewer lead 5 confirmed by La Tercera's editorial (20 Nov), a CNEP study (DF, 26 Nov) and isapres' accounts (El Dínamo, 26 Nov).",
+  "Agriculture (reviewer lead 4): the Senate's rejection of the Agriculture line (20 Nov) and the Chamber's 8–132 vote are coded as T08 budget focusing events; the mixed committee restored CLP 10bn to Indap on 24 Nov, so no separate topic. Iansa's end of beet-sugar processing (25 Nov) hits Ñuble: watch in W12.",
+  "Caso Firmas: kept cross-cutting (problem focusing event and coalition votes). Proposed not to add a topic: the Senate board adopted its own measures on 23 Nov and no policy decision is pending; 'Caso Firmas 2.0' (Parisi's certificate) is coded under T04.",
+  "Public-sector pay and contrata non-renewals: coded under T08 organised forces. Candidate topic if the pay bill (4.6%, agreed 27 Nov) or the contrata circular is contested in Congress.",
+  "Set aside: Hermosilla–Chadwick chats on judicial appointments (CIPER, 25–26 Nov), 'Pirata Gate' municipal fraud in Coquimbo, a femicide by a released aggressor in Villa Alemana, the Danstar freighter dispute, the Foreign Ministry cyberattack: one-off stories with no decision attached in the week.",
+  "Leads not confirmed: lead 1, no permanent Science undersecretary named (Carolina Calvo acting); lead 2, the La Tercera estimate of over US$1bn for the fuel measures was not found in 20–26 Nov sources (Ossandón put the truckers' deal at US$800–900m, D324); lead 6, Marisol Peña's and Rolf Lüders' columns predate the week (background); lead 7, Fontaine on De esto se habla is dated 19 Nov (W10 background); lead 8, no new coverage of the annulled literary prize in 20–26 Nov; lead 9, the sixth electricity-subsidy round opens 7 Dec (calendar). Leads 3, 4, 5 and 10 are coded or set aside above.",
+  "No reviewer decisions, source notes or week notes were found for W11 on the Signal Review page; W10's source notes (forward the La Tercera digest and El País list; transcribe Tele13 Radio originals; CIPER reports) were applied: CIPER's reports were all listed, the El País list could not be fetched without the pasted copy, and Tele13 Radio's originals remain unreachable.",
+  "Sources unread two weeks in a row: The Clinic (text and podcast), Unholster DataDriven, Radio Teletrece originals (CL-N11). El País Chile was blocked this week."
+ ],
+ "report": {
+  "intro": "In W11 (20–26 Nov) three windows closed with decisions taken on 25 Nov: the 2027 Budget (T08), the Education budget (T14) and Sala Cuna Universal (T07). Before the budget passed, the Senate rejected the Agriculture line and the Chamber rejected four whole ministries at third reading, which keeps the Budget problem stream (T08) at 3; a mixed committee restored every line. The Education problem stream (T14) rises to 3 on the teachers' national strike of 24 Nov. The Rabat accusation window (T04) starts closing: its politics stream is proposed down to 1 as counts turned against the accusation before the 30 Nov floor vote. Employment (T06) reopens as a problem window because the executive made jobs its declared priority with a 100-day test to 11 March. The week's frame was Caso Firmas and a divided opposition, Kast's low approval (Criteria 23%, Cadem 28%) and the slide of the peso; a new topic on medical-leave reform (T26) enters the watch list, and the carry rule lowered eleven dormant streams.",
+  "topics": {
+   "T08": "Window closed: decision taken. Problem 3, politics 3. The Senate dispatched the budget on 20 Nov with Agriculture rejected on two 14–14 ties; on 23 Nov the Chamber rejected Culture, Agriculture, Women and Interior and other lines; on 24 Nov the mixed committee accepted Hacienda's proposals restoring them (Indap +CLP 10bn); on 25 Nov Congress dispatched the law (Chamber 113–9–9, Senate 44–4). Real spending growth 1.7% and a structural deficit of 1.8% of GDP. Watch: the public-sector pay bill (4.6% agreed on 27 Nov) and the dispute over contrata non-renewals.",
+   "T14": "Window closed: decision taken on the Education line. Problem proposed 2→3, politics 3. The national teachers' strike of 24 Nov against the cuts and the loss of 83,000 SLEP hours is the problem-stream event; the final law kept Yo Elijo Mi PC's CLP 35bn and added up to 40,000 SLEP hours. The Constitutional Court cleared the SLEP postponement bill on 26 Nov. Watch: the SLEP postponement law (municipal requests by 1 Dec) and staffing at the start of the school year.",
+   "T07": "Window closed: decision taken. Problem 2, politics 3. The Senate approved Sala Cuna Universal 27–13–1 on 25 Nov and sent it to promulgation, after a one-day delay. Editorials frame it as a female-employment reform. Watch: promulgation, the promised 20% copayment cap and implementation over four years.",
+   "T04": "Window closing. Problem 3, politics proposed 2→1. The committee received 1,886 reduction decrees (23 Nov), but the count turned: about 67 for against 71 against or abstaining (La Tercera, 25 Nov), the PNL votes as a bloc against, and two PDG deputies are on medical leave covering the vote. Rabat's approval fell to 24% (Cadem). Watch: the Chamber floor vote on Mon 30 Nov; approval would move politics back up.",
+   "T06": "Window reopened (problem window). Problem 2, politics proposed 1→2. Kast named employment the government's emergency with a 100-day test to 11 March; the hourly-contract bill advanced in the Senate Labour Committee; Sofofa proposed a tripartite jobs pact. Watch: INE's 10.0% unemployment for Aug–Oct (27 Nov, W12) and whether new measures follow.",
+   "T21": "Problem proposed 3→1 and politics 3→2 after the window closed with Ley 21.857: what remains is feedback on the truckers' deal (59% disagree, Criteria). Watch: the price cap expires on 7 Apr 2027.",
+   "T18": "Problem 1→2: snowmelt floods isolated 2,032 people in Atacama and Coquimbo and a heat wave brought fire alerts; politics stays 1 (preventive emergency to 31 Jan 2027). Watch: the start of the fire season.",
+   "T25": "Problem 0→1 on converging commentary; politics 2. The final budget carries no ban on hormone therapy for minors; Minsal will revise its guidelines under a PNL threat of an accusation against the Health Minister.",
+   "T03": "Politics 1→2 (13th expulsion flight; a voluntary-departure bill announced); problem 1→0 under the carry rule. No window.",
+   "T19": "Politics 1→2: the OAS approved Chile's TIAR initiative against organised crime 14–2–1. No problem stream.",
+   "T26": "New topic: medical-leave reform. Problem 2 (CNEP study on public-sector leave; isapres' leave-subsidy spending −22%), politics 1 (union pressure on Minsal).",
+   "T16": "Politics 2→1: only a broadcast promise of lower tolls and electricity bills.",
+   "T05": "Politics 2→1: one editorial on the fiscal cost of pensions.",
+   "T02": "Carry rule: politics 3→2 (no politics item since before W9). Problem 1 on the government's crime balance.",
+   "T10": "Carry rule: both streams 1→0 (no items since before W9).",
+   "T11": "Carry rule: problem 1→0 and politics 2→1 (no items since before W9).",
+   "T12": "Carry rule: politics 1→0.",
+   "T13": "Carry rule: politics 2→1; problem 1 on SII tobacco revenue.",
+   "T15": "Carry rule: problem 1→0; politics 1 on one CAE column.",
+   "T01": "Problem stays 2 on the prosecutors' organised-crime report and two police operations; politics 1→0 under the carry rule.",
+   "T17": "Carry rule: problem 1→0; politics stays 2 (Ley Cholito funding restored in the mixed committee)."
+  }
+ },
+ "audit": {
+  "by": "second model (independent check)",
+  "date": "2026-11-27",
+  "applied": [
+   "Fourteen facts checked against their sources and confirmed (D370, D371, D350, D347, D378, D395, D456, D396, D383, D385, D437, D427, D455, D314, D422); every URL opened",
+   "Carry rule applied to two streams it had missed: T01 politics 1→0 and T17 problem 1→0 (eleven dormant streams in all; note and intro corrected)",
+   "T21 politics set to 2 instead of 1: a two-step drop with no new items has no basis in the protocol; kept below the strict carry level of 3 as a labelled exception (see forReviewer)",
+   "Report intro corrected: Education was not among the rejected lines; T14 problem rises on the teachers' strike",
+   "D326 quote replaced with a verbatim phrase under 15 words; D350 quote attributed to Sen. Claudia Pascual (PC); D371 quote dropped (attributed to Senate communications, not a person)",
+   "D422: 'highest since 2022' replaced with 'near the record of CLP 1,051', as in the source",
+   "D343 (a former ambassador's commentary) removed from the cross-cutting government-intention check",
+   "Single non-first-hand checks lowered to 1: T18 problem salience (one editorial) and T01 problem indicator change (an editorial summarising the prosecutors' report)"
+  ],
+  "forReviewer": [
+   "T04 politics 2→1 (window closing) on coalition arithmetic before the 30 Nov vote; note the threshold is a majority of deputies present, so absences cut both ways",
+   "T06 politics 1→2 reopens the employment window on an executive priority without new measures. Keep 1?",
+   "T14 problem 2→3: should a union strike against cuts count as a budget focusing event at 3 when turnout is disputed (10,000 vs about 1,000)?",
+   "T07, T08 and T14 closed with decisions taken on 25 Nov; T14's teachers' mobilisation may reopen it in March",
+   "Carry rule applied to eleven dormant streams that earlier runs had held; T09 problem (no items W9–W11) was not dropped again after falling in W10. Apply the rule this strictly?",
+   "T21: problem 1 sits below its feedback check (2); politics 2 is an exception to the strict carry (3)",
+   "T05 and T16 politics 2→1 rest on weak items within the carry period: a judgement, not a rule",
+   "T04 problem: the 1,886 decrees are both the focusing event (D378) and feedback (D379, other outlets). One event counted twice?",
+   "T18 focusing event at 3 includes heat-wave alerts (D439) with no fire; T18 politics kept at 1 although its check is 2 (operational response)",
+   "T24 problem kept at 1 although its feedback check is 2 (Comptroller asked for explanations, no finding); raising it would flag Science as a window",
+   "T07 problem frame consensus rests on two editorials from the same side of the spectrum",
+   "T22 indicator change includes Auth's commentary (D316), not an indicator release",
+   "Single first-hand sources at 2: T19 (D455), T25 government intention (D433), T24 budget tool (D431), T26 problem checks",
+   "Same outlet, two quotes in one topic: CNN Chile cross-cutting (D315 Tolerancia Cero, D407 web) and El Mostrador T04 (D386, D394 Al Pan Pan). Is a programme a separate source?",
+   "The T04 signal's 'Kast still backs Rabat' rests on W10 and the 26 Nov reports; no W11 item quotes him",
+   "New topic T26 (medical-leave reform); Caso Firmas kept cross-cutting rather than a topic"
+  ]
+ }
 }
