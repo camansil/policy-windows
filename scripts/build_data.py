@@ -518,7 +518,7 @@ for wf in weekly_files:
     for it in W.get("items", []):
         it = dict(it); it.setdefault("context", ""); it.setdefault("quote", ""); it["week"] = wk["id"]
         items.append(it)
-    reviews.append(dict(week=wk["id"], label=wk["label"], status=W.get("reviewStatus", "proposed"),
+    reviews.append(dict(week=wk["id"], label=wk["label"], status=W.get("reviewStatus", "proposed"), reviewNote=W.get("reviewNote", ""),
                         note=W.get("note", ""), signals=W.get("signals", []),
                         conceptSignals=W.get("conceptSignals", [])))
     discovery += [dict(week=wk["id"], text=d) for d in W.get("discovery", [])]
@@ -613,7 +613,7 @@ METHOD = dict(
         "Budget topics count in the problem stream only when there is an event: a cut that draws coverage, a line rejected or not approved, a failed vote or a deadlock. Routine budget debate is technical and is coded in the politics stream (from W10, reviewer's rule).",
     ],
     limitations=[
-        f"{latest['id']} levels are proposed and await human review (Review tab). Earlier weeks were rated by one analyst without double coding.",
+        (f"{latest['id']} levels are proposed and await human review (Review tab)." if reviews[-1]["status"] == "proposed" else (reviews[-1].get("reviewNote") or f"{latest['id']} levels were reviewed by a person.")) + " Earlier weeks were rated by one analyst without double coding.",
         "W9 collection searched by topic rather than sweeping each source: it missed the national truckers' strike, the withdrawal of the fuel bill and a student march, all added by the reviewer on 16 Nov. 25 of 33 logged news, TV, talk-show, podcast and poll sources produced no item. From W10 each run sweeps every source, records headlines scanned per source and runs a completeness check.",
         "W10 is a partial week (13–16 Nov), run early on Monday 16 Nov; the Friday run completes it.",
         "Audio and video sources (talk shows, podcasts, radio) were read through their written coverage; no transcription yet. No written coverage was found for Tolerancia Cero (15 Nov), Radio Duna, Al Pan Pan, Lo Que Importa or the matinales this week.",
@@ -646,7 +646,7 @@ data = dict(
               reviewUrl="https://claude.ai/artifact/RWMPPYMYwcmQ9hfegbZtPh",
               headline=f"{len(windows)} policy windows are open in Chile: {n_prob} opened by a problem, {n_pol} by politics. The fuel-price window is likely to close this week with a law; approval fell to new lows.",
               topicsHeadline="Three windows have no evidence-based alternative in circulation yet, including the new one on fuel prices.",
-              interim=interim, note=("Pilot run. The latest week's levels are proposed and await review." if (reviews and reviews[-1]["status"] == "proposed") else "Pilot run. Levels are reviewed by a person each week.") + " A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."),
+              interim=interim, note=("Pilot run. The latest week's levels are proposed and await review." if (reviews and reviews[-1]["status"] == "proposed") else ("Pilot run. The latest week was published after a partial review: " + reviews[-1]["reviewNote"].split(": ", 1)[-1] if reviews and reviews[-1]["status"] == "partly reviewed" and reviews[-1].get("reviewNote") else "Pilot run. Levels are reviewed by a person each week.")) + " A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."),
     weeks=weeks, statusLabels=STATUS, levels=LEVELS, topics=TOPICS, policyChecks=POLICY_CHECKS,
     calendar=calendar, approval=approval, context=context, method=METHOD, report=report, reviews=reviews, discovery=discovery, stories=stories, coverage=coverage,
     items=items,

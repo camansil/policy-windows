@@ -6,13 +6,13 @@ T04,Administrative sentence reductions ('caso Rabat'),Justicia y DDHH,12 Law & C
 T05,Pension funds D and E losses,Trabajo y Previsión Social,13 Social Welfare,1,1,Closed (attention faded),Problem window,Consequential,"Problem, W7",Unpredictable,7,10
 T06,Employment recovery,Trabajo y Previsión Social,5 Labor,2,2,Problem window (reopened),Problem window,Consequential,"Problem, before the period",INE unemployment (Aug–Oct) published 27 Nov: 10.0%; 100-day test to 11 Mar 2027,11,
 T07,Sala Cuna Universal (Boletín 14.782-13),Trabajo / Mujer,5 Labor,2,3,Closed (decision taken: Sala Cuna law dispatched 25 Nov),Political window,Doctrinal (employment frame),"Politics, before the period","Promulgation and publication pending; in force six months after publication, phased in over four years",1,11
-T08,Budget 2027 and fiscal consolidation,Hacienda / Dipres,1 Macroeconomics,3,3,Closed (decision taken: Budget 2027 dispatched 25 Nov),Political window,Doctrinal,"Politics, W4",Budget law to be promulgated; public-sector pay bill expected about 30 Nov–1 Dec,4,11
+T08,Budget 2027 and fiscal consolidation,Hacienda / Dipres,1 Macroeconomics,1,1,Closed (decision taken: Budget 2027 dispatched 25 Nov),Political window,Doctrinal,"Politics, W4",Budget law to be promulgated; public-sector pay bill expected about 30 Nov–1 Dec,4,11
 T09,"Health budget: Ricarte Soto, immunisation, primary care",Salud,3 Health,1,2,Closed (decision taken in both chambers),Political window,"Doctrinal, with problem counter-mobilisation","Politics, W4",Predictable (30 Nov),4,10
 T10,Surgical waiting lists,Salud,3 Health,0,0,No window,—,—,—,Unpredictable,,
 T11,Primary-care mental health,Salud,3 Health,0,1,Watch: politics only,—,—,—,Predictable (30 Nov),,
 T12,Specific excise tax on vapes,Hacienda / Salud,3 Health,0,0,No window (bill not filed),—,—,Policy first (June),Unpredictable (no bill),,
 T13,Tobacco contraband and Customs,Hacienda,12 Law & Crime,1,1,"Closed (Ley 21.850, 17 Oct)",Political window,Doctrinal,Background,Predictable (30 Nov),,6
-T14,"Education budget (SLEP, Yo Elijo Mi PC, Junji/Junaeb)",Educación,6 Education,3,3,Closed (decision taken: Education line in Budget 2027),Political window,Doctrinal,"Politics, W4",SLEP postponement law to be published before 1 Dec; school year starts March 2027,4,11
+T14,"Education budget (SLEP, Yo Elijo Mi PC, Junji/Junaeb)",Educación,6 Education,1,2,Closed (decision taken: Education line in Budget 2027),Political window,Doctrinal,"Politics, W4",SLEP postponement law to be published before 1 Dec; school year starts March 2027,4,11
 T15,CAE/FES student debt,Educación,6 Education,0,1,No window,—,—,Policy first (2025),Unpredictable,,
 T16,Tolls and electricity tariffs,Obras Públicas / Energía,10 Transportation / 8 Energy,1,1,Watch: politics only,—,—,"Politics, W6",Predictable (1 Jan 2027),,8
 T17,Regional funding and Ley Cholito,Interior (Subdere),20 Government Operations,0,2,Closed (agreement 4 Nov; no window flagged),—,—,"Politics, W4",Predictable (30 Nov),,8

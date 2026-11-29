@@ -7,7 +7,7 @@
  },
  "generated": "2026-11-27",
  "protocol": "v0.4",
- "reviewStatus": "proposed",
+ "reviewStatus": "partly reviewed",
  "partial": false,
  "coveredTo": "2026-11-26",
  "note": "Full week 20–26 Nov, completed on Fri 27 Nov from the Thursday partial file (items D312–D343 kept, ids unchanged). The Friday run added the text sources, polls, data, Congress and executive sources and the remaining audio and video (D344–D459), the completeness check, concept checks and levels. Three windows closed with decisions taken on 25 Nov: the 2027 Budget (T08), the Education budget (T14) and Sala Cuna Universal (T07). The Rabat accusation window (T04) starts closing as the vote count turned against it before the 30 Nov floor vote; the employment window (T06) reopens on the executive's 100-day jobs push. New topic T26 (medical-leave reform). The carry rule was applied to eleven dormant topic streams. No reviewer decisions, week notes or source notes were found for W11, and W10 was already reviewed, so step 0 changed no earlier file. Events dated 27 Nov (INE unemployment 10.0%, the committee's 3–2 report on Rabat, the 4.6% public-sector pay deal) belong to W12.",
@@ -41,8 +41,8 @@
    3
   ],
   "T08": [
-   3,
-   3
+   1,
+   1
   ],
   "T09": [
    1,
@@ -65,8 +65,8 @@
    1
   ],
   "T14": [
-   3,
-   3
+   1,
+   2
   ],
   "T15": [
    0,
@@ -2858,13 +2858,20 @@
    "topic": "T08",
    "stream": "Problem",
    "concept": "Focusing event",
-   "strength": 3,
+   "strength": 0,
    "items": [
     "D347",
     "D344",
     "D345"
    ],
-   "rationale": "Why a focusing event: under the reviewer's budget rule only rejections and failed votes count in the problem stream, and this week had two: the Senate rejected the whole Agriculture line on two 14–14 ties (20 Nov; La Tercera, Emol) and the Chamber rejected four whole ministries and other lines at third reading (23 Nov; BioBio), sending ten lines to a mixed committee. Three independent sources; the Chamber's rejections by themselves change the stream. It falls next week: the mixed committee restored every line and the law passed on 25 Nov."
+   "rationale": "Why a focusing event: under the reviewer's budget rule only rejections and failed votes count in the problem stream, and this week had two: the Senate rejected the whole Agriculture line on two 14–14 ties (20 Nov; La Tercera, Emol) and the Chamber rejected four whole ministries and other lines at third reading (23 Nov; BioBio), sending ten lines to a mixed committee. Three independent sources; the Chamber's rejections by themselves change the stream. It falls next week: the mixed committee restored every line and the law passed on 25 Nov.",
+   "review": {
+    "decision": "reject",
+    "final": null,
+    "note": "Wouldn't say this is a focusing event. It doesn't affect the whole population",
+    "by": "Cristian",
+    "at": "2026-11-29"
+   }
   },
   {
    "id": "W11-T08-Politics-coalition-or-vote",
@@ -2879,7 +2886,14 @@
     "D351",
     "D357"
    ],
-   "rationale": "Why coalition or vote: the decisive evidence is votes. Congress dispatched the budget on 25 Nov (Chamber 113–9–9, Senate 44–4; El Mostrador, Radio UChile), after a mixed committee where the government held six of ten seats (Emol). Some coalition votes had joined the Agriculture rejection (Cooperativa). The final vote is the decision that closes the window."
+   "rationale": "Why coalition or vote: the decisive evidence is votes. Congress dispatched the budget on 25 Nov (Chamber 113–9–9, Senate 44–4; El Mostrador, Radio UChile), after a mixed committee where the government held six of ten seats (Emol). Some coalition votes had joined the Agriculture rejection (Cooperativa). The final vote is the decision that closes the window.",
+   "review": {
+    "decision": "change",
+    "final": 3,
+    "note": "Agree but not for all sectors",
+    "by": "Cristian",
+    "at": "2026-11-29"
+   }
   },
   {
    "id": "W11-T08-Politics-agenda-tool-used-budget",
@@ -2893,7 +2907,14 @@
     "D355",
     "D356"
    ],
-   "rationale": "Why agenda tool (budget): Hacienda used its proposals in the mixed committee to restore the rejected lines on 24 Nov (BioBio), including CLP 10bn for Indap (Noticias Los Ríos) and Sence employment programmes; the deals raise 2027 real spending growth from 1.5% to 1.7% within the deficit target (Pauta). SBAP stays 46% short of its estimate (El Desconcierto). Four sources."
+   "rationale": "Why agenda tool (budget): Hacienda used its proposals in the mixed committee to restore the rejected lines on 24 Nov (BioBio), including CLP 10bn for Indap (Noticias Los Ríos) and Sence employment programmes; the deals raise 2027 real spending growth from 1.5% to 1.7% within the deficit target (Pauta). SBAP stays 46% short of its estimate (El Desconcierto). Four sources.",
+   "review": {
+    "decision": "change",
+    "final": 3,
+    "note": "It is ok but only for the programs that were added back",
+    "by": "Cristian",
+    "at": "2026-11-29"
+   }
   },
   {
    "id": "W11-T08-Politics-organised-forces",
@@ -2905,44 +2926,73 @@
     "D353",
     "D354"
    ],
-   "rationale": "Why organised forces: the public-sector unions rejected the first 4.6% pay offer and a Hacienda circular on not renewing contrata staff (DF, El Dínamo, 26 Nov). Two independent sources. This is the next fiscal fight, not part of the budget decision; the 4.6% deal of 27 Nov belongs to W12."
+   "rationale": "Why organised forces: the public-sector unions rejected the first 4.6% pay offer and a Hacienda circular on not renewing contrata staff (DF, El Dínamo, 26 Nov). Two independent sources. This is the next fiscal fight, not part of the budget decision; the 4.6% deal of 27 Nov belongs to W12.",
+   "review": {
+    "decision": "comment",
+    "final": null,
+    "note": "Do the organized forces need to be in the same position? Consider that the salary of the public employees is a whole different topic",
+    "by": "Cristian",
+    "at": "2026-11-29"
+   }
   },
   {
    "id": "W11-T14-Problem-focusing-event",
    "topic": "T14",
    "stream": "Problem",
    "concept": "Focusing event",
-   "strength": 3,
+   "strength": 2,
    "items": [
     "D361",
     "D363"
    ],
-   "rationale": "Why a focusing event: the national teachers' strike and march of 24 Nov was a visible event against a budget cut, which the reviewer's rule counts in the problem stream; Cooperativa and El Mostrador covered it, with clashes at the end. Turnout is disputed (over 10,000 per the union, about 1,000 per El Mostrador), so the check rests on the strike itself and its national coverage, not on numbers. Would fall to 2 if read as routine union action."
+   "rationale": "Why a focusing event (the teachers' strike): the national teachers' strike and march of 24 Nov was a visible event against a budget cut, which the reviewer's rule counts in the problem stream; Cooperativa and El Mostrador covered it, with clashes at the end. Turnout is disputed (over 10,000 per the union, about 1,000 per El Mostrador), so the check rests on the strike itself and its national coverage, not on numbers. Would fall to 2 if read as routine union action.",
+   "review": {
+    "decision": "change",
+    "final": 2,
+    "note": "I agree but you could clarify in the title that the focusing event is the strike",
+    "by": "Cristian",
+    "at": "2026-11-29"
+   },
+   "title": "Focusing event: the teachers' national strike of 24 Nov"
   },
   {
    "id": "W11-T14-Problem-feedback",
    "topic": "T14",
    "stream": "Problem",
    "concept": "Feedback",
-   "strength": 1,
+   "strength": 0,
    "items": [
     "D368"
    ],
-   "rationale": "Why feedback: a letter on the effects of nearly 4,000 teacher retirement bonuses on pupils with disabilities. One source, a mention."
+   "rationale": "Why feedback: a letter on the effects of nearly 4,000 teacher retirement bonuses on pupils with disabilities. One source, a mention.",
+   "review": {
+    "decision": "reject",
+    "final": null,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-11-29"
+   }
   },
   {
    "id": "W11-T14-Politics-agenda-tool-used-budget",
    "topic": "T14",
    "stream": "Politics",
    "concept": "Agenda tool used (budget)",
-   "strength": 3,
+   "strength": 2,
    "items": [
     "D358",
     "D359",
     "D360",
     "D329"
    ],
-   "rationale": "Why agenda tool (budget): the Education line was settled through the budget: CLP 47,927m restored in the Senate (25–2), the Chamber kept Yo Elijo Mi PC's CLP 35,000m, and the mixed committee added up to 40,000 SLEP teaching hours (La Tercera, El Mostrador, Radio UChile); the minister explained the redesign on Estado Nacional. Four sources and a law passed on 25 Nov."
+   "rationale": "Why agenda tool (budget): the Education line was settled through the budget: CLP 47,927m restored in the Senate (25–2), the Chamber kept Yo Elijo Mi PC's CLP 35,000m, and the mixed committee added up to 40,000 SLEP teaching hours (La Tercera, El Mostrador, Radio UChile); the minister explained the redesign on Estado Nacional. Four sources and a law passed on 25 Nov.",
+   "review": {
+    "decision": "change",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-11-29"
+   }
   },
   {
    "id": "W11-T14-Politics-organised-forces",
@@ -2955,7 +3005,14 @@
     "D364",
     "D331"
    ],
-   "rationale": "Why organised forces: the Colegio de Profesores, backed by CUT, Confech and ACES, struck against the cuts and the loss of 83,000 SLEP hours (Radio UChile, Pauta); the minister answered beforehand (Estado Nacional). Three sources."
+   "rationale": "Why organised forces: the Colegio de Profesores, backed by CUT, Confech and ACES, struck against the cuts and the loss of 83,000 SLEP hours (Radio UChile, Pauta); the minister answered beforehand (Estado Nacional). Three sources.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-11-29"
+   }
   },
   {
    "id": "W11-T14-Politics-coalition-or-vote",
@@ -2968,7 +3025,14 @@
     "D367",
     "D365"
    ],
-   "rationale": "Why coalition or vote: the Constitutional Court rejected the opposition's challenge to the SLEP postponement bill (El Mostrador, Emol, 26 Nov); UDI deputies asked to dock strikers' pay (T13). Two independent sources on the court ruling."
+   "rationale": "Why coalition or vote: the Constitutional Court rejected the opposition's challenge to the SLEP postponement bill (El Mostrador, Emol, 26 Nov); UDI deputies asked to dock strikers' pay (T13). Two independent sources on the court ruling.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-11-29"
+   }
   },
   {
    "id": "W11-T14-Politics-government-intention",
@@ -2979,7 +3043,14 @@
    "items": [
     "D330"
    ],
-   "rationale": "Why government intention: the minister confirmed SLEP staffing cuts through voluntary retirement (Estado Nacional, coded Thursday). One source."
+   "rationale": "Why government intention: the minister confirmed SLEP staffing cuts through voluntary retirement (Estado Nacional, coded Thursday). One source.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-11-29"
+   }
   },
   {
    "id": "W11-T07-Politics-coalition-or-vote",
@@ -3615,7 +3686,14 @@
     "D344",
     "D345"
    ],
-   "rationale": "Stays 3. The Senate's rejection of Agriculture (20 Nov) and the Chamber's rejection of four ministries at third reading (23 Nov) are budget focusing events under the reviewer's rule, from three sources. With the law passed on 25 Nov the stream should fall next week."
+   "rationale": "Stays 3. The Senate's rejection of Agriculture (20 Nov) and the Chamber's rejection of four ministries at third reading (23 Nov) are budget focusing events under the reviewer's rule, from three sources. With the law passed on 25 Nov the stream should fall next week. Reviewer (29 Nov): set to 1.",
+   "review": {
+    "decision": "change",
+    "final": 1,
+    "note": "While this is relevant for politicians, I doubt it will be relevant for people. In terms of the budget, try to split up themes by topic/sector, because they might create agendas on their own",
+    "by": "Cristian",
+    "at": "2026-11-29"
+   }
   },
   {
    "topic": "T08",
@@ -3640,7 +3718,14 @@
     "D353",
     "D354"
    ],
-   "rationale": "Stays 3, and the window closes with a decision taken: Congress dispatched Budget 2027 on 25 Nov (Chamber 113–9–9, Senate 44–4) after a mixed committee that restored every rejected line. The coalition-or-vote and budget-tool checks are each at 3; the unions' fight over pay and contrata staff (2) is the next fiscal issue and is noted for W12."
+   "rationale": "Stays 3, and the window closes with a decision taken: Congress dispatched Budget 2027 on 25 Nov (Chamber 113–9–9, Senate 44–4) after a mixed committee that restored every rejected line. The coalition-or-vote and budget-tool checks are each at 3; the unions' fight over pay and contrata staff (2) is the next fiscal issue and is noted for W12. Reviewer (29 Nov): set to 1.",
+   "review": {
+    "decision": "change",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-11-29"
+   }
   },
   {
    "topic": "T14",
@@ -3656,7 +3741,14 @@
     "D363",
     "D368"
    ],
-   "rationale": "Raised 2→3. The national teachers' strike of 24 Nov against the cuts is a focusing event under the budget rule (Cooperativa, El Mostrador), on top of the earlier rejections. The reviewer may prefer 2 if a union strike is read as organised forces rather than a problem-stream event; the turnout is disputed."
+   "rationale": "Raised 2→3. The national teachers' strike of 24 Nov against the cuts is a focusing event under the budget rule (Cooperativa, El Mostrador), on top of the earlier rejections. The reviewer may prefer 2 if a union strike is read as organised forces rather than a problem-stream event; the turnout is disputed. Reviewer (29 Nov): set to 1.",
+   "review": {
+    "decision": "change",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-11-29"
+   }
   },
   {
    "topic": "T14",
@@ -3682,7 +3774,14 @@
     "D365",
     "D330"
    ],
-   "rationale": "Stays 3, and the window closes with a decision taken: the Education line passed within the budget law of 25 Nov with Yo Elijo Mi PC restored and up to 40,000 SLEP hours. The Constitutional Court also cleared the SLEP postponement bill (26 Nov). The teachers' mobilisation continues, so the topic may reopen over SLEP staffing in March."
+   "rationale": "Stays 3, and the window closes with a decision taken: the Education line passed within the budget law of 25 Nov with Yo Elijo Mi PC restored and up to 40,000 SLEP hours. The Constitutional Court also cleared the SLEP postponement bill (26 Nov). The teachers' mobilisation continues, so the topic may reopen over SLEP staffing in March. Reviewer (29 Nov): set to 2.",
+   "review": {
+    "decision": "change",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-11-29"
+   }
   },
   {
    "topic": "T07",
@@ -4267,7 +4366,7 @@
    "closing": "Decision taken: Congress dispatched Budget 2027 on 25 Nov (Chamber 113–9–9, Senate 44–4; D350)",
    "reopen": "The public-sector pay bill, contrata non-renewals, or a mid-year spending cut",
    "timing": "Budget law to be promulgated; public-sector pay bill expected about 30 Nov–1 Dec",
-   "changed": "Window closed with a decision taken. The Senate rejected Agriculture (20 Nov) and the Chamber four ministries at third reading (23 Nov); the mixed committee restored every line on 24 Nov and Congress dispatched the budget on 25 Nov. Real spending growth 1.7%, structural deficit 1.8% of GDP. Pay talks (4.6% offer, 26 Nov) and a contrata circular open the next fiscal dispute.",
+   "changed": "Window closed with a decision taken. The Senate rejected Agriculture (20 Nov) and the Chamber four ministries at third reading (23 Nov); the mixed committee restored every line on 24 Nov and Congress dispatched the budget on 25 Nov. Real spending growth 1.7%, structural deficit 1.8% of GDP. Pay talks (4.6% offer, 26 Nov) and a contrata circular open the next fiscal dispute. Reviewer (29 Nov): problem 3→1 (the rejections mattered to politicians more than to the public, and are not a focusing event) and politics 3→1 (the votes and the budget tool count only for the sectors and programmes restored).",
    "problem": "Senate rejected the Agriculture line on two 14–14 ties (20 Nov); the Chamber rejected four ministries (Culture, Agriculture, Women, Interior) and other lines at third reading (23 Nov).",
    "politics": "Mixed committee restored all lines (24 Nov; Indap +CLP 10bn, Sence CLP 131bn, memory sites CLP 1,879m). Chamber 113–9–9 and Senate 44–4 on 25 Nov. Debt authorisation up to US$25bn. Opposition split over the deal."
   },
@@ -4278,7 +4377,7 @@
    "closing": "Decision taken: the Education line passed within Budget 2027 on 25 Nov, with Yo Elijo Mi PC restored and up to 40,000 SLEP hours (D358, D360, D350)",
    "reopen": "SLEP staffing cuts at the start of the school year, a new teachers' strike, or the SLEP postponement law",
    "timing": "SLEP postponement law to be published before 1 Dec; school year starts March 2027",
-   "changed": "Window closed with a decision taken on the budget line. Problem proposed 2→3 on the national teachers' strike of 24 Nov; politics stays 3. The Constitutional Court cleared the SLEP postponement bill on 26 Nov. The teachers' mobilisation over 83,000 SLEP hours continues.",
+   "changed": "Window closed with a decision taken on the budget line. Reviewer (29 Nov): problem 1 (the teachers' strike of 24 Nov is a focusing event at 2, the feedback check was rejected) and politics 2. The Constitutional Court cleared the SLEP postponement bill on 26 Nov. The teachers' mobilisation over 83,000 SLEP hours continues.",
    "politics": "Senate +CLP 47,927m for Education (25–2); Chamber kept Yo Elijo Mi PC; mixed committee up to 40,000 SLEP hours. TC rejected the opposition's challenge to the SLEP postponement bill."
   },
   "T21": {
@@ -4655,10 +4754,10 @@
   "Sources unread two weeks in a row: The Clinic (text and podcast), Unholster DataDriven, Radio Teletrece originals (CL-N11). El País Chile was blocked this week."
  ],
  "report": {
-  "intro": "In W11 (20–26 Nov) three windows closed with decisions taken on 25 Nov: the 2027 Budget (T08), the Education budget (T14) and Sala Cuna Universal (T07). Before the budget passed, the Senate rejected the Agriculture line and the Chamber rejected four whole ministries at third reading, which keeps the Budget problem stream (T08) at 3; a mixed committee restored every line. The Education problem stream (T14) rises to 3 on the teachers' national strike of 24 Nov. The Rabat accusation window (T04) starts closing: its politics stream is proposed down to 1 as counts turned against the accusation before the 30 Nov floor vote. Employment (T06) reopens as a problem window because the executive made jobs its declared priority with a 100-day test to 11 March. The week's frame was Caso Firmas and a divided opposition, Kast's low approval (Criteria 23%, Cadem 28%) and the slide of the peso; a new topic on medical-leave reform (T26) enters the watch list, and the carry rule lowered eleven dormant streams.",
+  "intro": "In W11 (20–26 Nov) three windows closed with decisions taken on 25 Nov: the 2027 Budget (T08), the Education budget (T14) and Sala Cuna Universal (T07). Before the budget passed, the Senate rejected the Agriculture line and the Chamber rejected four whole ministries at third reading, and a mixed committee restored every line; the reviewer set both Budget streams (T08) at 1, since the fight mattered more to politicians than to the public. The teachers' national strike of 24 Nov was the Education budget's (T14) focusing event. The Rabat accusation window (T04) starts closing: its politics stream is proposed down to 1 as counts turned against the accusation before the 30 Nov floor vote. Employment (T06) reopens as a problem window because the executive made jobs its declared priority with a 100-day test to 11 March. The week's frame was Caso Firmas and a divided opposition, Kast's low approval (Criteria 23%, Cadem 28%) and the slide of the peso; a new topic on medical-leave reform (T26) enters the watch list, and the carry rule lowered eleven dormant streams.",
   "topics": {
-   "T08": "Window closed: decision taken. Problem 3, politics 3. The Senate dispatched the budget on 20 Nov with Agriculture rejected on two 14–14 ties; on 23 Nov the Chamber rejected Culture, Agriculture, Women and Interior and other lines; on 24 Nov the mixed committee accepted Hacienda's proposals restoring them (Indap +CLP 10bn); on 25 Nov Congress dispatched the law (Chamber 113–9–9, Senate 44–4). Real spending growth 1.7% and a structural deficit of 1.8% of GDP. Watch: the public-sector pay bill (4.6% agreed on 27 Nov) and the dispute over contrata non-renewals.",
-   "T14": "Window closed: decision taken on the Education line. Problem proposed 2→3, politics 3. The national teachers' strike of 24 Nov against the cuts and the loss of 83,000 SLEP hours is the problem-stream event; the final law kept Yo Elijo Mi PC's CLP 35bn and added up to 40,000 SLEP hours. The Constitutional Court cleared the SLEP postponement bill on 26 Nov. Watch: the SLEP postponement law (municipal requests by 1 Dec) and staffing at the start of the school year.",
+   "T08": "Window closed: decision taken. Problem 1, politics 1 (set by the reviewer). The Senate dispatched the budget on 20 Nov with Agriculture rejected on two 14–14 ties; on 23 Nov the Chamber rejected Culture, Agriculture, Women and Interior and other lines; on 24 Nov the mixed committee accepted Hacienda's proposals restoring them (Indap +CLP 10bn); on 25 Nov Congress dispatched the law (Chamber 113–9–9, Senate 44–4). Real spending growth 1.7% and a structural deficit of 1.8% of GDP. Watch: the public-sector pay bill (4.6% agreed on 27 Nov) and the dispute over contrata non-renewals.",
+   "T14": "Window closed: decision taken on the Education line. Problem 1, politics 2 (set by the reviewer). The national teachers' strike of 24 Nov against the cuts and the loss of 83,000 SLEP hours is the problem-stream event; the final law kept Yo Elijo Mi PC's CLP 35bn and added up to 40,000 SLEP hours. The Constitutional Court cleared the SLEP postponement bill on 26 Nov. Watch: the SLEP postponement law (municipal requests by 1 Dec) and staffing at the start of the school year.",
    "T07": "Window closed: decision taken. Problem 2, politics 3. The Senate approved Sala Cuna Universal 27–13–1 on 25 Nov and sent it to promulgation, after a one-day delay. Editorials frame it as a female-employment reform. Watch: promulgation, the promised 20% copayment cap and implementation over four years.",
    "T04": "Window closing. Problem 3, politics proposed 2→1. The committee received 1,886 reduction decrees (23 Nov), but the count turned: about 67 for against 71 against or abstaining (La Tercera, 25 Nov), the PNL votes as a bloc against, and two PDG deputies are on medical leave covering the vote. Rabat's approval fell to 24% (Cadem). Watch: the Chamber floor vote on Mon 30 Nov; approval would move politics back up.",
    "T06": "Window reopened (problem window). Problem 2, politics proposed 1→2. Kast named employment the government's emergency with a 100-day test to 11 March; the hourly-contract bill advanced in the Senate Labour Committee; Sofofa proposed a tripartite jobs pact. Watch: INE's 10.0% unemployment for Aug–Oct (27 Nov, W12) and whether new measures follow.",
@@ -4711,5 +4810,6 @@
    "The T04 signal's 'Kast still backs Rabat' rests on W10 and the 26 Nov reports; no W11 item quotes him",
    "New topic T26 (medical-leave reform); Caso Firmas kept cross-cutting rather than a topic"
   ]
- }
+ },
+ "reviewNote": "Published on 29 Nov after a partial review: a person reviewed the Budget (T08) and Education budget (T14) signals; every other level is as proposed by the Friday run and checked by a second model."
 }

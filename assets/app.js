@@ -14,6 +14,7 @@
   const NW = D.weeks.length, LATEST = D.weeks[NW - 1];
   const REVIEW = (D.reviews || []).find((r) => r.week === LATEST.id);
   const proposedWeek = REVIEW && REVIEW.status === "proposed" ? LATEST.id : null;
+  const partialNote = REVIEW && REVIEW.status === "partly reviewed" ? (REVIEW.reviewNote || "Published after a partial review.") : "";
   const itemById = Object.fromEntries(D.items.map((i) => [i.id, i]));
   const STATUS = D.statusLabels;
   const SVGNS = "http://www.w3.org/2000/svg";
@@ -82,7 +83,8 @@
   /* ---------- banner + footer ---------- */
   $("#run-banner").innerHTML =
     `<span class="pill">${esc(D.meta.country)}</span><span>Latest week: ${esc(LATEST.id)} (${esc(LATEST.label)})</span><span>Protocol ${esc(D.meta.protocol)}</span><span>${D.items.length} coded items · ${D.topics.length} topics</span>` +
-    (proposedWeek ? `<span class="warn">${esc(proposedWeek)} levels are proposed and still under review.</span>` : "");
+    (proposedWeek ? `<span class="warn">${esc(proposedWeek)} levels are proposed and still under review.</span>` : "") +
+    (partialNote ? `<span class="warn">${esc(LATEST.id)}: partly reviewed.</span>` : "");
   $$("[data-country]").forEach((el) => { el.textContent = D.meta.country; });
   const PREV = NW > 1 ? NW - 2 : null;
   const prevLv = (t) => (PREV != null && t.traj[PREV]) ? t.traj[PREV] : null;
@@ -332,7 +334,7 @@
         ${s ? `<p class="rationale"><b>Level:</b> ${esc(s.rationale)}</p>` : `<p class="note">No new evidence this week; the level carries forward.</p>`}</div>`;
     };
     $("#report-body").innerHTML = `
-      <p class="lead">${esc(LATEST.id)} (${esc(LATEST.label)})${prevW ? ` compared with ${esc(prevW.id)} (${esc(prevW.label)})` : ""}. This is the technical version: each topic's levels, the concept checks behind them, and what to watch next. ${proposedWeek ? "Levels are proposed and under review." : "Levels were reviewed by a person."}</p>
+      <p class="lead">${esc(LATEST.id)} (${esc(LATEST.label)})${prevW ? ` compared with ${esc(prevW.id)} (${esc(prevW.label)})` : ""}. This is the technical version: each topic's levels, the concept checks behind them, and what to watch next. ${proposedWeek ? "Levels are proposed and under review." : partialNote ? esc(partialNote) : "Levels were reviewed by a person."}</p>
       ${REPORT.intro ? `<article class="panel rep-intro"><h2>The week in brief</h2><p>${esc(REPORT.intro)}</p></article>` : ""}
       <nav class="rep-toc" aria-label="Topics in this report">${changed.map((t) => `<a href="#report" data-goto="${t.id}">${dot(t.status)}${esc(t.short)}</a>`).join("")}</nav>
       ${changed.map((t) => `<article class="panel rep-topic" id="rep-${t.id}">
