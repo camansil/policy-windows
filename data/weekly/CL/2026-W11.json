@@ -4345,7 +4345,7 @@
    "closeWeek": null,
    "closing": null,
    "reopen": null,
-   "timing": "INE unemployment (Aug–Oct) published 27 Nov: 10.0%; 100-day test to 11 Mar 2027",
+   "timing": "Unemployment for Sep–Nov, about 30 Dec (expected; 10.0% for Aug–Oct came out on 27 Nov); wages for October on 4 Dec; the 100-day target ends 11 Mar 2027",
    "changed": "Politics proposed 1→2: Kast named employment the government's emergency and set a 100-day test to 11 March; the hourly-contract bill advanced in the Senate Labour Committee; Sofofa proposed a tripartite jobs pact. With problem at 2, the window the reviewer saw closing in W10 reopens. INE's 10.0% (27 Nov) will be coded in W12.",
    "politics": "Executive priority with existing tools: 'Chile Despega con Más Pega' hiring subsidies (about 33,000 granted), the hourly-contract bill, Empleo 360 from January. Sofofa's 'Trabajo 3x3' pact; the CPC calls unemployment the main crisis."
   },
@@ -4754,7 +4754,7 @@
   "Sources unread two weeks in a row: The Clinic (text and podcast), Unholster DataDriven, Radio Teletrece originals (CL-N11). El País Chile was blocked this week."
  ],
  "report": {
-  "intro": "In W11 (20–26 Nov) three windows closed with decisions taken on 25 Nov: the 2027 Budget (T08), the Education budget (T14) and Sala Cuna Universal (T07). Before the budget passed, the Senate rejected the Agriculture line and the Chamber rejected four whole ministries at third reading, and a mixed committee restored every line; the reviewer set both Budget streams (T08) at 1, since the fight mattered more to politicians than to the public. The teachers' national strike of 24 Nov was the Education budget's (T14) focusing event. The Rabat accusation window (T04) starts closing: its politics stream is proposed down to 1 as counts turned against the accusation before the 30 Nov floor vote. Employment (T06) reopens as a problem window because the executive made jobs its declared priority with a 100-day test to 11 March. The week's frame was Caso Firmas and a divided opposition, Kast's low approval (Criteria 23%, Cadem 28%) and the slide of the peso; a new topic on medical-leave reform (T26) enters the watch list, and the carry rule lowered eleven dormant streams.",
+  "intro": "Three windows closed with decisions on 25 Nov: Congress passed the 2027 Budget (T08), including the Education line (T14), and the Senate approved Sala Cuna Universal 27–13–1 and sent it to promulgation (T07). Before the Budget passed, the Senate rejected the Agriculture line and the Chamber rejected four ministries at third reading; a mixed committee restored every line. The reviewer set both Budget streams at 1, because the rejections mattered to legislators more than to the public, and rated the teachers' national strike of 24 Nov as the Education budget's focusing event. The constitutional accusation against the Justice Minister (T04) is closing: vote counts reported before the 30 Nov floor vote show support for it falling (politics proposed at 1). Employment (T06) is a potential window again: the President named jobs the government's priority with a 100-day target to 11 March (politics 2), while unemployment stays near 10% (problem 2). Medical-leave reform (T26) joins the watch list. The stories most covered by the programmes and editorials read were the use of senators' signatures to change Budget quorums (Caso Firmas), presidential approval (Criteria 23%, Cadem 28%) and the peso's fall against the dollar. Eleven streams with no new items for three weeks were lowered by the carry rule.",
   "topics": {
    "T08": "Window closed: decision taken. Problem 1, politics 1 (set by the reviewer). The Senate dispatched the budget on 20 Nov with Agriculture rejected on two 14–14 ties; on 23 Nov the Chamber rejected Culture, Agriculture, Women and Interior and other lines; on 24 Nov the mixed committee accepted Hacienda's proposals restoring them (Indap +CLP 10bn); on 25 Nov Congress dispatched the law (Chamber 113–9–9, Senate 44–4). Real spending growth 1.7% and a structural deficit of 1.8% of GDP. Watch: the public-sector pay bill (4.6% agreed on 27 Nov) and the dispute over contrata non-renewals.",
    "T14": "Window closed: decision taken on the Education line. Problem 1, politics 2 (set by the reviewer). The national teachers' strike of 24 Nov against the cuts and the loss of 83,000 SLEP hours is the problem-stream event; the final law kept Yo Elijo Mi PC's CLP 35bn and added up to 40,000 SLEP hours. The Constitutional Court cleared the SLEP postponement bill on 26 Nov. Watch: the SLEP postponement law (municipal requests by 1 Dec) and staffing at the start of the school year.",
@@ -4777,7 +4777,99 @@
    "T15": "Carry rule: problem 1→0; politics 1 on one CAE column.",
    "T01": "Problem stays 2 on the prosecutors' organised-crime report and two police operations; politics 1→0 under the carry rule.",
    "T17": "Carry rule: problem 1→0; politics stays 2 (Ley Cholito funding restored in the mixed committee)."
-  }
+  },
+  "comingUp": [
+   {
+    "date": "2026-11-30",
+    "when": "Mon 30 Nov",
+    "dateStatus": "scheduled",
+    "event": "Chamber floor vote on the accusation against the Justice Minister",
+    "topic": "T04",
+    "stream": "Politics",
+    "couldMove": "Approval sends it to the Senate and keeps the window open; rejection closes it."
+   },
+   {
+    "date": "2026-11-30",
+    "when": "30 Nov–1 Dec",
+    "dateStatus": "expected",
+    "event": "Public-sector pay bill filed in Congress (4.6% agreed on 27 Nov)",
+    "topic": "new",
+    "stream": "Politics",
+    "couldMove": "A bill with urgency would be a formal step; the reviewer asked to watch public-sector pay as a topic of its own."
+   },
+   {
+    "date": "2026-12-01",
+    "when": "Tue 1 Dec",
+    "dateStatus": "scheduled",
+    "event": "Imacec for October (Banco Central)",
+    "topic": "T22",
+    "stream": "Problem",
+    "couldMove": "A second negative month would be a new indicator change for growth."
+   },
+   {
+    "date": "2026-12-04",
+    "when": "about 4 Dec",
+    "dateStatus": "expected",
+    "event": "Comptroller's deadline for the Science ministry on the OpenAI memorandum",
+    "topic": "T24",
+    "stream": "Problem",
+    "couldMove": "A finding against the ministry would count as feedback (problem 2)."
+   },
+   {
+    "date": "2026-12-04",
+    "when": "Fri 4 Dec",
+    "dateStatus": "scheduled",
+    "event": "INE wages and labour costs for October",
+    "topic": "T06",
+    "stream": "Problem",
+    "couldMove": "Falling real wages would add to the unemployment signal."
+   },
+   {
+    "date": "2026-12-07",
+    "when": "Mon 7 Dec",
+    "dateStatus": "scheduled",
+    "event": "November CPI (INE, 08:00)",
+    "topic": "T22",
+    "stream": "Problem",
+    "couldMove": "Inflation above 4.5% a year would strengthen the cost-of-living indicator; also bears on fuel prices (T21)."
+   },
+   {
+    "date": "2026-12-07",
+    "when": "Mon 7 Dec",
+    "dateStatus": "scheduled",
+    "event": "Sixth electricity-subsidy application round opens",
+    "topic": "T16",
+    "stream": "Politics",
+    "couldMove": "Only a change in the subsidy's size or rules would move the stream."
+   },
+   {
+    "date": "2026-12-15",
+    "when": "Tue 15 Dec",
+    "dateStatus": "scheduled",
+    "event": "Banco Central monetary policy meeting (rate 4.5%)",
+    "topic": "T22",
+    "stream": "Problem",
+    "couldMove": "A rate rise during a recession would be a new focusing point for growth."
+   },
+   {
+    "date": "2026-12-30",
+    "when": "about 30 Dec",
+    "dateStatus": "expected",
+    "event": "INE unemployment for Sep–Nov",
+    "topic": "T06",
+    "stream": "Problem",
+    "couldMove": "INE publishes at the end of each month (30 Sep, 29 Oct, 27 Nov; the same quarter last year on 30 Dec 2025). A rate above 10.0% would support problem 3 and keep the window open."
+   },
+   {
+    "date": "weekly",
+    "when": "every Sunday",
+    "dateStatus": "scheduled",
+    "event": "Cadem Plaza Pública (presidential approval)",
+    "topic": "Cross-cutting",
+    "stream": "Politics",
+    "couldMove": "Approval below 25% weakens every window that depends on the executive."
+   }
+  ]
  },
  "audit": {
   "by": "second model (independent check)",

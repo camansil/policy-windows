@@ -336,6 +336,11 @@
     $("#report-body").innerHTML = `
       <p class="lead">${esc(LATEST.id)} (${esc(LATEST.label)})${prevW ? ` compared with ${esc(prevW.id)} (${esc(prevW.label)})` : ""}. This is the technical version: each topic's levels, the concept checks behind them, and what to watch next. ${proposedWeek ? "Levels are proposed and under review." : partialNote ? esc(partialNote) : "Levels were reviewed by a person."}</p>
       ${REPORT.intro ? `<article class="panel rep-intro"><h2>The week in brief</h2><p>${esc(REPORT.intro)}</p></article>` : ""}
+      ${REPORT.comingUp && REPORT.comingUp.length ? `<article class="panel rep-intro rep-coming"><h2>Coming up</h2>
+        <p class="note">Dates known in advance that could move a stream. "Expected" dates follow the publisher's usual schedule and are confirmed when announced.</p>
+        <table class="coming"><thead><tr><th>When</th><th>What</th><th>Topic and stream</th><th>What it could change</th></tr></thead><tbody>
+        ${REPORT.comingUp.map((c) => { const t = D.topics.find((x) => x.id === c.topic); return `<tr><td>${esc(c.when)}${c.dateStatus === "expected" ? ' <span class="exp">expected</span>' : ""}</td><td>${esc(c.event)}</td><td>${t ? `<button type="button" class="linkbtn" data-topic="${t.id}">${esc(t.short)}</button>` : esc(c.topic === "new" ? "Possible new topic" : c.topic)} · ${esc(c.stream)}</td><td>${esc(c.couldMove)}</td></tr>`; }).join("")}
+        </tbody></table></article>` : ""}
       <nav class="rep-toc" aria-label="Topics in this report">${changed.map((t) => `<a href="#report" data-goto="${t.id}">${dot(t.status)}${esc(t.short)}</a>`).join("")}</nav>
       ${changed.map((t) => `<article class="panel rep-topic" id="rep-${t.id}">
         <div class="rep-head"><div><div class="meta">${esc(t.id)} · ${esc(t.ministry)}</div><h2>${esc(t.name)}</h2></div>${badge(t)}</div>
