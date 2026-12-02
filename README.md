@@ -34,7 +34,7 @@ Clone `camansil/back-end` next to this repository before running `python3 script
 
 ## Adding a source, weekly runs
 
-Sources and the weekly runbook are in the back end (`sources/<iso>.csv`, `docs/WEEKLY_RUN.md`). Runs happen on Thursday (half of the sources that need transcription) and Friday (the rest, levels, review page); the reviewer reviews on Friday.
+Sources and the weekly runbook are in the back end (`sources/<iso>.csv`, `docs/WEEKLY_RUN.md`). Weeks run Sunday to Saturday (from W13; W12 is the transition week, 27 Nov–5 Dec). Runs happen on Thursday (programmes aired Sunday to Wednesday that need transcription) and Sunday (the rest of the week, levels, review page); the reviewer reviews from Sunday.
 
 ## Publish on GitHub Pages
 
