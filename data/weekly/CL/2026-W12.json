@@ -1,0 +1,461 @@
+{
+ "week": {
+  "id": "W12",
+  "label": "27 Nov–5 Dec",
+  "start": "2026-11-27",
+  "end": "2026-12-05"
+ },
+ "generated": "2026-12-03",
+ "protocol": "v0.4",
+ "reviewStatus": "proposed",
+ "partial": true,
+ "coveredTo": "2026-12-03",
+ "note": "Partial week (Thursday run, part 1; W12 is the nine-day transition week, Fri 27 Nov to Sat 5 Dec): the sources that need transcription, covering 27 Nov to Wed 2 Dec, items D460–D470. Levels are carried from W11 unchanged; no new signals or concept checks. Sunday's run adds the text sources, the completeness check, concept checks and levels, and replaces this file. Most audio and video were read through write-ups; D466–D470 rest partly on the reviewer's reflections. What a person should obtain is in requests.",
+ "levels": {
+  "T01": [
+   2,
+   0
+  ],
+  "T02": [
+   1,
+   2
+  ],
+  "T03": [
+   0,
+   2
+  ],
+  "T04": [
+   3,
+   1
+  ],
+  "T05": [
+   1,
+   1
+  ],
+  "T06": [
+   2,
+   2
+  ],
+  "T07": [
+   2,
+   3
+  ],
+  "T08": [
+   1,
+   1
+  ],
+  "T09": [
+   1,
+   2
+  ],
+  "T10": [
+   0,
+   0
+  ],
+  "T11": [
+   0,
+   1
+  ],
+  "T12": [
+   0,
+   0
+  ],
+  "T13": [
+   1,
+   1
+  ],
+  "T14": [
+   1,
+   2
+  ],
+  "T15": [
+   0,
+   1
+  ],
+  "T16": [
+   1,
+   1
+  ],
+  "T17": [
+   0,
+   2
+  ],
+  "T18": [
+   2,
+   1
+  ],
+  "T19": [
+   0,
+   2
+  ],
+  "T20": [
+   0,
+   0
+  ],
+  "T21": [
+   1,
+   2
+  ],
+  "T22": [
+   3,
+   1
+  ],
+  "T23": [
+   1,
+   0
+  ],
+  "T24": [
+   1,
+   2
+  ],
+  "T25": [
+   1,
+   2
+  ],
+  "T26": [
+   2,
+   1
+  ]
+ },
+ "items": [
+  {
+   "date": "2026-11-29",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/videos/mesa-central/mesa-central-capitulo-29-noviembre-2026-29-11-2026",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Finance Minister Jorge Quiroz; President Kast",
+   "strength": 2,
+   "note": "Asked about Kast's promise of a 'radical change' within 100 days (to 11 March), Quiroz said he did not know exactly what the President had said and that the economy moves slowly. The ministers' two readings of the 100-day marker opened a debate on Monday.",
+   "context": "Mesa Central (host Iván Valenzuela), Sun 29 Nov 2026, interview with the Finance Minister; read through BioBioChile, Emol and El Dínamo write-ups (video not read)",
+   "quote": "En economía van de a poco",
+   "id": "D460"
+  },
+  {
+   "date": "2026-11-29",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/29/ministro-quiroz-y-promesa-de-100-dias-de-kast-en-economia-las-cosas-no-funcionan-asi.shtml",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Finance Minister Jorge Quiroz",
+   "strength": 2,
+   "note": "Quiroz said the first positive signal could come with the January 2027 Imacec (published 1 March), projected 2027 growth of 3.3% and investment growth above 8%, and expected the labour market to recover gradually from March. Hacienda follows daily SII invoice data, which have risen for three months.",
+   "context": "Mesa Central, Sun 29 Nov 2026, Finance Minister interview; BioBioChile write-up",
+   "quote": "",
+   "id": "D461"
+  },
+  {
+   "date": "2026-11-29",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/29/ministro-quiroz-y-promesa-de-100-dias-de-kast-en-economia-las-cosas-no-funcionan-asi.shtml",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Finance Minister Jorge Quiroz",
+   "strength": 1,
+   "note": "Quiroz called the 2027 Budget agreement with the opposition 'un éxito de la política'; spending growth is capped at 1.7%, with more funding for security, childhood, public works and housing.",
+   "context": "Mesa Central, Sun 29 Nov 2026, Finance Minister interview; BioBioChile write-up",
+   "quote": "",
+   "id": "D462"
+  },
+  {
+   "date": "2026-11-30",
+   "source": "Tele13 Radio",
+   "type": "Radio",
+   "url": "https://www.emol.com/noticias/Nacional/2026/11/30/1218571/alvarado-descarta-diferencia-quiroz-kast.html",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Interior and Segegob Minister Claudio Alvarado",
+   "strength": 2,
+   "note": "On T13 Radio, Alvarado said there is no difference between Kast and Quiroz on the 100 days, and that the government will report on its work on 11 March (one year). He called on ministers to speed up implementation.",
+   "context": "Tele13 Radio, Mon 30 Nov 2026, interview with the Interior Minister; Emol and The Clinic write-ups (audio not heard)",
+   "quote": "aquí no hay ninguna diferencia",
+   "id": "D463"
+  },
+  {
+   "date": "2026-11-30",
+   "source": "Tele13 Radio",
+   "type": "Radio",
+   "url": "https://www.emol.com/noticias/Nacional/2026/11/30/1218571/alvarado-descarta-diferencia-quiroz-kast.html",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Interior and Segegob Minister Claudio Alvarado",
+   "strength": 1,
+   "note": "Alvarado said unemployment should moderate, backed by the US$300m 'Chile Despega' programme and more than 1,000 projects.",
+   "context": "Tele13 Radio, Mon 30 Nov 2026; Emol write-up",
+   "quote": "",
+   "id": "D464"
+  },
+  {
+   "date": "2026-11-30",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.cnnchile.com/lodijeronencnn/nos-habria-gustado-tener-una-bancada-alineada-constanza-hube-udi-por-resultado-de-acusacion-constitucional-contra-rabat/",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Constanza Hube (UDI deputy)",
+   "strength": 2,
+   "note": "After the Chamber rejected the accusation against Justice Minister Fernando Rabat (75 for, 69 against, 9 abstentions; 77 needed), Hube said the UDI would have liked an aligned caucus; four UDI deputies abstained and one (ind-UDI) voted in favour. She called the accusation's arguments weak and said ministers act as 'fusibles'.",
+   "context": "Tolerancia Cero, CNN Chile, interview Mon 30 Nov 2026 (the page's embedded posts are dated 1 Dec, so the air date needs confirming); read through CNN's write-up",
+   "quote": "nos habría gustado tener una bancada alineada",
+   "id": "D465"
+  },
+  {
+   "date": "2026-11-30",
+   "source": "Los Columnistas de Mesa Central",
+   "type": "Podcast",
+   "url": "https://www.eldinamo.cl/pais/2026/11/30/cinco-carabineros-lesionados-tras-atender-a-hombre-que-se-intento-quemar-frente-a-la-moneda/",
+   "topic": "T06",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Unemployed man (32); Carabineros",
+   "strength": 1,
+   "note": "On Mon 30 Nov a 32-year-old man unemployed for five months tried to set himself on fire outside La Moneda, asking to speak with Kast; five Carabineros were hurt. Press reports found no government reaction on the day, so it is coded at strength 1 until the coverage and any official response are seen (reviewer's reflection: possible focusing event).",
+   "context": "Event from El Dínamo, Emol, BioBioChile; flagged by the reviewer's reflection on Los Columnistas de Mesa Central (episode not heard)",
+   "quote": "",
+   "id": "D466"
+  },
+  {
+   "date": "2026-12-01",
+   "source": "Los Columnistas de Mesa Central",
+   "type": "Podcast",
+   "url": "https://emol.com/noticias/Economia/2026/12/01/1218753/quiroz-imacec-octubre.html",
+   "topic": "T06",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Banco Central; Finance Minister Quiroz",
+   "strength": 2,
+   "note": "The October Imacec fell 1.7% year on year, the fourth annual fall and worse than expected (mining −7.2%, non-mining −1.0%). Quiroz said the result 'no me gusta' and pointed to October weather and maintenance stops. Flagged by the reviewer as one of the week's two milestones.",
+   "context": "Imacec release Tue 1 Dec 2026, from Emol; reviewer's reflection on Los Columnistas de Mesa Central",
+   "quote": "El resultado no me gusta",
+   "id": "D467"
+  },
+  {
+   "date": "2026-12-01",
+   "source": "Los Columnistas de Mesa Central",
+   "type": "Podcast",
+   "url": "https://biobiochile.cl/noticias/nacional/chile/2026/12/01/encuesta-cep-69-desaprueba-el-gobierno-de-jose-antonio-kast-y-21-lo-aprueba.shtml",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "actor": "CEP; President Kast",
+   "strength": 2,
+   "note": "CEP poll (Oct–Nov): 69% disapprove of the Kast government and 21% approve (from 52% and 34% in Apr–May); trust in the government 17%. The reviewer notes this is a periodic report rather than an event.",
+   "context": "CEP survey published Tue 1 Dec 2026, from BioBioChile; reviewer's reflection on Los Columnistas de Mesa Central",
+   "quote": "",
+   "id": "D468"
+  },
+  {
+   "date": "2026-12-01",
+   "source": "Los Columnistas de Mesa Central",
+   "type": "Podcast",
+   "url": "https://biobiochile.cl/noticias/nacional/chile/2026/12/01/encuesta-cep-69-desaprueba-el-gobierno-de-jose-antonio-kast-y-21-lo-aprueba.shtml",
+   "topic": "T06",
+   "stream": "Problem",
+   "concept": "Salience",
+   "actor": "CEP",
+   "strength": 2,
+   "note": "In the CEP poll, 35% name employment among the problems the government should prioritise (18% in the previous round), third after crime (55%) and health (38%).",
+   "context": "CEP survey published Tue 1 Dec 2026, from BioBioChile",
+   "quote": "",
+   "id": "D469"
+  },
+  {
+   "date": "2026-11-29",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.emol.com/noticias/Nacional/2026/11/30/1218594/analisis-izquierda-por-elecciones-espana.html",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Spanish PP; Chile Vamos",
+   "strength": 1,
+   "note": "Reviewer's reflection: a Tolerancia Cero panellist read Spain's 29 Nov election (PP and Vox with an absolute majority) as energy for the traditional right, which could give Chile Vamos a different negotiating lever. Chilean left actors read it as a lesson on fragmentation (Emol, 30 Nov). The panel's own words were not read.",
+   "context": "Reviewer's reflection on Tolerancia Cero; Emol 30 Nov for the Spain result and Chilean reactions",
+   "quote": "",
+   "id": "D470"
+  }
+ ],
+ "frame": [
+  {
+   "theme": "Kast's '100 days' promise and the Finance Minister's retreat from it",
+   "sources": [
+    "Mesa Central 29 Nov (Quiroz)",
+    "Tele13 Radio 30 Nov (Alvarado)"
+   ],
+   "said": "Kast's promise of a radical change within 100 days (to 11 March) met Quiroz's 'en economía van de a poco' on Sunday; on Monday Alvarado said there was no difference and that the government would report on 11 March. The reviewer's reflection reads the 100 days as the deadline for visible change.",
+   "use": "Coded D460, D461, D463, D464 (Cross-cutting events within government; T06 government intention). Sunday will check how other outlets framed the 'dispares declaraciones'."
+  },
+  {
+   "theme": "Unemployment and economic activity as the government's weak point",
+   "sources": [
+    "Mesa Central 29 Nov",
+    "Los Columnistas de Mesa Central (reviewer's reflections, 2 and 3 Dec)",
+    "Tele13 Radio 30 Nov"
+   ],
+   "said": "Unemployment of 10% (Aug–Oct), a man's attempted self-immolation outside La Moneda on 30 Nov after five months without work, the October Imacec at −1.7% on 1 Dec, and a CEP poll with employment up to 35% among priorities.",
+   "use": "Coded T06: D466 (focusing event, strength 1), D467 (indicator change), D469 (salience). Sunday decides whether D466 is a focusing event once the follow-up coverage is read."
+  },
+  {
+   "theme": "Rabat's accusation fails by two votes: the coalition and opposition splits",
+   "sources": [
+    "Tolerancia Cero 30 Nov (Hube, UDI)",
+    "Mesa Central 29 Nov"
+   ],
+   "said": "The Chamber rejected the accusation 75–69–9 on 30 Nov (77 needed); abstentions, including four from the UDI and three from the PDG, decided it. The UDI deputy regretted the lack of an aligned caucus.",
+   "use": "Coded D465 (T04, coalition or vote). The official tally and the PDG abstentions are for Sunday's text sources."
+  },
+  {
+   "theme": "CEP poll: disapproval of the government at 69%",
+   "sources": [
+    "Los Columnistas de Mesa Central (reviewer's reflection, 3 Dec)"
+   ],
+   "said": "Approval fell to 21% and disapproval rose to 69% (Oct–Nov fieldwork), with trust in the government at 17%.",
+   "use": "Coded D468 (government approval) and D469 (employment salience). Treated as a periodic report, as the reviewer suggested."
+  },
+  {
+   "theme": "Public-sector pay deal of 4.6% (reviewer asked for a topic of its own)",
+   "sources": [
+    "Pauta 30 Nov (not a Thursday source)"
+   ],
+   "said": "Government and unions (ANEF, CUT) agreed 4.6% in two stages (1 Dec 2026 and 1 Sep 2027) with an inflation clause; the bill has still to be filed. ANEF reported commitments on contrata non-renewals.",
+   "use": "Not coded under T08. Sunday proposes the new topic and codes it with the text sources, following the reviewer's note of 1 Dec."
+  },
+  {
+   "theme": "Spain's election on 29 Nov and its reading for the Chilean right",
+   "sources": [
+    "Tolerancia Cero (reviewer's reflection, 3 Dec)"
+   ],
+   "said": "PP and Vox won an absolute majority; the reflection suggests the traditional right may feel stronger in negotiating with the government in Chile.",
+   "use": "Coded D470 (Cross-cutting, coalition or vote, strength 1) as a politics-stream context, as the reviewer asked."
+  },
+  {
+   "theme": "Tone inside the governing coalition (Romero remark)",
+   "sources": [
+    "Cómo te lo explico (reviewer's reflection, 2 Dec)"
+   ],
+   "said": "The reviewer heard a remark by Agustín Romero (about being like 'vinagre y agua con colesterol') that sets the tone within the government's forces.",
+   "use": "Not coded: the episode and exact context were not found. Listed in requests."
+  }
+ ],
+ "coverage": {
+  "CL-T03": {
+   "scanned": 3,
+   "note": "Mesa Central, Sun 29 Nov: t13.cl episode page (host Iván Valenzuela, no guests or transcript listed) and the Quiroz interview through BioBioChile, Emol, El Dínamo and La Tercera. Panel review and editorial closing not read: video not reached."
+  },
+  "CL-T01": {
+   "scanned": 0,
+   "note": "Estado Nacional, Sun 29 Nov: no 29 Nov episode page found; the 24horas.cl page fetch needed a permission that was not given in this unattended run. The reviewer's reflection says Quiroz spoke on this programme, but the written coverage places the interview on Mesa Central. Listed in requests."
+  },
+  "CL-T02": {
+   "scanned": 2,
+   "note": "Tolerancia Cero, Mon 30 Nov: the Hube interview through CNN's write-up (one result in the 27 Nov–2 Dec window on the CNN search page). No Minutos de confianza for 30 Nov found; the opening review and the video were not read. The reviewer's reflection on the Spain election was used for D470."
+  },
+  "CL-N11": {
+   "scanned": 2,
+   "note": "Radio Teletrece / Tele13 Radio: Alvarado's interview of 30 Nov through Emol and The Clinic; tele13radio.cl and Spotify episode lists not reached."
+  },
+  "CL-N13": {
+   "scanned": 0,
+   "note": "Radio Duna, Hablemos en Off: search returned only older episodes and platform pages; no episode for 27 Nov–2 Dec found."
+  },
+  "CL-N19": {
+   "scanned": 0,
+   "note": "Matinal TVN: no segment found for the week through search."
+  },
+  "CL-N21": {
+   "scanned": 0,
+   "note": "Matinal Chilevisión (Contigo en la Mañana): chilevision.cl segment pages not reached; Chilevisión news pages on the Rabat vote and the pay deal were seen only as headlines."
+  },
+  "CL-T05": {
+   "scanned": 0,
+   "note": "De esto se habla: no episode for the week found."
+  },
+  "CL-P02": {
+   "scanned": 0,
+   "note": "Animales Políticos: no episode for the week found in search; poderato.com not opened (permission not granted in this unattended run)."
+  },
+  "CL-P04": {
+   "scanned": 0,
+   "note": "Los Columnistas de Mesa Central: no episode page for 30 Nov–2 Dec found; poderato.com not opened. The reviewer's three reflections (Mon–Tue self-immolation, Imacec and CEP milestones, Monday episode) were used for D466–D469."
+  },
+  "CL-P06": {
+   "scanned": 0,
+   "note": "Conversaciones sin Pauta: the latest episode found was 12 Nov; none for the week."
+  },
+  "CL-E02": {
+   "scanned": 0,
+   "note": "ICARE and ENADE: ENADE 2026 was held on 28 Oct; no ICARE event found for 27 Nov–2 Dec."
+  }
+ },
+ "requests": [
+  {
+   "source": "CL-T01",
+   "item": "Estado Nacional, Sun 29 Nov 2026 (24horas.cl/programas/estado-nacional/)",
+   "need": "Link, panel names and notes or a transcript of the review of the week, the closing commentary and the interviews; confirm whether Quiroz also appeared (the reviewer's reflection says so; written coverage says Mesa Central)."
+  },
+  {
+   "source": "CL-T03",
+   "item": "Mesa Central, Sun 29 Nov 2026, https://www.t13.cl/videos/mesa-central/mesa-central-capitulo-29-noviembre-2026-29-11-2026",
+   "need": "Transcript or notes of the panel's review of the week and editorial closing, and the full Quiroz interview."
+  },
+  {
+   "source": "CL-T02",
+   "item": "Tolerancia Cero, Mon 30 Nov 2026 (full episode on CNN Chile's YouTube)",
+   "need": "Video link and notes on the opening review and every Minuto de confianza; the panellist's remark on Spain's election; confirm the air date of the Hube interview (https://www.cnnchile.com/lodijeronencnn/nos-habria-gustado-tener-una-bancada-alineada-constanza-hube-udi-por-resultado-de-acusacion-constitucional-contra-rabat/)."
+  },
+  {
+   "source": "CL-P04",
+   "item": "Los Columnistas de Mesa Central, 30 Nov, 1 Dec and 2 Dec 2026 (https://poderato.com/shows/los-columnistas-de-mesa-central)",
+   "need": "Audio or transcript, columnists' names and main arguments, in particular the discussion of the La Moneda self-immolation, the Imacec and the CEP poll."
+  },
+  {
+   "source": "CL-P02",
+   "item": "Animales Políticos, episode of 30 Nov 2026 (https://poderato.com/shows/animales-pol-ticos)",
+   "need": "Transcript or captions: the week review on the Rabat vote, the 100 days and the CEP poll."
+  },
+  {
+   "source": "CL-P03",
+   "item": "Cómo te lo explico, episode with the Agustín Romero remark (reviewer's reflection, 2 Dec)",
+   "need": "Link and the sentence in context, to see who the 'vinagre y agua con colesterol' remark was about."
+  },
+  {
+   "source": "CL-N11",
+   "item": "Tele13 Radio original podcasts, 27 Nov–2 Dec (https://tele13radio.cl/category/podcast-originales and https://open.spotify.com/show/1THuP9nJ6tSAQBbXbpfqvz)",
+   "need": "List of episodes with titles and guests; both pages stay blocked."
+  },
+  {
+   "source": "CL-N13",
+   "item": "Hablemos en Off (Radio Duna), 27 Nov–2 Dec",
+   "need": "Episode list, guests and audio or notes for any episode on the Rabat vote, the pay deal or unemployment."
+  },
+  {
+   "source": "CL-N21",
+   "item": "Contigo en la Mañana (Chilevisión), 30 Nov–2 Dec, https://www.chilevision.cl/programas/contigo-en-la-manana/",
+   "need": "Text of segments on the La Moneda self-immolation and unemployment."
+  },
+  {
+   "source": "CL-N19",
+   "item": "Buenos Días a Todos (TVN), 30 Nov–2 Dec",
+   "need": "Confirm the current show name and obtain segments on unemployment, the Imacec and the self-immolation."
+  },
+  {
+   "source": "CL-T05",
+   "item": "De esto se habla (El País and ADN), 27 Nov–2 Dec",
+   "need": "YouTube or elpais.com link, air date and chapters of any episode."
+  },
+  {
+   "source": "CL-P06",
+   "item": "Conversaciones sin Pauta (Radio Pauta), 27 Nov–2 Dec (https://www.pauta.cl/category/conversaciones-sin-pauta/)",
+   "need": "Latest episode title, guest and any text."
+  }
+ ]
+}

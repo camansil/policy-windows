@@ -3,11 +3,11 @@
   "country": "Chile",
   "iso": "CL",
   "run": "2026-11",
-  "generated": "2026-11-27",
-  "latestWeek": "W11",
+  "generated": "2026-12-03",
+  "latestWeek": "W12",
   "title": "Policy Window Monitor — Chile",
   "protocol": "v0.4",
-  "note": "Pilot run. The latest week was published after a partial review: a person reviewed the Budget (T08) and Education budget (T14) signals; every other level is as proposed by the Friday run and checked by a second model. A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."
+  "note": "Pilot run. The latest week's levels are proposed and await review. A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."
  },
  "weeks": [
   {
@@ -64,6 +64,11 @@
    "id": "W11",
    "label": "20–26 Nov",
    "start": "2026-11-20"
+  },
+  {
+   "id": "W12",
+   "label": "27 Nov–5 Dec",
+   "start": "2026-11-27"
   }
  ],
  "statusLabels": {
@@ -126,6 +131,10 @@
     [
      2,
      1
+    ],
+    [
+     2,
+     0
     ],
     [
      2,
@@ -197,6 +206,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     2
     ]
    ],
    "openWeek": 4,
@@ -252,6 +265,10 @@
     [
      1,
      1
+    ],
+    [
+     0,
+     2
     ],
     [
      0,
@@ -331,6 +348,10 @@
     [
      3,
      1
+    ],
+    [
+     3,
+     1
     ]
    ],
    "openWeek": 7,
@@ -388,6 +409,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     1
     ],
     [
      1,
@@ -467,6 +492,10 @@
     [
      2,
      2
+    ],
+    [
+     2,
+     2
     ]
    ],
    "openWeek": 11,
@@ -501,6 +530,10 @@
    "opened": "Politics, before the period",
    "timing": "Promulgation and publication pending; in force six months after publication, phased in over four years",
    "traj": [
+    [
+     2,
+     3
+    ],
     [
      2,
      3
@@ -611,6 +644,10 @@
     [
      1,
      1
+    ],
+    [
+     1,
+     1
     ]
    ],
    "openWeek": 4,
@@ -679,6 +716,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     2
     ]
    ],
    "openWeek": 4,
@@ -736,6 +777,10 @@
     [
      0,
      0
+    ],
+    [
+     0,
+     0
     ]
    ],
    "openWeek": null,
@@ -784,6 +829,10 @@
     [
      1,
      2
+    ],
+    [
+     0,
+     1
     ],
     [
      0,
@@ -846,6 +895,10 @@
     [
      0,
      0
+    ],
+    [
+     0,
+     0
     ]
    ],
    "openWeek": null,
@@ -903,6 +956,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     1
     ],
     [
      1,
@@ -973,6 +1030,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     2
     ]
    ],
    "openWeek": 4,
@@ -1024,6 +1085,10 @@
     ],
     [
      1,
+     1
+    ],
+    [
+     0,
      1
     ],
     [
@@ -1083,6 +1148,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     1
     ],
     [
      1,
@@ -1151,6 +1220,10 @@
     [
      0,
      2
+    ],
+    [
+     0,
+     2
     ]
    ],
    "openWeek": null,
@@ -1203,6 +1276,10 @@
     ],
     [
      1,
+     1
+    ],
+    [
+     2,
      1
     ],
     [
@@ -1263,6 +1340,10 @@
     [
      0,
      2
+    ],
+    [
+     0,
+     2
     ]
    ],
    "openWeek": null,
@@ -1300,6 +1381,10 @@
     null,
     null,
     null,
+    [
+     0,
+     0
+    ],
     [
      0,
      0
@@ -1396,6 +1481,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     2
     ]
    ],
    "P": 1,
@@ -1428,6 +1517,10 @@
     null,
     null,
     null,
+    [
+     3,
+     1
+    ],
     [
      3,
      1
@@ -1468,6 +1561,10 @@
     null,
     null,
     null,
+    [
+     1,
+     0
+    ],
     [
      1,
      0
@@ -1523,6 +1620,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     2
     ]
    ],
    "P": 1,
@@ -1568,6 +1669,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     2
     ]
    ],
    "P": 1,
@@ -1608,6 +1713,10 @@
     null,
     null,
     null,
+    [
+     2,
+     1
+    ],
     [
      2,
      1
@@ -2106,124 +2215,7 @@
    "Budget topics count in the problem stream only when there is an event: a cut that draws coverage, a line rejected or not approved, a failed vote or a deadlock. Routine budget debate is technical and is coded in the politics stream (from W10, reviewer's rule)."
   ]
  },
- "report": {
-  "intro": "Three windows closed with decisions on 25 Nov: Congress passed the 2027 Budget (T08), including the Education line (T14), and the Senate approved Sala Cuna Universal 27–13–1 and sent it to promulgation (T07). Before the Budget passed, the Senate rejected the Agriculture line and the Chamber rejected four ministries at third reading; a mixed committee restored every line. The reviewer set both Budget streams at 1, because the rejections mattered to legislators more than to the public, and rated the teachers' national strike of 24 Nov as the Education budget's focusing event. The constitutional accusation against the Justice Minister (T04) is closing: vote counts reported before the 30 Nov floor vote show support for it falling (politics proposed at 1). Employment (T06) is a potential window again: the President named jobs the government's priority with a 100-day target to 11 March (politics 2), while unemployment stays near 10% (problem 2). Medical-leave reform (T26) joins the watch list. The stories most covered by the programmes and editorials read were the use of senators' signatures to change Budget quorums (Caso Firmas), presidential approval (Criteria 23%, Cadem 28%) and the peso's fall against the dollar. Eleven streams with no new items for three weeks were lowered by the carry rule.",
-  "topics": {
-   "T08": "Window closed: decision taken. Problem 1, politics 1 (set by the reviewer). The Senate dispatched the budget on 20 Nov with Agriculture rejected on two 14–14 ties; on 23 Nov the Chamber rejected Culture, Agriculture, Women and Interior and other lines; on 24 Nov the mixed committee accepted Hacienda's proposals restoring them (Indap +CLP 10bn); on 25 Nov Congress dispatched the law (Chamber 113–9–9, Senate 44–4). Real spending growth 1.7% and a structural deficit of 1.8% of GDP. Watch: the public-sector pay bill (4.6% agreed on 27 Nov) and the dispute over contrata non-renewals.",
-   "T14": "Window closed: decision taken on the Education line. Problem 1, politics 2 (set by the reviewer). The national teachers' strike of 24 Nov against the cuts and the loss of 83,000 SLEP hours is the problem-stream event; the final law kept Yo Elijo Mi PC's CLP 35bn and added up to 40,000 SLEP hours. The Constitutional Court cleared the SLEP postponement bill on 26 Nov. Watch: the SLEP postponement law (municipal requests by 1 Dec) and staffing at the start of the school year.",
-   "T07": "Window closed: decision taken. Problem 2, politics 3. The Senate approved Sala Cuna Universal 27–13–1 on 25 Nov and sent it to promulgation, after a one-day delay. Editorials frame it as a female-employment reform. Watch: promulgation, the promised 20% copayment cap and implementation over four years.",
-   "T04": "Window closing. Problem 3, politics proposed 2→1. The committee received 1,886 reduction decrees (23 Nov), but the count turned: about 67 for against 71 against or abstaining (La Tercera, 25 Nov), the PNL votes as a bloc against, and two PDG deputies are on medical leave covering the vote. Rabat's approval fell to 24% (Cadem). Watch: the Chamber floor vote on Mon 30 Nov; approval would move politics back up.",
-   "T06": "Window reopened (problem window). Problem 2, politics proposed 1→2. Kast named employment the government's emergency with a 100-day test to 11 March; the hourly-contract bill advanced in the Senate Labour Committee; Sofofa proposed a tripartite jobs pact. Watch: INE's 10.0% unemployment for Aug–Oct (27 Nov, W12) and whether new measures follow.",
-   "T21": "Problem proposed 3→1 and politics 3→2 after the window closed with Ley 21.857: what remains is feedback on the truckers' deal (59% disagree, Criteria). Watch: the price cap expires on 7 Apr 2027.",
-   "T18": "Problem 1→2: snowmelt floods isolated 2,032 people in Atacama and Coquimbo and a heat wave brought fire alerts; politics stays 1 (preventive emergency to 31 Jan 2027). Watch: the start of the fire season.",
-   "T25": "Problem 0→1 on converging commentary; politics 2. The final budget carries no ban on hormone therapy for minors; Minsal will revise its guidelines under a PNL threat of an accusation against the Health Minister.",
-   "T03": "Politics 1→2 (13th expulsion flight; a voluntary-departure bill announced); problem 1→0 under the carry rule. No window.",
-   "T19": "Politics 1→2: the OAS approved Chile's TIAR initiative against organised crime 14–2–1. No problem stream.",
-   "T26": "New topic: medical-leave reform. Problem 2 (CNEP study on public-sector leave; isapres' leave-subsidy spending −22%), politics 1 (union pressure on Minsal).",
-   "T16": "Politics 2→1: only a broadcast promise of lower tolls and electricity bills.",
-   "T05": "Politics 2→1: one editorial on the fiscal cost of pensions.",
-   "T02": "Carry rule: politics 3→2 (no politics item since before W9). Problem 1 on the government's crime balance.",
-   "T10": "Carry rule: both streams 1→0 (no items since before W9).",
-   "T11": "Carry rule: problem 1→0 and politics 2→1 (no items since before W9).",
-   "T12": "Carry rule: politics 1→0.",
-   "T13": "Carry rule: politics 2→1; problem 1 on SII tobacco revenue.",
-   "T15": "Carry rule: problem 1→0; politics 1 on one CAE column.",
-   "T01": "Problem stays 2 on the prosecutors' organised-crime report and two police operations; politics 1→0 under the carry rule.",
-   "T17": "Carry rule: problem 1→0; politics stays 2 (Ley Cholito funding restored in the mixed committee)."
-  },
-  "comingUp": [
-   {
-    "date": "2026-11-30",
-    "when": "Mon 30 Nov",
-    "dateStatus": "scheduled",
-    "event": "Chamber floor vote on the accusation against the Justice Minister",
-    "topic": "T04",
-    "stream": "Politics",
-    "couldMove": "Approval sends it to the Senate and keeps the window open; rejection closes it."
-   },
-   {
-    "date": "2026-11-30",
-    "when": "30 Nov–1 Dec",
-    "dateStatus": "expected",
-    "event": "Public-sector pay bill filed in Congress (4.6% agreed on 27 Nov)",
-    "topic": "new",
-    "stream": "Politics",
-    "couldMove": "A bill with urgency would be a formal step; the reviewer asked to watch public-sector pay as a topic of its own."
-   },
-   {
-    "date": "2026-12-01",
-    "when": "Tue 1 Dec",
-    "dateStatus": "scheduled",
-    "event": "Imacec for October (Banco Central)",
-    "topic": "T22",
-    "stream": "Problem",
-    "couldMove": "A second negative month would be a new indicator change for growth."
-   },
-   {
-    "date": "2026-12-04",
-    "when": "about 4 Dec",
-    "dateStatus": "expected",
-    "event": "Comptroller's deadline for the Science ministry on the OpenAI memorandum",
-    "topic": "T24",
-    "stream": "Problem",
-    "couldMove": "A finding against the ministry would count as feedback (problem 2)."
-   },
-   {
-    "date": "2026-12-04",
-    "when": "Fri 4 Dec",
-    "dateStatus": "scheduled",
-    "event": "INE wages and labour costs for October",
-    "topic": "T06",
-    "stream": "Problem",
-    "couldMove": "Falling real wages would add to the unemployment signal."
-   },
-   {
-    "date": "2026-12-07",
-    "when": "Mon 7 Dec",
-    "dateStatus": "scheduled",
-    "event": "November CPI (INE, 08:00)",
-    "topic": "T22",
-    "stream": "Problem",
-    "couldMove": "Inflation above 4.5% a year would strengthen the cost-of-living indicator; also bears on fuel prices (T21)."
-   },
-   {
-    "date": "2026-12-07",
-    "when": "Mon 7 Dec",
-    "dateStatus": "scheduled",
-    "event": "Sixth electricity-subsidy application round opens",
-    "topic": "T16",
-    "stream": "Politics",
-    "couldMove": "Only a change in the subsidy's size or rules would move the stream."
-   },
-   {
-    "date": "2026-12-15",
-    "when": "Tue 15 Dec",
-    "dateStatus": "scheduled",
-    "event": "Banco Central monetary policy meeting (rate 4.5%)",
-    "topic": "T22",
-    "stream": "Problem",
-    "couldMove": "A rate rise during a recession would be a new focusing point for growth."
-   },
-   {
-    "date": "2026-12-30",
-    "when": "about 30 Dec",
-    "dateStatus": "expected",
-    "event": "INE unemployment for Sep–Nov",
-    "topic": "T06",
-    "stream": "Problem",
-    "couldMove": "INE publishes at the end of each month (30 Sep, 29 Oct, 27 Nov; the same quarter last year on 30 Dec 2025). A rate above 10.0% would support problem 3 and keep the window open."
-   },
-   {
-    "date": "weekly",
-    "when": "every Sunday",
-    "dateStatus": "scheduled",
-    "event": "Cadem Plaza Pública (presidential approval)",
-    "topic": "Cross-cutting",
-    "stream": "Politics",
-    "couldMove": "Approval below 25% weakens every window that depends on the executive."
-   }
-  ]
- },
+ "report": {},
  "reviews": [
   {
    "week": "W9",
@@ -5051,6 +5043,15 @@
      "rationale": "Why agenda tool (budget): Ley Cholito funding and regional-government funds restored in the mixed committee. One source."
     }
    ]
+  },
+  {
+   "week": "W12",
+   "label": "27 Nov–5 Dec",
+   "status": "proposed",
+   "reviewNote": "",
+   "note": "Partial week (Thursday run, part 1; W12 is the nine-day transition week, Fri 27 Nov to Sat 5 Dec): the sources that need transcription, covering 27 Nov to Wed 2 Dec, items D460–D470. Levels are carried from W11 unchanged; no new signals or concept checks. Sunday's run adds the text sources, the completeness check, concept checks and levels, and replaces this file. Most audio and video were read through write-ups; D466–D470 rest partly on the reviewer's reflections. What a person should obtain is in requests.",
+   "signals": [],
+   "conceptSignals": []
   }
  ],
  "stories": [],
@@ -12441,6 +12442,182 @@
    "quote": "",
    "id": "D459",
    "week": "W11"
+  },
+  {
+   "date": "2026-11-29",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/videos/mesa-central/mesa-central-capitulo-29-noviembre-2026-29-11-2026",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Finance Minister Jorge Quiroz; President Kast",
+   "strength": 2,
+   "note": "Asked about Kast's promise of a 'radical change' within 100 days (to 11 March), Quiroz said he did not know exactly what the President had said and that the economy moves slowly. The ministers' two readings of the 100-day marker opened a debate on Monday.",
+   "context": "Mesa Central (host Iván Valenzuela), Sun 29 Nov 2026, interview with the Finance Minister; read through BioBioChile, Emol and El Dínamo write-ups (video not read)",
+   "quote": "En economía van de a poco",
+   "id": "D460",
+   "week": "W12"
+  },
+  {
+   "date": "2026-11-29",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/29/ministro-quiroz-y-promesa-de-100-dias-de-kast-en-economia-las-cosas-no-funcionan-asi.shtml",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Finance Minister Jorge Quiroz",
+   "strength": 2,
+   "note": "Quiroz said the first positive signal could come with the January 2027 Imacec (published 1 March), projected 2027 growth of 3.3% and investment growth above 8%, and expected the labour market to recover gradually from March. Hacienda follows daily SII invoice data, which have risen for three months.",
+   "context": "Mesa Central, Sun 29 Nov 2026, Finance Minister interview; BioBioChile write-up",
+   "quote": "",
+   "id": "D461",
+   "week": "W12"
+  },
+  {
+   "date": "2026-11-29",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/29/ministro-quiroz-y-promesa-de-100-dias-de-kast-en-economia-las-cosas-no-funcionan-asi.shtml",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Finance Minister Jorge Quiroz",
+   "strength": 1,
+   "note": "Quiroz called the 2027 Budget agreement with the opposition 'un éxito de la política'; spending growth is capped at 1.7%, with more funding for security, childhood, public works and housing.",
+   "context": "Mesa Central, Sun 29 Nov 2026, Finance Minister interview; BioBioChile write-up",
+   "quote": "",
+   "id": "D462",
+   "week": "W12"
+  },
+  {
+   "date": "2026-11-30",
+   "source": "Tele13 Radio",
+   "type": "Radio",
+   "url": "https://www.emol.com/noticias/Nacional/2026/11/30/1218571/alvarado-descarta-diferencia-quiroz-kast.html",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Interior and Segegob Minister Claudio Alvarado",
+   "strength": 2,
+   "note": "On T13 Radio, Alvarado said there is no difference between Kast and Quiroz on the 100 days, and that the government will report on its work on 11 March (one year). He called on ministers to speed up implementation.",
+   "context": "Tele13 Radio, Mon 30 Nov 2026, interview with the Interior Minister; Emol and The Clinic write-ups (audio not heard)",
+   "quote": "aquí no hay ninguna diferencia",
+   "id": "D463",
+   "week": "W12"
+  },
+  {
+   "date": "2026-11-30",
+   "source": "Tele13 Radio",
+   "type": "Radio",
+   "url": "https://www.emol.com/noticias/Nacional/2026/11/30/1218571/alvarado-descarta-diferencia-quiroz-kast.html",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Interior and Segegob Minister Claudio Alvarado",
+   "strength": 1,
+   "note": "Alvarado said unemployment should moderate, backed by the US$300m 'Chile Despega' programme and more than 1,000 projects.",
+   "context": "Tele13 Radio, Mon 30 Nov 2026; Emol write-up",
+   "quote": "",
+   "id": "D464",
+   "week": "W12"
+  },
+  {
+   "date": "2026-11-30",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.cnnchile.com/lodijeronencnn/nos-habria-gustado-tener-una-bancada-alineada-constanza-hube-udi-por-resultado-de-acusacion-constitucional-contra-rabat/",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Constanza Hube (UDI deputy)",
+   "strength": 2,
+   "note": "After the Chamber rejected the accusation against Justice Minister Fernando Rabat (75 for, 69 against, 9 abstentions; 77 needed), Hube said the UDI would have liked an aligned caucus; four UDI deputies abstained and one (ind-UDI) voted in favour. She called the accusation's arguments weak and said ministers act as 'fusibles'.",
+   "context": "Tolerancia Cero, CNN Chile, interview Mon 30 Nov 2026 (the page's embedded posts are dated 1 Dec, so the air date needs confirming); read through CNN's write-up",
+   "quote": "nos habría gustado tener una bancada alineada",
+   "id": "D465",
+   "week": "W12"
+  },
+  {
+   "date": "2026-11-30",
+   "source": "Los Columnistas de Mesa Central",
+   "type": "Podcast",
+   "url": "https://www.eldinamo.cl/pais/2026/11/30/cinco-carabineros-lesionados-tras-atender-a-hombre-que-se-intento-quemar-frente-a-la-moneda/",
+   "topic": "T06",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Unemployed man (32); Carabineros",
+   "strength": 1,
+   "note": "On Mon 30 Nov a 32-year-old man unemployed for five months tried to set himself on fire outside La Moneda, asking to speak with Kast; five Carabineros were hurt. Press reports found no government reaction on the day, so it is coded at strength 1 until the coverage and any official response are seen (reviewer's reflection: possible focusing event).",
+   "context": "Event from El Dínamo, Emol, BioBioChile; flagged by the reviewer's reflection on Los Columnistas de Mesa Central (episode not heard)",
+   "quote": "",
+   "id": "D466",
+   "week": "W12"
+  },
+  {
+   "date": "2026-12-01",
+   "source": "Los Columnistas de Mesa Central",
+   "type": "Podcast",
+   "url": "https://emol.com/noticias/Economia/2026/12/01/1218753/quiroz-imacec-octubre.html",
+   "topic": "T06",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Banco Central; Finance Minister Quiroz",
+   "strength": 2,
+   "note": "The October Imacec fell 1.7% year on year, the fourth annual fall and worse than expected (mining −7.2%, non-mining −1.0%). Quiroz said the result 'no me gusta' and pointed to October weather and maintenance stops. Flagged by the reviewer as one of the week's two milestones.",
+   "context": "Imacec release Tue 1 Dec 2026, from Emol; reviewer's reflection on Los Columnistas de Mesa Central",
+   "quote": "El resultado no me gusta",
+   "id": "D467",
+   "week": "W12"
+  },
+  {
+   "date": "2026-12-01",
+   "source": "Los Columnistas de Mesa Central",
+   "type": "Podcast",
+   "url": "https://biobiochile.cl/noticias/nacional/chile/2026/12/01/encuesta-cep-69-desaprueba-el-gobierno-de-jose-antonio-kast-y-21-lo-aprueba.shtml",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "actor": "CEP; President Kast",
+   "strength": 2,
+   "note": "CEP poll (Oct–Nov): 69% disapprove of the Kast government and 21% approve (from 52% and 34% in Apr–May); trust in the government 17%. The reviewer notes this is a periodic report rather than an event.",
+   "context": "CEP survey published Tue 1 Dec 2026, from BioBioChile; reviewer's reflection on Los Columnistas de Mesa Central",
+   "quote": "",
+   "id": "D468",
+   "week": "W12"
+  },
+  {
+   "date": "2026-12-01",
+   "source": "Los Columnistas de Mesa Central",
+   "type": "Podcast",
+   "url": "https://biobiochile.cl/noticias/nacional/chile/2026/12/01/encuesta-cep-69-desaprueba-el-gobierno-de-jose-antonio-kast-y-21-lo-aprueba.shtml",
+   "topic": "T06",
+   "stream": "Problem",
+   "concept": "Salience",
+   "actor": "CEP",
+   "strength": 2,
+   "note": "In the CEP poll, 35% name employment among the problems the government should prioritise (18% in the previous round), third after crime (55%) and health (38%).",
+   "context": "CEP survey published Tue 1 Dec 2026, from BioBioChile",
+   "quote": "",
+   "id": "D469",
+   "week": "W12"
+  },
+  {
+   "date": "2026-11-29",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.emol.com/noticias/Nacional/2026/11/30/1218594/analisis-izquierda-por-elecciones-espana.html",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Spanish PP; Chile Vamos",
+   "strength": 1,
+   "note": "Reviewer's reflection: a Tolerancia Cero panellist read Spain's 29 Nov election (PP and Vox with an absolute majority) as energy for the traditional right, which could give Chile Vamos a different negotiating lever. Chilean left actors read it as a lesson on fragmentation (Emol, 30 Nov). The panel's own words were not read.",
+   "context": "Reviewer's reflection on Tolerancia Cero; Emol 30 Nov for the Spain result and Chilean reactions",
+   "quote": "",
+   "id": "D470",
+   "week": "W12"
   }
  ],
  "concepts": {
