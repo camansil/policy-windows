@@ -7,7 +7,7 @@
  },
  "generated": "2026-11-27",
  "protocol": "v0.4",
- "reviewStatus": "partly reviewed",
+ "reviewStatus": "reviewed",
  "partial": false,
  "coveredTo": "2026-11-26",
  "note": "Full week 20–26 Nov, completed on Fri 27 Nov from the Thursday partial file (items D312–D343 kept, ids unchanged). The Friday run added the text sources, polls, data, Congress and executive sources and the remaining audio and video (D344–D459), the completeness check, concept checks and levels. Three windows closed with decisions taken on 25 Nov: the 2027 Budget (T08), the Education budget (T14) and Sala Cuna Universal (T07). The Rabat accusation window (T04) starts closing as the vote count turned against it before the 30 Nov floor vote; the employment window (T06) reopens on the executive's 100-day jobs push. New topic T26 (medical-leave reform). The carry rule was applied to eleven dormant topic streams. No reviewer decisions, week notes or source notes were found for W11, and W10 was already reviewed, so step 0 changed no earlier file. Events dated 27 Nov (INE unemployment 10.0%, the committee's 3–2 report on Rabat, the 4.6% public-sector pay deal) belong to W12.",
@@ -3795,7 +3795,14 @@
     "D373",
     "D374"
    ],
-   "rationale": "Stays 2 on frame consensus: two editorials (DF, La Tercera) share the female-employment frame of the bill's sponsors. This answers the W10 query: the stream now has items, so the carry rule does not apply."
+   "rationale": "Stays 2 on frame consensus: two editorials (DF, La Tercera) share the female-employment frame of the bill's sponsors. This answers the W10 query: the stream now has items, so the carry rule does not apply.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T07",
@@ -3815,7 +3822,14 @@
     "D372",
     "D375"
    ],
-   "rationale": "Stays 3, and the window closes with a decision taken: the Senate approved Sala Cuna Universal 27–13–1 on 25 Nov and sent it to promulgation. Kast's national broadcast and the rollout plan follow from the decision."
+   "rationale": "Stays 3, and the window closes with a decision taken: the Senate approved Sala Cuna Universal 27–13–1 on 25 Nov and sent it to promulgation. Kast's national broadcast and the rollout plan follow from the decision.",
+   "review": {
+    "decision": "approve",
+    "final": 3,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T04",
@@ -3837,7 +3851,14 @@
     "D392",
     "D393"
    ],
-   "rationale": "Stays 3. The 1,886 decrees handed to the committee widened the case (focusing event, 3), with feedback from four sources and cross-side agreement that the reductions were an error."
+   "rationale": "Stays 3. The 1,886 decrees handed to the committee widened the case (focusing event, 3), with feedback from four sources and cross-side agreement that the reductions were an error.",
+   "review": {
+    "decision": "approve",
+    "final": 3,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T04",
@@ -3866,7 +3887,14 @@
     "D339",
     "D383"
    ],
-   "rationale": "Proposed 2→1, and the window starts closing. Protocol: lower politics by one when coalition arithmetic suggests blocking. Counts this week put the accusation short (about 67 for against 71; La Tercera, 25 Nov), the PNL votes as a bloc against, two PDG deputies are on leave covering the vote, and Kast still backs Rabat (executive signal against the move). Public opinion is against the minister (24% in Cadem), which is why this is not lower. The floor vote on Mon 30 Nov decides: if the accusation passes the Chamber, politics returns to 2 or 3."
+   "rationale": "Proposed 2→1, and the window starts closing. Protocol: lower politics by one when coalition arithmetic suggests blocking. Counts this week put the accusation short (about 67 for against 71; La Tercera, 25 Nov), the PNL votes as a bloc against, two PDG deputies are on leave covering the vote, and Kast still backs Rabat (executive signal against the move). Public opinion is against the minister (24% in Cadem), which is why this is not lower. The floor vote on Mon 30 Nov decides: if the accusation passes the Chamber, politics returns to 2 or 3.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T06",
@@ -3879,7 +3907,14 @@
    "items": [
     "D420"
    ],
-   "rationale": "Stays 2 (carried, with a salience mention). INE's 10.0% for Aug–Oct, the first double-digit rate since 2021, was published on 27 Nov and will be coded in W12, where it is likely to raise the stream."
+   "rationale": "Stays 2 (carried, with a salience mention). INE's 10.0% for Aug–Oct, the first double-digit rate since 2021, was published on 27 Nov and will be coded in W12, where it is likely to raise the stream.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T06",
@@ -3899,7 +3934,14 @@
     "D418",
     "D419"
    ],
-   "rationale": "Proposed 1→2, so the employment window reopens. The reviewer set 1 in W10 because there was no government move; this week the executive named employment its emergency with a 100-day test (El Mostrador, Infobae), the hourly-contract bill advanced in the Senate Labour Committee (Pauta), and Sofofa and the CPC put jobs at the top of their agenda. The move is an executive priority with existing tools, no new measure; if the reviewer reads it as words only, keep 1."
+   "rationale": "Proposed 1→2, so the employment window reopens. The reviewer set 1 in W10 because there was no government move; this week the executive named employment its emergency with a 100-day test (El Mostrador, Infobae), the hourly-contract bill advanced in the Senate Labour Committee (Pauta), and Sofofa and the CPC put jobs at the top of their agenda. The move is an executive priority with existing tools, no new measure; if the reviewer reads it as words only, keep 1.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T22",
@@ -3918,7 +3960,14 @@
     "D424",
     "D334"
    ],
-   "rationale": "Stays 3: the peso's slide to about 1,041 per dollar and copper's fall add to the Q3 contraction (several sources)."
+   "rationale": "Stays 3: the peso's slide to about 1,041 per dollar and copper's fall add to the Q3 contraction (several sources).",
+   "review": {
+    "decision": "approve",
+    "final": 3,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T22",
@@ -3935,7 +3984,14 @@
     "D323",
     "D426"
    ],
-   "rationale": "Stays 1: Kast's call to invest and the PPD's interpellation push are not a growth plan; the government's employment push is coded under T06."
+   "rationale": "Stays 1: Kast's call to invest and the PPD's interpellation push are not a growth plan; the government's employment push is coded under T06.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T18",
@@ -3953,7 +4009,14 @@
     "D440",
     "D442"
    ],
-   "rationale": "Raised 1→2. Snowmelt floods isolated 2,032 people (focusing event, 3) and a heat wave brought fire alerts; La Tercera warns of a hard fire season. Kept at 2 rather than 3 because the floods are regional and the fire season has not started."
+   "rationale": "Raised 1→2. Snowmelt floods isolated 2,032 people (focusing event, 3) and a heat wave brought fire alerts; La Tercera warns of a hard fire season. Kept at 2 rather than 3 because the floods are regional and the fire season has not started.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T18",
@@ -3967,7 +4030,14 @@
     "D438",
     "D441"
    ],
-   "rationale": "Stays 1 although the government-intention check is 2: the preventive emergency and the air tanker are operational responses under existing powers, with no policy change on the table. Raising politics to 2 would flag a window for a decision already taken."
+   "rationale": "Stays 1 although the government-intention check is 2: the preventive emergency and the air tanker are operational responses under existing powers, with no policy change on the table. Raising politics to 2 would flag a window for a decision already taken.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T24",
@@ -3981,7 +4051,14 @@
     "D427",
     "D428"
    ],
-   "rationale": "Stays 1 although the feedback check is 2: the Comptroller asked for explanations on the OpenAI memorandum (due about 4 Dec) without a finding. Raise to 2 if the Comptroller objects; that would make Science a potential window by rule."
+   "rationale": "Stays 1 although the feedback check is 2: the Comptroller asked for explanations on the OpenAI memorandum (due about 4 Dec) without a finding. Raise to 2 if the Comptroller objects; that would make Science a potential window by rule.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T24",
@@ -3999,7 +4076,14 @@
     "D333",
     "D431"
    ],
-   "rationale": "Stays 2: the minister stays with La Moneda's backing, the undersecretary post is filled on an acting basis, and the Science line was restored 26–0."
+   "rationale": "Stays 2: the minister stays with La Moneda's backing, the undersecretary post is filled on an acting basis, and the Science line was restored 26–0.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T25",
@@ -4015,7 +4099,14 @@
     "D436",
     "D435"
    ],
-   "rationale": "Raised 0→1: commentators from different sides (Rincón, Peña) converge on treating this as a clinical question rather than an age bar, and a long podcast took it up. No event, indicator or report; the W10 question on counting the failed 21–21 vote stays open."
+   "rationale": "Raised 0→1: commentators from different sides (Rincón, Peña) converge on treating this as a clinical question rather than an age bar, and a long podcast took it up. No event, indicator or report; the W10 question on counting the failed 21–21 vote stays open.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T25",
@@ -4031,7 +4122,14 @@
     "D434",
     "D337"
    ],
-   "rationale": "Stays 2: Minsal will revise its guidelines and circulars after the glosa failed, under a PNL threat of an accusation against the Health Minister."
+   "rationale": "Stays 2: Minsal will revise its guidelines and circulars after the glosa failed, under a PNL threat of an accusation against the Health Minister.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T01",
@@ -4049,7 +4147,14 @@
     "D445",
     "D342"
    ],
-   "rationale": "Stays 2: the prosecutors' organised-crime report (homicides down, drug markets up) and two large police operations."
+   "rationale": "Stays 2: the prosecutors' organised-crime report (homicides down, drug markets up) and two large police operations.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T03",
@@ -4058,7 +4163,14 @@
    "proposed": 0,
    "concepts": [],
    "items": [],
-   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0."
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0.",
+   "review": {
+    "decision": "approve",
+    "final": 0,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T03",
@@ -4072,7 +4184,14 @@
     "D447",
     "D448"
    ],
-   "rationale": "Raised 1→2: a 13th expulsion flight and the announced voluntary-departure bill (Cooperativa, BioBio). Problem falls to 0, so no window."
+   "rationale": "Raised 1→2: a 13th expulsion flight and the announced voluntary-departure bill (Cooperativa, BioBio). Problem falls to 0, so no window.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T02",
@@ -4081,7 +4200,14 @@
    "proposed": 2,
    "concepts": [],
    "items": [],
-   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 3→2. Only a government crime balance (problem stream) was found this week."
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 3→2. Only a government crime balance (problem stream) was found this week.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T05",
@@ -4094,7 +4220,14 @@
    "items": [
     "D449"
    ],
-   "rationale": "2→1: no politics item since W9 apart from one DF editorial on the fiscal cost of pensions (mood, 1). The window closed in W10."
+   "rationale": "2→1: no politics item since W9 apart from one DF editorial on the fiscal cost of pensions (mood, 1). The window closed in W10.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T09",
@@ -4107,7 +4240,14 @@
    "items": [
     "D450"
    ],
-   "rationale": "Stays 2 (closed topic): the Ricarte Soto amount was confirmed in the final budget."
+   "rationale": "Stays 2 (closed topic): the Ricarte Soto amount was confirmed in the final budget.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T10",
@@ -4116,7 +4256,14 @@
    "proposed": 0,
    "concepts": [],
    "items": [],
-   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0."
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0.",
+   "review": {
+    "decision": "approve",
+    "final": 0,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T10",
@@ -4125,7 +4272,14 @@
    "proposed": 0,
    "concepts": [],
    "items": [],
-   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0."
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0.",
+   "review": {
+    "decision": "approve",
+    "final": 0,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T11",
@@ -4134,7 +4288,14 @@
    "proposed": 0,
    "concepts": [],
    "items": [],
-   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0."
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0.",
+   "review": {
+    "decision": "approve",
+    "final": 0,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T11",
@@ -4143,7 +4304,14 @@
    "proposed": 1,
    "concepts": [],
    "items": [],
-   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 2→1."
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 2→1.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T12",
@@ -4152,7 +4320,14 @@
    "proposed": 0,
    "concepts": [],
    "items": [],
-   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0."
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0.",
+   "review": {
+    "decision": "approve",
+    "final": 0,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T13",
@@ -4161,7 +4336,14 @@
    "proposed": 1,
    "concepts": [],
    "items": [],
-   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 2→1. One SII revenue headline is coded in the problem stream."
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 2→1. One SII revenue headline is coded in the problem stream.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T15",
@@ -4170,7 +4352,14 @@
    "proposed": 0,
    "concepts": [],
    "items": [],
-   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0."
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0.",
+   "review": {
+    "decision": "approve",
+    "final": 0,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T16",
@@ -4183,7 +4372,14 @@
    "items": [
     "D453"
    ],
-   "rationale": "2→1: the toll-refund law and No+TAG were W10; this week only Kast's broadcast promise of lower tolls and bills (1). Follows the second check's W10 suggestion."
+   "rationale": "2→1: the toll-refund law and No+TAG were W10; this week only Kast's broadcast promise of lower tolls and bills (1). Follows the second check's W10 suggestion.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T17",
@@ -4196,7 +4392,14 @@
    "items": [
     "D454"
    ],
-   "rationale": "Stays 2: Ley Cholito and regional-government funds restored in the mixed committee (one item, plus W10's items within the carry period)."
+   "rationale": "Stays 2: Ley Cholito and regional-government funds restored in the mixed committee (one item, plus W10's items within the carry period).",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T19",
@@ -4209,7 +4412,14 @@
    "items": [
     "D455"
    ],
-   "rationale": "Raised 1→2: the OAS approved Chile's TIAR initiative 14–2–1 (El Mostrador). One source but a decision in a multilateral body; problem 0, so no window."
+   "rationale": "Raised 1→2: the OAS approved Chile's TIAR initiative 14–2–1 (El Mostrador). One source but a decision in a multilateral body; problem 0, so no window.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T21",
@@ -4223,7 +4433,14 @@
     "D456",
     "D324"
    ],
-   "rationale": "Proposed 3→1, as W10 anticipated: the window closed with Ley 21.857; what remains is feedback (59% disagree with the truckers' deal; a coalition senator's criticism). Kept at 1 below its feedback check (2): feedback on a decision already taken does not reopen the problem; the reviewer may prefer 2."
+   "rationale": "Proposed 3→1, as W10 anticipated: the window closed with Ley 21.857; what remains is feedback (59% disagree with the truckers' deal; a coalition senator's criticism). Kept at 1 below its feedback check (2): feedback on a decision already taken does not reopen the problem; the reviewer may prefer 2.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T21",
@@ -4232,7 +4449,14 @@
    "proposed": 2,
    "concepts": [],
    "items": [],
-   "rationale": "Proposed 3→2 as an exception to the carry rule: no new politics item this week (the rule would carry 3), but the window closed with Ley 21.857 and the reviewer noted on 18 Nov that the agreement itself may have closed the window. The reviewer may prefer 3 (strict carry) until W13."
+   "rationale": "Proposed 3→2 as an exception to the carry rule: no new politics item this week (the rule would carry 3), but the window closed with Ley 21.857 and the reviewer noted on 18 Nov that the agreement itself may have closed the window. The reviewer may prefer 3 (strict carry) until W13.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T26",
@@ -4247,7 +4471,14 @@
     "D458",
     "D459"
    ],
-   "rationale": "New topic at 2: a CNEP study on public-sector medical leave (DF) and a 22% fall in isapres' leave-subsidy spending (El Dínamo), two independent first-hand sources, after La Tercera's editorial (reviewer lead 5)."
+   "rationale": "New topic at 2: a CNEP study on public-sector medical leave (DF) and a 22% fall in isapres' leave-subsidy spending (El Dínamo), two independent first-hand sources, after La Tercera's editorial (reviewer lead 5).",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T26",
@@ -4260,7 +4491,14 @@
    "items": [
     "D457"
    ],
-   "rationale": "New topic at 1: unions are pressing Minsal to soften the bill (second-hand, La Tercera's editorial); no government step or vote found this week."
+   "rationale": "New topic at 1: unions are pressing Minsal to soften the bill (second-hand, La Tercera's editorial); no government step or vote found this week.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "Cross-cutting",
@@ -4305,7 +4543,14 @@
     "D410",
     "D343"
    ],
-   "rationale": "Approval rebounded slightly (Criteria 23%, Cadem 28%) but stays under 30%, which weighs against unpopular executive moves (used to hold T04 politics down only through the vote count, not approval). Kast ruled out a cabinet change and set a 100-day test to 11 March. Both blocs split: Republicans against Chile Vamos, the PS against the PPD over Caso Firmas and against PC/DC/PPD over the budget deal. Caso Firmas is coded as a cross-cutting problem-stream event on trust in Congress; the Thursday frame asked whether it needs its own topic: proposed no, because no policy decision is attached beyond the Senate board's own measures of 23 Nov."
+   "rationale": "Approval rebounded slightly (Criteria 23%, Cadem 28%) but stays under 30%, which weighs against unpopular executive moves (used to hold T04 politics down only through the vote count, not approval). Kast ruled out a cabinet change and set a 100-day test to 11 March. Both blocs split: Republicans against Chile Vamos, the PS against the PPD over Caso Firmas and against PC/DC/PPD over the budget deal. Caso Firmas is coded as a cross-cutting problem-stream event on trust in Congress; the Thursday frame asked whether it needs its own topic: proposed no, because no policy decision is attached beyond the Senate board's own measures of 23 Nov.",
+   "review": {
+    "decision": "approve",
+    "final": null,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T01",
@@ -4314,7 +4559,14 @@
    "proposed": 0,
    "concepts": [],
    "items": [],
-   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0 (added by the second check)."
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0 (added by the second check).",
+   "review": {
+    "decision": "approve",
+    "final": 0,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   },
   {
    "topic": "T17",
@@ -4323,7 +4575,14 @@
    "proposed": 0,
    "concepts": [],
    "items": [],
-   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0 (added by the second check)."
+   "rationale": "Carry rule (protocol 3.6): no item in this stream for three weeks or more (W9–W11), so the level drops one step. 1→0 (added by the second check).",
+   "review": {
+    "decision": "approve",
+    "final": 0,
+    "note": "Counted as approved: the reviewer's week note of 1 Dec says the remaining W11 levels count as approved.",
+    "by": "Cristian",
+    "at": "2026-12-01"
+   }
   }
  ],
  "topicUpdates": {
@@ -4903,5 +5162,5 @@
    "New topic T26 (medical-leave reform); Caso Firmas kept cross-cutting rather than a topic"
   ]
  },
- "reviewNote": "Published on 29 Nov after a partial review: a person reviewed the Budget (T08) and Education budget (T14) signals; every other level is as proposed by the Friday run and checked by a second model."
+ "reviewNote": "Reviewed. A person decided the Budget (T08) and Education budget (T14) signals on 29 Nov; on 1 Dec the reviewer said the remaining levels count as approved (week note), applied in the W12 Friday run on 4 Dec. Concept checks without a decision stay as proposed."
 }
