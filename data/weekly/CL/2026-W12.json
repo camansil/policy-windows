@@ -7,13 +7,13 @@
  },
  "generated": "2026-12-04",
  "protocol": "v0.4",
- "reviewStatus": "proposed",
+ "reviewStatus": "reviewed",
  "partial": false,
  "coveredTo": "2026-12-04",
  "note": "Transition week, Fri 27 Nov to Sat 5 Dec 2026 (nine days), completed on Fri 4 Dec from the Thursday partial file (items D460–D470 kept, ids unchanged; D467, the October Imacec, recoded from T06 to T22). The Friday run added the text sources, polls, indicators, Congress and executive sources and what the Thursday sources aired on 3–4 Dec (D471–D560), the completeness check, concept checks and levels. Anything published after the run on Fri 4 Dec or on Sat 5 Dec is read next Thursday and coded in W13 (6–12 Dec). Security (T01) is flagged as a potential window: three focusing events (a Carabinero killed in Lampa, Operación Alcatraz, the Bellavista student's death) and urgencies on nine security bills (seven with discusión inmediata), held at politics 2 because the government lacks a majority in the Senate Constitution Committee. The Rabat accusation window (T04) closed when the Chamber rejected it 75–69–9 on 30 Nov. The employment window (T06) stays open with problem at 3 after unemployment reached 10.0%. Public-sector pay (T27) is a new topic at the reviewer's request. Step 0: the W11 decisions were already in the W11 file; the reviewer's week note of 1 Dec says the remaining W11 levels count as approved, so those signals were marked approved and W11 is now reviewed. Many sources were read only through search results because fetches of section pages needed a permission that was not given in this unattended run; see coverage and requests.",
  "levels": {
   "T01": [
-   3,
+   2,
    2
   ],
   "T02": [
@@ -25,7 +25,7 @@
    2
   ],
   "T04": [
-   3,
+   2,
    1
   ],
   "T05": [
@@ -2211,7 +2211,14 @@
     "D474",
     "D475"
    ],
-   "rationale": "Why a focusing event: three sudden events drew national coverage within three days: a Carabinero (Cabo Camilo Jara) killed at a checkpoint in Lampa on 1 Dec, which the President called murder (La Tercera, 24 Horas); Operación Alcatraz, 49 detained including 32 prison officers accused of running a criminal ring inside Colina 2 (Emol, CIPER); and the death of a UC law student after leaving a Bellavista nightclub (BioBioChile). Each is unexpected and produced the shared feeling the reviewer's definition asks for (week note, 1 Dec, point 3); five reports from four outlets. The Bellavista case is not established as organised crime, so it supports the problem of violent crime rather than the RUF debate; without it the check would still be 3 on the Jara killing and Alcatraz."
+   "rationale": "Why a focusing event: three sudden events drew national coverage within three days: a Carabinero (Cabo Camilo Jara) killed at a checkpoint in Lampa on 1 Dec, which the President called murder (La Tercera, 24 Horas); Operación Alcatraz, 49 detained including 32 prison officers accused of running a criminal ring inside Colina 2 (Emol, CIPER); and the death of a UC law student after leaving a Bellavista nightclub (BioBioChile). Each is unexpected and produced the shared feeling the reviewer's definition asks for (week note, 1 Dec, point 3); five reports from four outlets. The Bellavista case is not established as organised crime, so it supports the problem of violent crime rather than the RUF debate; without it the check would still be 3 on the Jara killing and Alcatraz. Reviewer (4 Dec): strength kept at 3 on the Carabinero killed in Lampa and the Bellavista student's death; Operación Alcatraz is not a focusing event for this topic and may belong to a separate stream.",
+   "review": {
+    "decision": "change",
+    "final": 3,
+    "note": "I think the death of the of the police officer is certainly a focusing event, but everything, but the Operación Alcatraz is not. It's probably like something unconnected um, and might be related to a separate um, to a separate stream. but I agree with the death of a UC law student. I think that's also part of another focusing event that could just like frame this one.",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T01-Problem-salience",
@@ -2223,7 +2230,14 @@
     "D476",
     "D477"
    ],
-   "rationale": "Why salience: crime tops the CEP priorities at 55% (fieldwork 9 Oct–17 Nov), and Chilevisión's morning show gave its whole 4 Dec police block (ten segments) to the Bellavista case. Two independent sources; a weekly poll showing crime gaining as the top problem would raise it."
+   "rationale": "Why salience: crime tops the CEP priorities at 55% (fieldwork 9 Oct–17 Nov), and Chilevisión's morning show gave its whole 4 Dec police block (ten segments) to the Bellavista case. Two independent sources; a weekly poll showing crime gaining as the top problem would raise it. Reviewer (4 Dec): kept at 2; salience should compare this issue with others across more sources (polls' most-important-problem lists and coverage, including the morning shows), not one programme.",
+   "review": {
+    "decision": "change",
+    "final": 2,
+    "note": "I agree with the with the evaluation. The only thing is just like so i- it's fine to just like include the most important problems in polls, um, yeah, yeah. Yeah, the only thing is you could just like add like more uh, sources, right? Like how how much salience is was given to, uh, to this issue compared to others. Um, so like not only one, you're just like saying one television morning So um, yeah, and I agree that the particular the morning uh, programs that are part of the matinales could be relevant.",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T01-Problem-indicator-change",
@@ -2234,7 +2248,14 @@
    "items": [
     "D478"
    ],
-   "rationale": "Why indicator change: the Fiscalía told the Chamber's Constitution Committee that organised-crime cases rose 6.8% in 2025 while homicides tied to them fell 46.2%. One source, read through a committee summary; mixed direction, so it stays a mention."
+   "rationale": "Why indicator change: the Fiscalía told the Chamber's Constitution Committee that organised-crime cases rose 6.8% in 2025 while homicides tied to them fell 46.2%. One source, read through a committee summary; mixed direction, so it stays a mention.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "Let's try to monitor this data as well. uh, in in future weeks because I think that might be like an important indicator change that like it could be considered.",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T01-Politics-agenda-tool-used-urgency",
@@ -2246,7 +2267,14 @@
     "D481",
     "D482"
    ],
-   "rationale": "Why agenda tool used: on 2 Dec Segpres put urgencies on nine security bills, seven of them with discusión inmediata (among them the DNA register, transport obstruction, face covering at mass events, police protection and the detention-for-expulsion reform) and two with suma urgencia, which forces a timetable (Radio UChile; CNN Chile lists the bills). A formal executive step, decisive by itself; the detention reform is also coded under T03 (D490), from the same article."
+   "rationale": "Why agenda tool used: on 2 Dec Segpres put urgencies on nine security bills, seven of them with discusión inmediata (among them the DNA register, transport obstruction, face covering at mass events, police protection and the detention-for-expulsion reform) and two with suma urgencia, which forces a timetable (Radio UChile; CNN Chile lists the bills). A formal executive step, decisive by itself; the detention reform is also coded under T03 (D490), from the same article.",
+   "review": {
+    "decision": "approve",
+    "final": 3,
+    "note": "Well, I agree with this. The only thing is just like um, I could put the uh, suma urgencia, the two bills with suma urgencia, the topic that is um, being framed here as probably moving forward. You didn't mention what is the specific topic uh, of those two with suma urgencia, but I would just say change it to that topic um, to see how that's like moving. So that could be the name of the topic, not necessarily the rule of the use of force. Or it might be that like those two with suma urgencia are related to the rules of the use of force, but it could be great to just take um, see what it is. Yeah.",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T01-Politics-government-intention",
@@ -2259,21 +2287,35 @@
     "D480",
     "D487"
    ],
-   "rationale": "Why government intention: the President publicly pressed the Senate Constitution Committee's chair to move the security bills and set a pre-Christmas target (La Tercera, 24 Horas), and T13's Hablemos a las 12 discussed the government's turn of its agenda to security. Two news sources and one programme; it supports the urgency check but is not a separate step."
+   "rationale": "Why government intention: the President publicly pressed the Senate Constitution Committee's chair to move the security bills and set a pre-Christmas target (La Tercera, 24 Horas), and T13's Hablemos a las 12 discussed the government's turn of its agenda to security. Two news sources and one programme; it supports the urgency check but is not a separate step.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Oops. just to say that there's like a, s- a, a potential controversy on on this like pressing of the president in the in the in the constitution committee so that might with the with the with the president of that like committee so it might be um, affecting like this uh, specific um, concept here so just to consider and to monitor in future",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T01-Politics-coalition-or-vote",
    "topic": "T01",
    "stream": "Politics",
    "concept": "Coalition or vote",
-   "strength": 2,
+   "strength": 1,
    "items": [
     "D483",
     "D484",
     "D485",
     "D486"
    ],
-   "rationale": "Why coalition or vote: the arithmetic runs against a fast passage. RN Senator Longton said the government has no majority in the Senate Constitution Committee and the Christmas deadline will not be met (La Tercera); the committee chair, Senator Mirosevic (PL), said the government blames him for its results (Cooperativa); former minister Tohá and PC Senator Núñez questioned the bills (Cooperativa, Estado Nacional). Four sources, all pointing to blocking in committee."
+   "rationale": "Why coalition or vote: the arithmetic runs against a fast passage. RN Senator Longton said the government has no majority in the Senate Constitution Committee and the Christmas deadline will not be met (La Tercera); the committee chair, Senator Mirosevic (PL), said the government blames him for its results (Cooperativa); former minister Tohá and PC Senator Núñez questioned the bills (Cooperativa, Estado Nacional). Four sources, all pointing to blocking in committee. Reviewer (4 Dec): set to 1. The coalition evidence runs against the move and may drag the stream down; the scale has no negative values, so the check is lowered.",
+   "review": {
+    "decision": "change",
+    "final": 1,
+    "note": "So, more general reflection here. More general reflection. Uh, But um, my sense is just like this, like the collision or both, like all the kind of like things that are saying here. are um, are going against are going against like the um, the, the issue to be promoted to the in the agenda so they are like kind of like probably driving back the strain here or so um, i guess we could just like add like that layer here to say that like that might have like a negative effect so the caveat here is just to say maybe everything is ready so if this small concept like coalition or vote is somehow losing power, there might be an opportunity for the issue to, to have like a stronger signal in the politics stream. because we don't have negative um, scores, I just like decrease this to one.",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T03-Problem-feedback",
@@ -2285,7 +2327,14 @@
     "D488",
     "D489"
    ],
-   "rationale": "Why feedback: evidence on how the expulsion policy is working. The Interior Undersecretary told the Senate the government never committed to 300,000 expulsions; 2,320 expulsions so far in 2026 (BioBioChile), and the 14th FACH flight took the total since March to 2,097 (Radio Pauta). Two independent sources on the gap between pledge and results; no focusing event."
+   "rationale": "Why feedback: evidence on how the expulsion policy is working. The Interior Undersecretary told the Senate the government never committed to 300,000 expulsions; 2,320 expulsions so far in 2026 (BioBioChile), and the 14th FACH flight took the total since March to 2,097 (Radio Pauta). Two independent sources on the gap between pledge and results; no focusing event.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "I agree with this. Just like a small caveat that, like, I think this has been used politically by others, saying that, uh, well, you couldn't actually kind of let do what you what you could, right? So I think this is somehow also like um, uh, potentially being used in the politics stream as well, right? By by the opposition to say like, look, you committed to do this, but like then you are not able to, right? So um, that's like somehow affect the credibility of the government, which could also affect the politics stream particularly.",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T03-Politics-agenda-tool-used-urgency",
@@ -2296,14 +2345,21 @@
    "items": [
     "D490"
    ],
-   "rationale": "Why agenda tool used: the constitutional reform extending detention of migrants awaiting expulsion is among the bills given discusión inmediata on 2 Dec. One source for the package (Radio UChile); 2 rather than 3 because the reform sits in the same blocked Senate committee as the T01 bills."
+   "rationale": "Why agenda tool used: the constitutional reform extending detention of migrants awaiting expulsion is among the bills given discusión inmediata on 2 Dec. One source for the package (Radio UChile); 2 rather than 3 because the reform sits in the same blocked Senate committee as the T01 bills.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "in the light of just like trying to measure the potential deadlines it's important that like we also kind of like measure when is like given in the agenda of each one of the committee's discussion because like out of those discussion there might be more salience of a given issue or there might be like some important things to consider in the politics stream so like when we're trying to again in the effort of trying to predict a potential pro- uh, changes in the in how a topic will move um, it might be important to consider this uh, the dates in which like the discussion is going to happen",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T04-Politics-coalition-or-vote",
    "topic": "T04",
    "stream": "Politics",
    "concept": "Coalition or vote",
-   "strength": 3,
+   "strength": 1,
    "items": [
     "D491",
     "D492",
@@ -2315,7 +2371,14 @@
     "D498",
     "D499"
    ],
-   "rationale": "Why coalition or vote: the decisive vote. On 30 Nov the Chamber rejected the accusation against the Justice Minister 75–69–9, with 77 needed (Emol), on nine abstentions: three UDI (two independents), three PDG, two RN (one independent) and one Demócratas. The aftermath is also coalition behaviour: the UDI pushed Deputy Naranjo out of its caucus for voting in favour (24 Horas), the PDG split 9–2–3 (El Desconcierto; Emol gives 10–2–3) and its leader said he had failed (El Desconcierto), coalition deputies asked for Rabat's exit and the PS asked for an investigative commission (El Dínamo), and the PNL announced an accusation against judges (Emol). Many sources; the vote itself closes the accusation."
+   "rationale": "Why coalition or vote: the decisive vote. On 30 Nov the Chamber rejected the accusation against the Justice Minister 75–69–9, with 77 needed (Emol), on nine abstentions: three UDI (two independents), three PDG, two RN (one independent) and one Demócratas. The aftermath is also coalition behaviour: the UDI pushed Deputy Naranjo out of its caucus for voting in favour (24 Horas), the PDG split 9–2–3 (El Desconcierto; Emol gives 10–2–3) and its leader said he had failed (El Desconcierto), coalition deputies asked for Rabat's exit and the PS asked for an investigative commission (El Dínamo), and the PNL announced an accusation against judges (Emol). Many sources; the vote itself closes the accusation. Reviewer (4 Dec): set to 1. The rejected accusation worked against the move and likely weakened the stream; the scale has no negative values, so the check is lowered.",
+   "review": {
+    "decision": "change",
+    "final": 1,
+    "note": "Okay, I don't know where I put this, but um, this is one another example of one of the things that um, that might have had like a negative effect. So my sense is just that because it was rejected, this uh, this accusation, constitutional accusation, that meant that this uh, party extreme had a reduction in it in its uh, strong signal. So what I'll do is just like I'll I'll put one now, but like I feel the proper answer is just like it might have had like a negative effect.",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T04-Politics-national-mood",
@@ -2327,7 +2390,14 @@
     "D500",
     "D501"
    ],
-   "rationale": "Why national mood: two polls show public support for removing the minister but falling: Criteria 64% (72% on 15 Nov) and Pulso Ciudadano 60.8% in favour of the accusation. Two independent polls, so 2; mood did not move enough votes in the Chamber."
+   "rationale": "Why national mood: two polls show public support for removing the minister but falling: Criteria 64% (72% on 15 Nov) and Pulso Ciudadano 60.8% in favour of the accusation. Two independent polls, so 2; mood did not move enough votes in the Chamber.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "Hey, very good. I agree with this, but uh, I but my only uh, comment is just like the data that you're showing is for 15th of November, so it's nothing new for this week.",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T04-Politics-government-intention",
@@ -2338,7 +2408,14 @@
    "items": [
     "D496"
    ],
-   "rationale": "Why government intention: the President thanked the deputies who voted against the accusation and asked Congress to move to unemployment and security (La Nación). One source; it confirms the executive's backing of the minister, not a new step."
+   "rationale": "Why government intention: the President thanked the deputies who voted against the accusation and asked Congress to move to unemployment and security (La Nación). One source; it confirms the executive's backing of the minister, not a new step.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T06-Problem-indicator-change",
@@ -2350,7 +2427,14 @@
     "D502",
     "D503"
    ],
-   "rationale": "Why indicator change: INE's unemployment for Aug–Oct was 10.0%, the first double-digit rate since May 2021 (+1.6 points year on year, 35,413 jobs lost, women 10.7%). The release is decisive by itself; October real wages (+2.9%, 4 Dec) add context but do not offset it."
+   "rationale": "Why indicator change: INE's unemployment for Aug–Oct was 10.0%, the first double-digit rate since May 2021 (+1.6 points year on year, 35,413 jobs lost, women 10.7%). The release is decisive by itself; October real wages (+2.9%, 4 Dec) add context but do not offset it.",
+   "review": {
+    "decision": "approve",
+    "final": 3,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T06-Problem-focusing-event",
@@ -2363,7 +2447,14 @@
     "D504",
     "D505"
    ],
-   "rationale": "Why a focusing event: on 30 Nov a 32-year-old man who reported five months without work (24 Horas later reported his employer owed him five months' wages) set himself on fire outside La Moneda. On Thursday it was held at 1 until coverage and a government response were seen (reviewer's reflection); both came: the Economy Minister answered it on 1 Dec (T13) and 24 Horas followed his condition and story on 3 Dec. Unexpected, with deep feeling, as the reviewer's 1 Dec note defines it; three sources. Not 3: the coverage did not dominate the week and was overtaken by the security stories."
+   "rationale": "Why a focusing event: on 30 Nov a 32-year-old man who reported five months without work (24 Horas later reported his employer owed him five months' wages) set himself on fire outside La Moneda. On Thursday it was held at 1 until coverage and a government response were seen (reviewer's reflection); both came: the Economy Minister answered it on 1 Dec (T13) and 24 Horas followed his condition and story on 3 Dec. Unexpected, with deep feeling, as the reviewer's 1 Dec note defines it; three sources. Not 3: the coverage did not dominate the week and was overtaken by the security stories.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T06-Problem-salience",
@@ -2375,7 +2466,14 @@
     "D469",
     "D506"
    ],
-   "rationale": "Why salience: employment rose from 18% to 35% among CEP's priorities, and Chilevisión's morning show framed a Sence training segment around rising unemployment. Two independent sources."
+   "rationale": "Why salience: employment rose from 18% to 35% among CEP's priorities, and Chilevisión's morning show framed a Sence training segment around rising unemployment. Two independent sources.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T06-Problem-frame-consensus",
@@ -2387,7 +2485,14 @@
     "D507",
     "D508"
    ],
-   "rationale": "Why frame consensus: weekend columnists from different sides describe unemployment as the central problem: Cheyre (La Tercera, 29 Nov) calls for labour reform, Contardo (La Tercera, 28 Nov) criticises the government's response. Both agree it is a problem while disagreeing on causes; same newspaper, so 2 rather than 3."
+   "rationale": "Why frame consensus: weekend columnists from different sides describe unemployment as the central problem: Cheyre (La Tercera, 29 Nov) calls for labour reform, Contardo (La Tercera, 28 Nov) criticises the government's response. Both agree it is a problem while disagreeing on causes; same newspaper, so 2 rather than 3.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T06-Politics-government-intention",
@@ -2404,7 +2509,14 @@
     "D512",
     "D513"
    ],
-   "rationale": "Why government intention: the executive keeps employment as its stated priority (100-day window to 11 March set after the 28 Nov cabinet meeting, Emol; the President on 1 Dec, Radio Pauta), but the Finance Minister ruled out new fiscal expansion and rejected the Frente Amplio's emergency payment for the long-term unemployed (Emol, Meganoticias). Many sources; the commitment is stated but no new measure was announced, so 2."
+   "rationale": "Why government intention: the executive keeps employment as its stated priority (100-day window to 11 March set after the 28 Nov cabinet meeting, Emol; the President on 1 Dec, Radio Pauta), but the Finance Minister ruled out new fiscal expansion and rejected the Frente Amplio's emergency payment for the long-term unemployed (Emol, Meganoticias). Many sources; the commitment is stated but no new measure was announced, so 2.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T06-Politics-coalition-or-vote",
@@ -2417,7 +2529,14 @@
     "D515",
     "D516"
    ],
-   "rationale": "Why coalition or vote: the Senate Labour Committee approved the hourly-contract bill 3–0 on 2 Dec after the PS and PC senators walked out, sending it to the floor (BioBioChile); six opposition parties issued a joint statement on unemployment (24 Horas); a former minister who backed Kast called the 100-day target a mistake (El Líbero). A committee vote is a formal step; the walkout shows the floor vote will be contested."
+   "rationale": "Why coalition or vote: the Senate Labour Committee approved the hourly-contract bill 3–0 on 2 Dec after the PS and PC senators walked out, sending it to the floor (BioBioChile); six opposition parties issued a joint statement on unemployment (24 Horas); a former minister who backed Kast called the 100-day target a mistake (El Líbero). A committee vote is a formal step; the walkout shows the floor vote will be contested.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T06-Politics-national-mood",
@@ -2428,7 +2547,14 @@
    "items": [
     "D517"
    ],
-   "rationale": "Why national mood: in Criteria (29 Nov) 68% think the government has little or no capacity to deliver the 100-day change. One poll, but a direct measure of the public's view of the move; it lowers rather than raises the chance of action being rewarded."
+   "rationale": "Why national mood: in Criteria (29 Nov) 68% think the government has little or no capacity to deliver the 100-day change. One poll, but a direct measure of the public's view of the move; it lowers rather than raises the chance of action being rewarded.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T07-Politics-government-intention",
@@ -2439,7 +2565,14 @@
    "items": [
     "D518"
    ],
-   "rationale": "Why government intention: the public-sector pay bill (filed 1 Dec) caps Sala Cuna copayments at the benefit plus 20%, the measure promised when the Sala Cuna law passed (Nuevo Poder, from the bill's text). A filed provision, one source."
+   "rationale": "Why government intention: the public-sector pay bill (filed 1 Dec) caps Sala Cuna copayments at the benefit plus 20%, the measure promised when the Sala Cuna law passed (Nuevo Poder, from the bill's text). A filed provision, one source.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T08-Politics-agenda-tool-used-budget",
@@ -2451,7 +2584,14 @@
     "D519",
     "D520"
    ],
-   "rationale": "Why agenda tool used (budget): on 1 Dec the executive asked the Constitutional Court to strike 25 glosas added by Congress to the 2027 Budget (Emol, Radio Pauta). The glosas touch several sectors (employment subsidy, health hiring, a derivatives audit); following the reviewer's rule on partidas (week note, point 4), they are noted here and would move to their sector's topic only if one draws its own coverage. A formal step awaiting the Court."
+   "rationale": "Why agenda tool used (budget): on 1 Dec the executive asked the Constitutional Court to strike 25 glosas added by Congress to the 2027 Budget (Emol, Radio Pauta). The glosas touch several sectors (employment subsidy, health hiring, a derivatives audit); following the reviewer's rule on partidas (week note, point 4), they are noted here and would move to their sector's topic only if one draws its own coverage. A formal step awaiting the Court.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T08-Politics-events-within-government",
@@ -2464,7 +2604,14 @@
     "D522",
     "D523"
    ],
-   "rationale": "Why events within government: on 4 Dec the Housing Minister disputed the Budget Office's figures on his ministry's spending and said its director 'no da la cara'; the Interior Minister publicly called him to order and the President summoned him (El Mostrador, T13, BioBioChile). A public dispute between a minister and Hacienda over budget execution; three sources. The meeting's outcome was not reported by the time of the run."
+   "rationale": "Why events within government: on 4 Dec the Housing Minister disputed the Budget Office's figures on his ministry's spending and said its director 'no da la cara'; the Interior Minister publicly called him to order and the President summoned him (El Mostrador, T13, BioBioChile). A public dispute between a minister and Hacienda over budget execution; three sources. The meeting's outcome was not reported by the time of the run.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T08-Politics-coalition-or-vote",
@@ -2476,7 +2623,14 @@
     "D462",
     "D524"
    ],
-   "rationale": "Why coalition or vote: the Finance Minister called the Budget agreement with the opposition a political success (Mesa Central, 29 Nov) and a La Tercera column criticised the opposition's attempt to change Budget quorums by withdrawing two senators' leave. Both look back at the vote that passed the law on 25 Nov, so 1."
+   "rationale": "Why coalition or vote: the Finance Minister called the Budget agreement with the opposition a political success (Mesa Central, 29 Nov) and a La Tercera column criticised the opposition's attempt to change Budget quorums by withdrawing two senators' leave. Both look back at the vote that passed the law on 25 Nov, so 1.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T14-Politics-coalition-or-vote",
@@ -2487,7 +2641,14 @@
    "items": [
     "D525"
    ],
-   "rationale": "Why coalition or vote: on Mesa Central (29 Nov) DC Senator Provoste described the protocol with the Finance Minister that unblocked the Education budget. One source, after the decision."
+   "rationale": "Why coalition or vote: on Mesa Central (29 Nov) DC Senator Provoste described the protocol with the Finance Minister that unblocked the Education budget. One source, after the decision.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T17-Politics-events-within-government",
@@ -2498,7 +2659,14 @@
    "items": [
     "D526"
    ],
-   "rationale": "Why events within government: the Santiago regional governor said the Housing Minister has not met him in eight months (T13). One source; it adds to the Poduje story under T08 but concerns regional investment."
+   "rationale": "Why events within government: the Santiago regional governor said the Housing Minister has not met him in eight months (T13). One source; it adds to the Poduje story under T08 but concerns regional investment.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T18-Problem-focusing-event",
@@ -2509,7 +2677,14 @@
    "items": [
     "D527"
    ],
-   "rationale": "Why a focusing event: acidic discharges from the Los Bronces mine kept six of Aguas Andinas' eight drinking-water plants stopped for a week (BioBioChile). Water stayed potable per the regulator, and one source, so 1; listed in the discovery net."
+   "rationale": "Why a focusing event: acidic discharges from the Los Bronces mine kept six of Aguas Andinas' eight drinking-water plants stopped for a week (BioBioChile). Water stayed potable per the regulator, and one source, so 1; listed in the discovery net.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T21-Problem-indicator-change",
@@ -2520,7 +2695,14 @@
    "items": [
     "D528"
    ],
-   "rationale": "Why indicator change: ENAP's weekly report cut gasoline by $33.5 a litre and raised kerosene by $90.1 from 3 Dec (El Dínamo). A routine weekly price move; one source."
+   "rationale": "Why indicator change: ENAP's weekly report cut gasoline by $33.5 a litre and raised kerosene by $90.1 from 3 Dec (El Dínamo). A routine weekly price move; one source.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T22-Problem-indicator-change",
@@ -2533,7 +2715,14 @@
     "D529",
     "D530"
    ],
-   "rationale": "Why indicator change: the October Imacec fell 1.7% year on year (1 Dec), the fourth straight fall and below the consensus of about −1% (Emol, DF); forecasters now expect 2026 to contract (−0.3% to −0.7%, DF), and the OECD cut its 2026 forecast from +1.7% to −0.6% (El Desconcierto, 4 Dec). Three sources; the official release is decisive."
+   "rationale": "Why indicator change: the October Imacec fell 1.7% year on year (1 Dec), the fourth straight fall and below the consensus of about −1% (Emol, DF); forecasters now expect 2026 to contract (−0.3% to −0.7%, DF), and the OECD cut its 2026 forecast from +1.7% to −0.6% (El Desconcierto, 4 Dec). Three sources; the official release is decisive.",
+   "review": {
+    "decision": "approve",
+    "final": 3,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T22-Problem-salience",
@@ -2544,7 +2733,14 @@
    "items": [
     "D531"
    ],
-   "rationale": "Why salience: in the Black & White poll (Radio Pauta, 4 Dec) the economy, inflation, unemployment and growth reach 83% of top-problem mentions, the highest in the series. One poll, first-hand, so 2."
+   "rationale": "Why salience: in the Black & White poll (Radio Pauta, 4 Dec) the economy, inflation, unemployment and growth reach 83% of top-problem mentions, the highest in the series. One poll, first-hand, so 2.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T22-Problem-frame-consensus",
@@ -2556,7 +2752,14 @@
     "D532",
     "D533"
    ],
-   "rationale": "Why frame consensus: former Finance Ministers from opposite sides, Mario Marcel (BioBioChile, 1 Dec) and Felipe Larraín (Hablemos a las 12, 2 Dec), both describe the slowdown as serious, while blaming different causes. Two independent sources from different sides."
+   "rationale": "Why frame consensus: former Finance Ministers from opposite sides, Mario Marcel (BioBioChile, 1 Dec) and Felipe Larraín (Hablemos a las 12, 2 Dec), both describe the slowdown as serious, while blaming different causes. Two independent sources from different sides.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T22-Politics-national-mood",
@@ -2567,7 +2770,14 @@
    "items": [
     "D534"
    ],
-   "rationale": "Why national mood: in CEP 62% rate the economy bad or very bad (45% before) and 39% expect it to worsen (15% before). One poll with a long series; mood without a government step does not raise the stream (protocol 3b)."
+   "rationale": "Why national mood: in CEP 62% rate the economy bad or very bad (45% before) and 39% expect it to worsen (15% before). One poll with a long series; mood without a government step does not raise the stream (protocol 3b).",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T22-Politics-organised-forces",
@@ -2578,7 +2788,14 @@
    "items": [
     "D536"
    ],
-   "rationale": "Why organised forces: the CPC president said 2026 'ya está jugado' and urged faster labour and permitting reforms (Radio Pauta, 3 Dec). Business is on the side of action, but the ask is general."
+   "rationale": "Why organised forces: the CPC president said 2026 'ya está jugado' and urged faster labour and permitting reforms (Radio Pauta, 3 Dec). Business is on the side of action, but the ask is general.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T22-Politics-events-within-government",
@@ -2589,7 +2806,14 @@
    "items": [
     "D537"
    ],
-   "rationale": "Why events within government: the Central Bank President resigned from the Board effective 3 Feb 2027, which lets the President nominate a member and choose a new head with the Senate (La Tercera, 1 Dec). A change of people at the institution that sets rates; it widens the government's room on monetary policy only from February."
+   "rationale": "Why events within government: the Central Bank President resigned from the Board effective 3 Feb 2027, which lets the President nominate a member and choose a new head with the Senate (La Tercera, 1 Dec). A change of people at the institution that sets rates; it widens the government's room on monetary policy only from February.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T22-Politics-government-intention",
@@ -2600,7 +2824,14 @@
    "items": [
     "D535"
    ],
-   "rationale": "Why government intention: the Economy Minister said 2026 could close with no growth while keeping 3–4% growth targets (La Tercera). One source, no new measure."
+   "rationale": "Why government intention: the Economy Minister said 2026 could close with no growth while keeping 3–4% growth targets (La Tercera). One source, no new measure.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T24-Politics-events-within-government",
@@ -2611,7 +2842,14 @@
    "items": [
     "D538"
    ],
-   "rationale": "Why events within government: The Clinic reports the Science Minister trying a 'citizen' turn to move past her ministry's crisis (headline only). One source, not read in full."
+   "rationale": "Why events within government: The Clinic reports the Science Minister trying a 'citizen' turn to move past her ministry's crisis (headline only). One source, not read in full.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T25-Politics-government-intention",
@@ -2622,7 +2860,14 @@
    "items": [
     "D539"
    ],
-   "rationale": "Why government intention: the Health Minister announced an interministerial review of the gender-identity programme and the revision or repeal of Minsal circulars after meeting coalition and PNL deputies, who set a 31 Dec deadline (El Dínamo). A ministerial commitment, first-hand source."
+   "rationale": "Why government intention: the Health Minister announced an interministerial review of the gender-identity programme and the revision or repeal of Minsal circulars after meeting coalition and PNL deputies, who set a 31 Dec deadline (El Dínamo). A ministerial commitment, first-hand source.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T25-Politics-coalition-or-vote",
@@ -2634,7 +2879,14 @@
     "D540",
     "D541"
    ],
-   "rationale": "Why coalition or vote: a Republican bill banning hormonal and surgical treatment for under-18s was put on the Chamber Health Committee's agenda (BioBioChile), and the PNL clashed with the Cardinal over the minister (Emol). Two sources, no vote."
+   "rationale": "Why coalition or vote: a Republican bill banning hormonal and surgical treatment for under-18s was put on the Chamber Health Committee's agenda (BioBioChile), and the PNL clashed with the Cardinal over the minister (Emol). Two sources, no vote.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T25-Politics-organised-forces",
@@ -2645,7 +2897,14 @@
    "items": [
     "D542"
    ],
-   "rationale": "Why organised forces: Movilh opposes the bill with prison terms for hormone therapy for trans adolescents (headline only). One source, opposite side to the PNL's push (methods note: organised forces counted on either side)."
+   "rationale": "Why organised forces: Movilh opposes the bill with prison terms for hormone therapy for trans adolescents (headline only). One source, opposite side to the PNL's push (methods note: organised forces counted on either side).",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T27-Problem-feedback",
@@ -2657,7 +2916,14 @@
     "D550",
     "D551"
    ],
-   "rationale": "Why feedback: evidence on how the government's contrata non-renewal rule works in practice: ANEF counts 1,550 verified dismissals in more than 40 services by 4 Dec (Radio Nuevo Mundo), and the Education Ministry dismissed 145 officials (The Clinic, headline). Two sources; not a focusing event, because the reporting stays within the public sector and its unions."
+   "rationale": "Why feedback: evidence on how the government's contrata non-renewal rule works in practice: ANEF counts 1,550 verified dismissals in more than 40 services by 4 Dec (Radio Nuevo Mundo), and the Education Ministry dismissed 145 officials (The Clinic, headline). Two sources; not a focusing event, because the reporting stays within the public sector and its unions.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T27-Politics-agenda-tool-used-urgency",
@@ -2668,7 +2934,14 @@
    "items": [
     "D545"
    ],
-   "rationale": "Why agenda tool used: the pay bill was filed on 1 Dec with discusión inmediata (Emol), the strongest urgency, with the raise due from 1 Dec. Decisive by itself."
+   "rationale": "Why agenda tool used: the pay bill was filed on 1 Dec with discusión inmediata (Emol), the strongest urgency, with the raise due from 1 Dec. Decisive by itself.",
+   "review": {
+    "decision": "approve",
+    "final": 3,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T27-Politics-coalition-or-vote",
@@ -2681,7 +2954,14 @@
     "D547",
     "D548"
    ],
-   "rationale": "Why coalition or vote: on 3 Dec the Chamber's Finance Committee approved the idea of legislating unanimously and about 20 provisions; the remaining provisions are voted on 14 Dec (Cámara, CNN Chile). Deputies from the PC, DC and FA raised the dismissals (Radio Paulina). Unanimity in committee points to passage."
+   "rationale": "Why coalition or vote: on 3 Dec the Chamber's Finance Committee approved the idea of legislating unanimously and about 20 provisions; the remaining provisions are voted on 14 Dec (Cámara, CNN Chile). Deputies from the PC, DC and FA raised the dismissals (Radio Paulina). Unanimity in committee points to passage.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T27-Politics-government-intention",
@@ -2692,7 +2972,14 @@
    "items": [
     "D543"
    ],
-   "rationale": "Why government intention: the government closed the 4.6% deal with 13 of 16 public-sector organisations on 27 Nov, in two 2.3% steps with an inflation clause (La Tercera). A dated commitment, first-hand."
+   "rationale": "Why government intention: the government closed the 4.6% deal with 13 of 16 public-sector organisations on 27 Nov, in two 2.3% steps with an inflation clause (La Tercera). A dated commitment, first-hand.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-T27-Politics-organised-forces",
@@ -2704,7 +2991,14 @@
     "D544",
     "D549"
    ],
-   "rationale": "Why organised forces: the unions are on both sides of the government here (methods note of 1 Dec: count either side, say which). The Mesa del Sector Público signed the deal (with the government, Cooperativa), while ANEF campaigns against the contrata dismissals (against, El Mostrador). Two sources."
+   "rationale": "Why organised forces: the unions are on both sides of the government here (methods note of 1 Dec: count either side, say which). The Mesa del Sector Público signed the deal (with the government, Cooperativa), while ANEF campaigns against the contrata dismissals (against, El Mostrador). Two sources.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-Cross-cutting-Politics-government-approval",
@@ -2717,7 +3011,14 @@
     "D552",
     "D553"
    ],
-   "rationale": "Why government approval: three independent polls agree approval is below 30%: CEP 21% approve, 69% disapprove (1 Dec; the highest disapproval since the 2019 unrest (BioBioChile; CEP's researcher called it the second highest, after December 2019)), Cadem 28/68 and Criteria 26/64 (29 Nov). Pulso Ciudadano (21.4%) and Black & White (21%) are in the approval table but not cited here, so no poll counts twice."
+   "rationale": "Why government approval: three independent polls agree approval is below 30%: CEP 21% approve, 69% disapprove (1 Dec; the highest disapproval since the 2019 unrest (BioBioChile; CEP's researcher called it the second highest, after December 2019)), Cadem 28/68 and Criteria 26/64 (29 Nov). Pulso Ciudadano (21.4%) and Black & White (21%) are in the approval table but not cited here, so no poll counts twice.",
+   "review": {
+    "decision": "approve",
+    "final": 3,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-Cross-cutting-Politics-events-within-government",
@@ -2731,7 +3032,14 @@
     "D554",
     "D555"
    ],
-   "rationale": "Why events within government: the Finance Minister distanced himself from the President's 100-day 'radical change' (Mesa Central, 29 Nov) and the Interior Minister denied any difference (Tele13 Radio, 30 Nov); after the Rabat vote, RN's caucus head asked the President to act as coalition leader and give the cabinet more political weight (La Tercera, Meganoticias). Several sources; no resignation."
+   "rationale": "Why events within government: the Finance Minister distanced himself from the President's 100-day 'radical change' (Mesa Central, 29 Nov) and the Interior Minister denied any difference (Tele13 Radio, 30 Nov); after the Rabat vote, RN's caucus head asked the President to act as coalition leader and give the cabinet more political weight (La Tercera, Meganoticias). Several sources; no resignation.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-Cross-cutting-Politics-government-intention",
@@ -2743,7 +3051,14 @@
     "D556",
     "D557"
    ],
-   "rationale": "Why government intention: the government confirmed the revocation of 232 lifetime pensiones de gracia granted after the 2019 unrest (Emol, Radio Pauta). Two sources; in the discovery net as a possible topic."
+   "rationale": "Why government intention: the government confirmed the revocation of 232 lifetime pensiones de gracia granted after the 2019 unrest (Emol, Radio Pauta). Two sources; in the discovery net as a possible topic.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "id": "W12-Cross-cutting-Politics-coalition-or-vote",
@@ -2757,7 +3072,14 @@
     "D559",
     "D560"
    ],
-   "rationale": "Why coalition or vote: context on party positions: Spain's election read as energy for the traditional right (reviewer's reflection), UDI and PNL demands on the Magellan Strait (T13), the Caso Firmas aftermath (Mesa Central) and a column on a divided opposition's arithmetic (La Tercera). Scattered single sources, so 1."
+   "rationale": "Why coalition or vote: context on party positions: Spain's election read as energy for the traditional right (reviewer's reflection), UDI and PNL demands on the Magellan Strait (T13), the Caso Firmas aftermath (Mesa Central) and a column on a divided opposition's arithmetic (La Tercera). Scattered single sources, so 1.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   }
  ],
  "signals": [
@@ -2781,7 +3103,14 @@
     "D477",
     "D478"
    ],
-   "rationale": "2→3. The focusing-event check is at 3 (a Carabinero killed in Lampa, Operación Alcatraz in Colina 2, and the Bellavista student's death, from four outlets) and salience is at 2 (crime 55% in CEP; a morning show's whole police block). Together they are a strong signal. The reviewer's 1 Dec definition of a focusing event (unexpected, deep feeling, not necessarily affecting everyone) was applied to each of the three events."
+   "rationale": "2→3. The focusing-event check is at 3 (a Carabinero killed in Lampa, Operación Alcatraz in Colina 2, and the Bellavista student's death, from four outlets) and salience is at 2 (crime 55% in CEP; a morning show's whole police block). Together they are a strong signal. The reviewer's 1 Dec definition of a focusing event (unexpected, deep feeling, not necessarily affecting everyone) was applied to each of the three events. Reviewer (4 Dec): set to 2. The evidence is enough, but 3 is kept for few cases; the framing of the problem (organised crime, the Rules on the Use of Force or public insecurity in general) needs to be named, as the RUF framing was not salient.",
+   "review": {
+    "decision": "change",
+    "final": 2,
+    "note": "Em, va, It's definitely enough. I think it's just like fine. I just like put it like a number two because I like to just like put like the strong signals only in a few cases. My only comment here could be how the problem is um, framed, right? Because I don't think the rule, the rules. uh, I mean, I'm not sure how the rules on the use of force might be documented, but um, I haven't seen it like that salient. But like I, I agree with everything that is just like uh, provided here. I'm just uh, not sure that the issue, uh, the issue is just like, uh, sorry, what is the specific topic, which I think could be organized crime, could be the rule on the use of force, could be. Um, uh, like public insecurity in general i think the issue like and the framing might be important to to to say here",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T01",
@@ -2804,7 +3133,14 @@
     "D485",
     "D486"
    ],
-   "rationale": "0→2. The executive used its strongest agenda tool: discusión inmediata on seven security bills and suma urgencia on two more (2 Dec), with the President publicly pressing the Senate committee chair. The urgency check is at 3, but the coalition check shows the government lacks a majority in the Senate Constitution Committee and an RN senator says the Christmas target will be missed; under the protocol coalition arithmetic that suggests blocking lowers politics by one, so 2. With problem at 3 this flags a potential window (problem stream first)."
+   "rationale": "0→2. The executive used its strongest agenda tool: discusión inmediata on seven security bills and suma urgencia on two more (2 Dec), with the President publicly pressing the Senate committee chair. The urgency check is at 3, but the coalition check shows the government lacks a majority in the Senate Constitution Committee and an RN senator says the Christmas target will be missed; under the protocol coalition arithmetic that suggests blocking lowers politics by one, so 2. With problem at 3 this flags a potential window (problem stream first).",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T02",
@@ -2813,7 +3149,14 @@
    "proposed": 1,
    "concepts": [],
    "items": [],
-   "rationale": "2→1. No items in the stream for three weeks or more: the carry rule lowers it one level. Plan FOCO had no items since W4; the W12 security bills are coded under T01."
+   "rationale": "2→1. No items in the stream for three weeks or more: the carry rule lowers it one level. Plan FOCO had no items since W4; the W12 security bills are coded under T01.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T03",
@@ -2827,7 +3170,14 @@
     "D488",
     "D489"
    ],
-   "rationale": "0→1. Feedback on expulsions (the Undersecretary disowned the 300,000 target; 2,320 expulsions in 2026) from two sources gives a weak signal. No event."
+   "rationale": "0→1. Feedback on expulsions (the Undersecretary disowned the 300,000 target; 2,320 expulsions in 2026) from two sources gives a weak signal. No event.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T03",
@@ -2840,7 +3190,14 @@
    "items": [
     "D490"
    ],
-   "rationale": "Stays 2. The detention-for-expulsion constitutional reform is under discusión inmediata (2 Dec), in the same blocked Senate committee as the T01 bills, so the urgency check is 2 and the stream stays at 2."
+   "rationale": "Stays 2. The detention-for-expulsion constitutional reform is under discusión inmediata (2 Dec), in the same blocked Senate committee as the T01 bills, so the urgency check is 2 and the stream stays at 2.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T04",
@@ -2849,7 +3206,14 @@
    "proposed": 3,
    "concepts": [],
    "items": [],
-   "rationale": "Stays 3 (carried: last problem items in W11, one week without). The decrees and court rulings that set it at 3 are from W10–W11; the polls on removing the minister this week are politics-stream mood. It will drop under the carry rule if no new problem items appear by W14."
+   "rationale": "Stays 3 (carried: last problem items in W11, one week without). The decrees and court rulings that set it at 3 are from W10–W11; the polls on removing the minister this week are politics-stream mood. It will drop under the carry rule if no new problem items appear by W14. Reviewer (4 Dec): set to 2. Coverage of the issue this week was not enough for 3; future runs should summarise what drove this stream in earlier weeks and whether it still holds.",
+   "review": {
+    "decision": "change",
+    "final": 2,
+    "note": "I will reduce this to number two because I don't think it's just like being commented enough, like from the coverage that at least I'm seeing. But an important thing to consider here, or maybe just like going forward, if you could just like also give a quick um, summary of like where the str- how the stream has been like framed before in previous weeks, so I could just like assess that like complete stream based on those arguments because it's hard like for now to just like determine those. Um, yeah, Um, but yeah, but maybe um, if you could just uh, provide like um, a quick summary of those like main arguments and main concepts that like drove this decision of this signal on previous weeks, um, and it might be that like some of those concepts are actually going to change this week. So I think it might be important to that you could just say last week you uh, said this. Is it true that like it's just like changing like after your interpretation that this one is just like maybe changing? So like in general, the overall level of that is decreasing or maintaining, etc.",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T04",
@@ -2875,7 +3239,14 @@
     "D501",
     "D496"
    ],
-   "rationale": "Stays 1, and the window closes: the Chamber rejected the accusation 75–69–9 on 30 Nov (77 needed). The coalition check is at 3 because the vote is decisive, but it decided against the move. Aftermath (Naranjo out of the UDI caucus, PDG split, calls for Rabat's exit, a planned PNL accusation against judges) keeps the issue alive without a step that could pass. Closing reason: action failed (blocked in the Chamber)."
+   "rationale": "Stays 1, and the window closes: the Chamber rejected the accusation 75–69–9 on 30 Nov (77 needed). The coalition check is at 3 because the vote is decisive, but it decided against the move. Aftermath (Naranjo out of the UDI caucus, PDG split, calls for Rabat's exit, a planned PNL accusation against judges) keeps the issue alive without a step that could pass. Closing reason: action failed (blocked in the Chamber).",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T05",
@@ -2884,7 +3255,14 @@
    "proposed": 0,
    "concepts": [],
    "items": [],
-   "rationale": "1→0. No items in the stream for three weeks or more: the carry rule lowers it one level."
+   "rationale": "1→0. No items in the stream for three weeks or more: the carry rule lowers it one level.",
+   "review": {
+    "decision": "approve",
+    "final": 0,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T06",
@@ -2908,7 +3286,14 @@
     "D507",
     "D508"
    ],
-   "rationale": "2→3. INE's 10.0% for Aug–Oct (first double digits since 2021) is decisive by itself (indicator check 3); the La Moneda self-immolation is now a focusing event at 2 after the government answered it and coverage followed (reviewer's reflection of 2 Dec asked to wait for this); CEP's employment priority doubled to 35% and columnists from both sides frame unemployment as the main problem. Strong signal."
+   "rationale": "2→3. INE's 10.0% for Aug–Oct (first double digits since 2021) is decisive by itself (indicator check 3); the La Moneda self-immolation is now a focusing event at 2 after the government answered it and coverage followed (reviewer's reflection of 2 Dec asked to wait for this); CEP's employment priority doubled to 35% and columnists from both sides frame unemployment as the main problem. Strong signal.",
+   "review": {
+    "decision": "approve",
+    "final": 3,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T06",
@@ -2933,7 +3318,14 @@
     "D516",
     "D517"
    ],
-   "rationale": "Stays 2. Employment remains the government's stated priority (100 days to 11 March) and the hourly-contract bill passed the Senate Labour Committee 3–0 (to the floor), but the Finance Minister ruled out new fiscal measures and 68% doubt the 100-day promise (Criteria). Approval is low (21–28%) but the move itself is not opposed, so no reduction. The window stays open."
+   "rationale": "Stays 2. Employment remains the government's stated priority (100 days to 11 March) and the hourly-contract bill passed the Senate Labour Committee 3–0 (to the floor), but the Finance Minister ruled out new fiscal measures and 68% doubt the 100-day promise (Criteria). Approval is low (21–28%) but the move itself is not opposed, so no reduction. The window stays open.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T07",
@@ -2942,7 +3334,14 @@
    "proposed": 2,
    "concepts": [],
    "items": [],
-   "rationale": "Stays 2 (carried, first week without new items after the closing decision)."
+   "rationale": "Stays 2 (carried, first week without new items after the closing decision).",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T07",
@@ -2955,7 +3354,14 @@
    "items": [
     "D518"
    ],
-   "rationale": "3→2. After the 25 Nov decision the only step this week is the copayment cap (public contribution +20%) placed in the public-sector pay bill (government intention, 2). The window stays closed; promulgation of the law was not seen by 4 Dec."
+   "rationale": "3→2. After the 25 Nov decision the only step this week is the copayment cap (public contribution +20%) placed in the public-sector pay bill (government intention, 2). The window stays closed; promulgation of the law was not seen by 4 Dec.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T08",
@@ -2976,7 +3382,14 @@
     "D462",
     "D524"
    ],
-   "rationale": "1→2. Two checks at 2: the executive asked the Constitutional Court to strike 25 congressional glosas from the 2027 Budget (1 Dec), and the Housing Minister's public dispute with the Budget Office, which led the Interior Minister to call him to order and the President to summon him (4 Dec). Problem stays 1 under the reviewer's budget rule (no cut or rejection reaching the public). The window stays closed; this is a watch on budget execution and the glosas ruling."
+   "rationale": "1→2. Two checks at 2: the executive asked the Constitutional Court to strike 25 congressional glosas from the 2027 Budget (1 Dec), and the Housing Minister's public dispute with the Budget Office, which led the Interior Minister to call him to order and the President to summon him (4 Dec). Problem stays 1 under the reviewer's budget rule (no cut or rejection reaching the public). The window stays closed; this is a watch on budget execution and the glosas ruling.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T09",
@@ -2985,7 +3398,14 @@
    "proposed": 0,
    "concepts": [],
    "items": [],
-   "rationale": "1→0. No items in the stream for three weeks or more: the carry rule lowers it one level. The Health glosas challenged at the Constitutional Court are coded under T08."
+   "rationale": "1→0. No items in the stream for three weeks or more: the carry rule lowers it one level. The Health glosas challenged at the Constitutional Court are coded under T08.",
+   "review": {
+    "decision": "approve",
+    "final": 0,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T09",
@@ -2994,7 +3414,14 @@
    "proposed": 2,
    "concepts": [],
    "items": [],
-   "rationale": "Stays 2 (carried: last items W11, one week without)."
+   "rationale": "Stays 2 (carried: last items W11, one week without).",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T11",
@@ -3003,7 +3430,14 @@
    "proposed": 0,
    "concepts": [],
    "items": [],
-   "rationale": "1→0. No items in the stream for three weeks or more: the carry rule lowers it one level."
+   "rationale": "1→0. No items in the stream for three weeks or more: the carry rule lowers it one level.",
+   "review": {
+    "decision": "approve",
+    "final": 0,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T13",
@@ -3012,7 +3446,14 @@
    "proposed": 0,
    "concepts": [],
    "items": [],
-   "rationale": "1→0. No items in the stream for three weeks or more: the carry rule lowers it one level."
+   "rationale": "1→0. No items in the stream for three weeks or more: the carry rule lowers it one level.",
+   "review": {
+    "decision": "approve",
+    "final": 0,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T14",
@@ -3025,7 +3466,14 @@
    "items": [
     "D525"
    ],
-   "rationale": "Stays 2 (carried; the reviewer set it at 2 in W11). Provoste's account of the Education protocol (Mesa Central, 29 Nov) is a single item at 1."
+   "rationale": "Stays 2 (carried; the reviewer set it at 2 in W11). Provoste's account of the Education protocol (Mesa Central, 29 Nov) is a single item at 1.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T17",
@@ -3038,7 +3486,14 @@
    "items": [
     "D526"
    ],
-   "rationale": "Stays 2 (carried from W11). The Santiago governor's complaint about the Housing Minister (T13, 4 Dec) is a single item at 1."
+   "rationale": "Stays 2 (carried from W11). The Santiago governor's complaint about the Housing Minister (T13, 4 Dec) is a single item at 1.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T18",
@@ -3051,7 +3506,14 @@
    "items": [
     "D527"
    ],
-   "rationale": "Stays 2 (carried from W11, one week without fire or flood items). The Los Bronces discharge that stopped six of Aguas Andinas' eight plants is a single-source item at 1 and is in the discovery net."
+   "rationale": "Stays 2 (carried from W11, one week without fire or flood items). The Los Bronces discharge that stopped six of Aguas Andinas' eight plants is a single-source item at 1 and is in the discovery net.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T19",
@@ -3060,7 +3522,14 @@
    "proposed": 2,
    "concepts": [],
    "items": [],
-   "rationale": "Stays 2 (carried from W11, one week without items)."
+   "rationale": "Stays 2 (carried from W11, one week without items).",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T21",
@@ -3069,7 +3538,14 @@
    "proposed": 2,
    "concepts": [],
    "items": [],
-   "rationale": "Stays 2 (carried: last politics items in W10, two weeks without; it was lowered 3→2 in W11 when the window closed). ENAP's weekly price changes are a problem-stream item at 1."
+   "rationale": "Stays 2 (carried: last politics items in W10, two weeks without; it was lowered 3→2 in W11 when the window closed). ENAP's weekly price changes are a problem-stream item at 1.",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T22",
@@ -3089,7 +3565,14 @@
     "D532",
     "D533"
    ],
-   "rationale": "Stays 3. The October Imacec (−1.7%, 1 Dec) below consensus, forecasts of a 2026 contraction and the OECD's cut to −0.6% (4 Dec) make the indicator check 3; the economy is 83% of top-problem mentions in Black & White, and former Finance Ministers from both sides call the slowdown serious."
+   "rationale": "Stays 3. The October Imacec (−1.7%, 1 Dec) below consensus, forecasts of a 2026 contraction and the OECD's cut to −0.6% (4 Dec) make the indicator check 3; the economy is 83% of top-problem mentions in Black & White, and former Finance Ministers from both sides call the slowdown serious.",
+   "review": {
+    "decision": "approve",
+    "final": 3,
+    "note": "Again, this is a big topic, but like maybe it might be important to see what's the problem being framed, how is firm uh, frame uh, frame this this issue because it's if it's just a growth recession, uh, are we thinking of something else? Any potential intervention to that is just a being thought? And yeah,",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T22",
@@ -3108,7 +3591,14 @@
     "D537",
     "D535"
    ],
-   "rationale": "Stays 1. Economic pessimism (CEP 62% say the economy is bad), the CPC's call for reforms and the Central Bank President's resignation are each at 2, but the government announced no growth measure: the Economy Minister kept targets and the Finance Minister ruled out fiscal expansion. Mood without a government step stays at 1 (protocol 3b)."
+   "rationale": "Stays 1. Economic pessimism (CEP 62% say the economy is bad), the CPC's call for reforms and the Central Bank President's resignation are each at 2, but the government announced no growth measure: the Economy Minister kept targets and the Finance Minister ruled out fiscal expansion. Mood without a government step stays at 1 (protocol 3b).",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T23",
@@ -3117,7 +3607,14 @@
    "proposed": 0,
    "concepts": [],
    "items": [],
-   "rationale": "1→0. No items in the stream for three weeks or more: the carry rule lowers it one level."
+   "rationale": "1→0. No items in the stream for three weeks or more: the carry rule lowers it one level.",
+   "review": {
+    "decision": "approve",
+    "final": 0,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T24",
@@ -3130,7 +3627,14 @@
    "items": [
     "D538"
    ],
-   "rationale": "Stays 2 (carried from W11). One headline-only item on the minister's 'citizen' turn (The Clinic)."
+   "rationale": "Stays 2 (carried from W11). One headline-only item on the minister's 'citizen' turn (The Clinic).",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T25",
@@ -3148,7 +3652,14 @@
     "D541",
     "D542"
    ],
-   "rationale": "Stays 2. The Health Minister announced a review of the gender-identity programme and of Minsal circulars, with a 31 Dec deadline set by PNL deputies (government intention 2); a Republican ban bill is on the Health Committee's agenda and Movilh opposes it. Problem stays 1 (carried)."
+   "rationale": "Stays 2. The Health Minister announced a review of the gender-identity programme and of Minsal circulars, with a 31 Dec deadline set by PNL deputies (government intention 2); a Republican ban bill is on the Health Committee's agenda and Movilh opposes it. Problem stays 1 (carried).",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T26",
@@ -3157,7 +3668,14 @@
    "proposed": 2,
    "concepts": [],
    "items": [],
-   "rationale": "Stays 2 (carried from W11, one week without items)."
+   "rationale": "Stays 2 (carried from W11, one week without items).",
+   "review": {
+    "decision": "approve",
+    "final": 2,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T27",
@@ -3171,7 +3689,14 @@
     "D550",
     "D551"
    ],
-   "rationale": "New topic, proposed at 1. The feedback check is at 2 (ANEF's count of 1,550 dismissals; 145 at Education), but the dismissals and the pay rise are covered as a public-sector and union issue, not one the wider public attends to. A strike, a large mobilisation or a dispute over the inflation top-up after the 7 Dec CPI would raise it."
+   "rationale": "New topic, proposed at 1. The feedback check is at 2 (ANEF's count of 1,550 dismissals; 145 at Education), but the dismissals and the pay rise are covered as a public-sector and union issue, not one the wider public attends to. A strike, a large mobilisation or a dispute over the inflation top-up after the 7 Dec CPI would raise it.",
+   "review": {
+    "decision": "approve",
+    "final": 1,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "T27",
@@ -3193,7 +3718,14 @@
     "D544",
     "D549"
    ],
-   "rationale": "New topic, proposed at 3. Discusión inmediata on the bill (1 Dec) is decisive, the Chamber's Finance Committee approved the idea of legislating unanimously (3 Dec), and the deal was signed with 13 of 16 organisations. Opened as a topic of its own at the reviewer's request (week note, 1 Dec, point 1). With problem at 1 it is not a window; it is likely to close with a decision (the law) in December."
+   "rationale": "New topic, proposed at 3. Discusión inmediata on the bill (1 Dec) is decisive, the Chamber's Finance Committee approved the idea of legislating unanimously (3 Dec), and the deal was signed with 13 of 16 organisations. Opened as a topic of its own at the reviewer's request (week note, 1 Dec, point 1). With problem at 1 it is not a window; it is likely to close with a decision (the law) in December.",
+   "review": {
+    "decision": "approve",
+    "final": 3,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   },
   {
    "topic": "Cross-cutting",
@@ -3221,7 +3753,14 @@
     "D559",
     "D560"
    ],
-   "rationale": "Approval and coalition context. Three polls agree approval is under 30% (CEP 21/69, Cadem 28/68, Criteria 26/64); Pulso Ciudadano (21.4%) and Black & White (21%) are in the approval table. The Finance Minister's distance from the 100-day promise and RN's call for a stronger cabinet are events within government at 2. Under the protocol, low approval lowers politics for unpopular moves; it was not applied to T01 or T06, because the public supports action on crime and jobs."
+   "rationale": "Approval and coalition context. Three polls agree approval is under 30% (CEP 21/69, Cadem 28/68, Criteria 26/64); Pulso Ciudadano (21.4%) and Black & White (21%) are in the approval table. The Finance Minister's distance from the 100-day promise and RN's call for a stronger cabinet are events within government at 2. Under the protocol, low approval lowers politics for unpopular moves; it was not applied to T01 or T06, because the public supports action on crime and jobs.",
+   "review": {
+    "decision": "approve",
+    "final": null,
+    "note": "",
+    "by": "Cristian",
+    "at": "2026-12-04"
+   }
   }
  ],
  "topicUpdates": {
@@ -3234,7 +3773,7 @@
    "closing": null,
    "reopen": null,
    "timing": "Kast's own target for the security agenda, 25 Dec (stated); Senate Constitution Committee sessions on the bills under discusión inmediata (dates not announced)",
-   "changed": "Window flagged. Problem 2→3: a Carabinero was killed at a checkpoint in Lampa (1 Dec), Operación Alcatraz detained 43 to 49 people including 29 to 32 prison officers (3 Dec), and a UC law student died after leaving a Bellavista nightclub (3 Dec). Politics 0→2: Segpres put urgencies on nine security bills, seven with discusión inmediata (2 Dec), and the President pressed the Senate Constitution Committee's chair; held at 2 because the government lacks a majority in that committee.",
+   "changed": "Window flagged. Problem stays 2 (proposed 3; the reviewer set 2 on 4 Dec): a Carabinero was killed at a checkpoint in Lampa (1 Dec), Operación Alcatraz detained 43 to 49 people including 29 to 32 prison officers (3 Dec), and a UC law student died after leaving a Bellavista nightclub (3 Dec); the reviewer counted the Lampa killing and the Bellavista death as focusing events and not Operación Alcatraz. Politics 0→2: Segpres put urgencies on nine security bills, seven with discusión inmediata (2 Dec), and the President pressed the Senate Constitution Committee's chair; held at 2 because the government lacks a majority in that committee (the reviewer lowered the coalition check to 1).",
    "politics": "Urgencies on nine bills (2 Dec). The Senate Constitution Committee (chair Vlado Mirosevic, PL) has about 14 bills in second reading; RN's Longton says the Christmas target will be missed; Tohá and PC Senator Núñez criticise the bills. Crime is the top CEP priority (55%)."
   },
   "T02": {
@@ -3251,7 +3790,7 @@
    "closing": "Action failed: the Chamber rejected the accusation against the Justice Minister 75–69–9 on 30 Nov, with 77 votes needed (D491)",
    "reopen": "Rabat leaving the cabinet, the bill repealing sentence reductions moving in the Senate, or the PNL's accusation against judges (announced for mid-December)",
    "timing": "PNL accusation against judges, about mid-December (announced by its president); repeal bill (Boletín 18.881-25) in the Senate Constitution Committee, no date",
-   "changed": "Window closed: the Chamber rejected the accusation 75–69–9 on 30 Nov (nine abstentions decided it: three UDI, three PDG, two RN, one Demócratas). Politics stays 1; problem stays 3 under the carry rule. Afterwards the UDI pushed Deputy Naranjo out of its caucus, the PDG split, and coalition deputies asked for the minister's exit.",
+   "changed": "Window closed: the Chamber rejected the accusation 75–69–9 on 30 Nov (nine abstentions decided it: three UDI, three PDG, two RN, one Demócratas). Politics stays 1 (the reviewer lowered the coalition check to 1 because the vote went against the move); problem 3→2 (reviewer, 4 Dec: coverage this week was not enough for 3). Afterwards the UDI pushed Deputy Naranjo out of its caucus, the PDG split, and coalition deputies asked for the minister's exit.",
    "politics": "75–69–9 (30 Nov). Criteria: 64% support removal (72% on 15 Nov); Pulso Ciudadano: 60.8% backed the accusation."
   },
   "T05": {
@@ -3706,10 +4245,10 @@
   "Bellavista case coded under T01 as a violent-crime focusing event; if drugging and kidnapping of nightlife patrons becomes its own agenda, consider a topic."
  ],
  "report": {
-  "intro": "On 30 Nov the Chamber of Deputies rejected the constitutional accusation against Justice Minister Fernando Rabat 75–69–9, with 77 votes needed, and the sentence-reductions window (T04) closed. INE put unemployment at 10.0% for Aug–Oct (27 Nov) and the Central Bank put the October Imacec at −1.7% year on year (1 Dec); on 30 Nov a man who reported five months without work or pay set himself on fire outside La Moneda. The employment window (T06) stays open, with problem at 3 and politics at 2. On 2 Dec Segpres put urgencies on nine security bills, seven with discusión inmediata, after a Carabinero was killed in Lampa on 1 Dec; on 3 Dec Operación Alcatraz detained 43 to 49 people, among them 29 to 32 prison officers (Emol, CIPER), and a UC law student was found dead after leaving a Bellavista nightclub. Security (T01) is flagged as a potential window at problem 3 and politics 2. The public-sector pay bill (4.6%) was filed on 1 Dec with discusión inmediata and approved in general by the Chamber's Finance Committee on 3 Dec; it is a new topic (T27) at politics 3 and problem 1. CEP put approval of the government at 21% and disapproval at 69% (1 Dec); Cadem had 28/68 and Criteria 26/64 (29 Nov). The Central Bank President, Rosanna Costa, resigned effective 3 Feb 2027, and on 4 Dec the Housing Minister, Iván Poduje, disputed the Budget Office's figures and was summoned by the President. The stories most covered by the outlets and programmes read were the Rabat vote, the President's dispute with the Senate Constitution Committee chair over the security bills, the CEP poll and the Imacec. Six dormant streams were lowered by the carry rule.",
+  "intro": "On 30 Nov the Chamber of Deputies rejected the constitutional accusation against Justice Minister Fernando Rabat 75–69–9, with 77 votes needed, and the sentence-reductions window (T04) closed. INE put unemployment at 10.0% for Aug–Oct (27 Nov) and the Central Bank put the October Imacec at −1.7% year on year (1 Dec); on 30 Nov a man who reported five months without work or pay set himself on fire outside La Moneda. The employment window (T06) stays open, with problem at 3 and politics at 2. On 2 Dec Segpres put urgencies on nine security bills, seven with discusión inmediata, after a Carabinero was killed in Lampa on 1 Dec; on 3 Dec Operación Alcatraz detained 43 to 49 people, among them 29 to 32 prison officers (Emol, CIPER), and a UC law student was found dead after leaving a Bellavista nightclub. Security (T01) is flagged as a potential window at problem 2 and politics 2. The public-sector pay bill (4.6%) was filed on 1 Dec with discusión inmediata and approved in general by the Chamber's Finance Committee on 3 Dec; it is a new topic (T27) at politics 3 and problem 1. CEP put approval of the government at 21% and disapproval at 69% (1 Dec); Cadem had 28/68 and Criteria 26/64 (29 Nov). The Central Bank President, Rosanna Costa, resigned effective 3 Feb 2027, and on 4 Dec the Housing Minister, Iván Poduje, disputed the Budget Office's figures and was summoned by the President. The stories most covered by the outlets and programmes read were the Rabat vote, the President's dispute with the Senate Constitution Committee chair over the security bills, the CEP poll and the Imacec. Six dormant streams were lowered by the carry rule.",
   "topics": {
-   "T01": "Potential window, problem stream first. Problem 2→3: a Carabinero killed at a checkpoint in Lampa (1 Dec), Operación Alcatraz in Colina 2 (3 Dec) and the Bellavista student's death (3 Dec), reported by La Tercera, 24 Horas, Emol, CIPER and BioBioChile; crime is 55% among CEP's priorities. Politics 0→2: Segpres put urgencies on nine security bills, seven with discusión inmediata (2 Dec) and the President pressed the Senate Constitution Committee's chair, Senator Mirosevic; the level is held at 2 because the government lacks a majority in that committee and an RN senator said the Christmas target will be missed. Next: the committee's sessions and the President's 25 Dec target.",
-   "T04": "Window closed: action failed. The Chamber rejected the accusation 75–69–9 on 30 Nov (77 needed), on nine abstentions: three UDI (two of them independents), three PDG, two RN (one independent) and one Demócratas. Problem stays 3 under the carry rule; politics stays 1. Afterwards the UDI pushed Deputy Naranjo out of its caucus, the PDG split 9–2–3, coalition deputies asked for the minister's exit, and the PNL announced an accusation against judges for about mid-December.",
+   "T01": "Potential window, problem stream first. Problem stays 2 (proposed 3; set to 2 by the reviewer on 4 Dec): a Carabinero killed at a checkpoint in Lampa (1 Dec) and the Bellavista student's death (3 Dec), reported by La Tercera, 24 Horas and BioBioChile, are counted as focusing events; Operación Alcatraz in Colina 2 (3 Dec; Emol, CIPER) is not counted for this topic. Crime is 55% among CEP's priorities. Politics 0→2: Segpres put urgencies on nine security bills, seven with discusión inmediata (2 Dec) and the President pressed the Senate Constitution Committee's chair, Senator Mirosevic; the level is held at 2 because the government lacks a majority in that committee and an RN senator said the Christmas target will be missed (coalition check 1 after review). Next: the committee's sessions and the President's 25 Dec target.",
+   "T04": "Window closed: action failed. The Chamber rejected the accusation 75–69–9 on 30 Nov (77 needed), on nine abstentions: three UDI (two of them independents), three PDG, two RN (one independent) and one Demócratas. Problem 3→2 (set by the reviewer on 4 Dec; coverage this week was lower); politics stays 1, with the coalition check lowered to 1 after the failed vote. Afterwards the UDI pushed Deputy Naranjo out of its caucus, the PDG split 9–2–3, coalition deputies asked for the minister's exit, and the PNL announced an accusation against judges for about mid-December.",
    "T06": "Window open (problem stream). Problem 2→3: INE's 10.0% (27 Nov), the self-immolation outside La Moneda (30 Nov) followed by the Economy Minister's response, and employment at 35% among CEP's priorities. Politics stays 2: the 100-day target to 11 March and the hourly-contract bill approved 3–0 in the Senate Labour Committee (2 Dec), while the Finance Minister ruled out an emergency payment for the long-term unemployed. Next: the bill on the Senate floor and INE's Sep–Nov figure, about 30 Dec.",
    "T27": "New topic, opened at the reviewer's request. Politics 3: the 4.6% deal with 13 of 16 organisations (27 Nov), the bill with discusión inmediata (1 Dec) and unanimous approval in general in the Chamber's Finance Committee (3 Dec). Problem 1: ANEF counts 1,550 contrata dismissals. Next: November CPI on 7 Dec (inflation clause) and the committee vote on 14 Dec.",
    "T22": "No change in levels (3/1). The October Imacec (−1.7%), forecasts of a 2026 contraction and the OECD's −0.6% (4 Dec) keep problem at 3; the Central Bank President's resignation and the CPC's call for reforms are politics items without a government step. Next: CPI on 7 Dec and the rate decision on 15 Dec.",
@@ -3850,5 +4389,6 @@
    "Source labels: D466–D469 are labelled as Los Columnistas de Mesa Central (from the reviewer's reflections) but link to press write-ups; D516 links to El Líbero's Mirada Líbero rather than the Política para adultos podcast",
    "T22 salience at 2 rests on one poll (Black & White) read through Radio Pauta; headline-only items D538, D551 are held at strength 1"
   ]
- }
+ },
+ "reviewNote": "Reviewed. Cristian decided every signal and concept check of the week on 4 Dec (77 decisions). Four levels changed: Security (T01) problem 3→2 and its coalition check 2→1, and Sentence reductions (T04) problem 3→2 and its coalition check 3→1. Two T01 problem checks kept their level with comments (Operación Alcatraz is not counted as a focusing event for T01); everything else was approved as proposed."
 }

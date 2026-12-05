@@ -7,7 +7,7 @@
   "latestWeek": "W12",
   "title": "Policy Window Monitor — Chile",
   "protocol": "v0.4",
-  "note": "Pilot run. The latest week's levels are proposed and await review. A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."
+  "note": "Pilot run. Levels are reviewed by a person each week. A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."
  },
  "weeks": [
   {
@@ -92,7 +92,7 @@
    "short": "Rules on Use of Force",
    "ministry": "Seguridad Pública",
    "cap": "12 Law & Crime",
-   "P": 3,
+   "P": 2,
    "Po": 2,
    "status": "problem",
    "statusLabel": "Problem window (new): security bills under urgency",
@@ -137,7 +137,7 @@
      0
     ],
     [
-     3,
+     2,
      2
     ]
    ],
@@ -152,7 +152,7 @@
     "Martín Arrau (Minister of Security)",
     "Senator Cristián Vial"
    ],
-   "changed": "Window flagged. Problem 2→3: a Carabinero was killed at a checkpoint in Lampa (1 Dec), Operación Alcatraz detained 43 to 49 people including 29 to 32 prison officers (3 Dec), and a UC law student died after leaving a Bellavista nightclub (3 Dec). Politics 0→2: Segpres put urgencies on nine security bills, seven with discusión inmediata (2 Dec), and the President pressed the Senate Constitution Committee's chair; held at 2 because the government lacks a majority in that committee.",
+   "changed": "Window flagged. Problem stays 2 (proposed 3; the reviewer set 2 on 4 Dec): a Carabinero was killed at a checkpoint in Lampa (1 Dec), Operación Alcatraz detained 43 to 49 people including 29 to 32 prison officers (3 Dec), and a UC law student died after leaving a Bellavista nightclub (3 Dec); the reviewer counted the Lampa killing and the Bellavista death as focusing events and not Operación Alcatraz. Politics 0→2: Segpres put urgencies on nine security bills, seven with discusión inmediata (2 Dec), and the President pressed the Senate Constitution Committee's chair; held at 2 because the government lacks a majority in that committee (the reviewer lowered the coalition check to 1).",
    "closing": null,
    "reopen": null,
    "policyCheck": true
@@ -296,7 +296,7 @@
    "short": "Sentence reductions",
    "ministry": "Justicia y DDHH",
    "cap": "12 Law & Crime",
-   "P": 3,
+   "P": 2,
    "Po": 1,
    "status": "closed",
    "statusLabel": "Closed (action failed: accusation rejected 30 Nov)",
@@ -350,7 +350,7 @@
      1
     ],
     [
-     3,
+     2,
      1
     ]
    ],
@@ -368,7 +368,7 @@
    "entrepreneurs": [
     "Fernando Rabat (Minister of Justice)"
    ],
-   "changed": "Window closed: the Chamber rejected the accusation 75–69–9 on 30 Nov (nine abstentions decided it: three UDI, three PDG, two RN, one Demócratas). Politics stays 1; problem stays 3 under the carry rule. Afterwards the UDI pushed Deputy Naranjo out of its caucus, the PDG split, and coalition deputies asked for the minister's exit.",
+   "changed": "Window closed: the Chamber rejected the accusation 75–69–9 on 30 Nov (nine abstentions decided it: three UDI, three PDG, two RN, one Demócratas). Politics stays 1 (the reviewer lowered the coalition check to 1 because the vote went against the move); problem 3→2 (reviewer, 4 Dec: coverage this week was not enough for 3). Afterwards the UDI pushed Deputy Naranjo out of its caucus, the PDG split, and coalition deputies asked for the minister's exit.",
    "closing": "Action failed: the Chamber rejected the accusation against the Justice Minister 75–69–9 on 30 Nov, with 77 votes needed (D491)",
    "reopen": "Rabat leaving the cabinet, the bill repealing sentence reductions moving in the Senate, or the PNL's accusation against judges (announced for mid-December)",
    "policyCheck": true
@@ -2313,10 +2313,10 @@
   ]
  },
  "report": {
-  "intro": "On 30 Nov the Chamber of Deputies rejected the constitutional accusation against Justice Minister Fernando Rabat 75–69–9, with 77 votes needed, and the sentence-reductions window (T04) closed. INE put unemployment at 10.0% for Aug–Oct (27 Nov) and the Central Bank put the October Imacec at −1.7% year on year (1 Dec); on 30 Nov a man who reported five months without work or pay set himself on fire outside La Moneda. The employment window (T06) stays open, with problem at 3 and politics at 2. On 2 Dec Segpres put urgencies on nine security bills, seven with discusión inmediata, after a Carabinero was killed in Lampa on 1 Dec; on 3 Dec Operación Alcatraz detained 43 to 49 people, among them 29 to 32 prison officers (Emol, CIPER), and a UC law student was found dead after leaving a Bellavista nightclub. Security (T01) is flagged as a potential window at problem 3 and politics 2. The public-sector pay bill (4.6%) was filed on 1 Dec with discusión inmediata and approved in general by the Chamber's Finance Committee on 3 Dec; it is a new topic (T27) at politics 3 and problem 1. CEP put approval of the government at 21% and disapproval at 69% (1 Dec); Cadem had 28/68 and Criteria 26/64 (29 Nov). The Central Bank President, Rosanna Costa, resigned effective 3 Feb 2027, and on 4 Dec the Housing Minister, Iván Poduje, disputed the Budget Office's figures and was summoned by the President. The stories most covered by the outlets and programmes read were the Rabat vote, the President's dispute with the Senate Constitution Committee chair over the security bills, the CEP poll and the Imacec. Six dormant streams were lowered by the carry rule.",
+  "intro": "On 30 Nov the Chamber of Deputies rejected the constitutional accusation against Justice Minister Fernando Rabat 75–69–9, with 77 votes needed, and the sentence-reductions window (T04) closed. INE put unemployment at 10.0% for Aug–Oct (27 Nov) and the Central Bank put the October Imacec at −1.7% year on year (1 Dec); on 30 Nov a man who reported five months without work or pay set himself on fire outside La Moneda. The employment window (T06) stays open, with problem at 3 and politics at 2. On 2 Dec Segpres put urgencies on nine security bills, seven with discusión inmediata, after a Carabinero was killed in Lampa on 1 Dec; on 3 Dec Operación Alcatraz detained 43 to 49 people, among them 29 to 32 prison officers (Emol, CIPER), and a UC law student was found dead after leaving a Bellavista nightclub. Security (T01) is flagged as a potential window at problem 2 and politics 2. The public-sector pay bill (4.6%) was filed on 1 Dec with discusión inmediata and approved in general by the Chamber's Finance Committee on 3 Dec; it is a new topic (T27) at politics 3 and problem 1. CEP put approval of the government at 21% and disapproval at 69% (1 Dec); Cadem had 28/68 and Criteria 26/64 (29 Nov). The Central Bank President, Rosanna Costa, resigned effective 3 Feb 2027, and on 4 Dec the Housing Minister, Iván Poduje, disputed the Budget Office's figures and was summoned by the President. The stories most covered by the outlets and programmes read were the Rabat vote, the President's dispute with the Senate Constitution Committee chair over the security bills, the CEP poll and the Imacec. Six dormant streams were lowered by the carry rule.",
   "topics": {
-   "T01": "Potential window, problem stream first. Problem 2→3: a Carabinero killed at a checkpoint in Lampa (1 Dec), Operación Alcatraz in Colina 2 (3 Dec) and the Bellavista student's death (3 Dec), reported by La Tercera, 24 Horas, Emol, CIPER and BioBioChile; crime is 55% among CEP's priorities. Politics 0→2: Segpres put urgencies on nine security bills, seven with discusión inmediata (2 Dec) and the President pressed the Senate Constitution Committee's chair, Senator Mirosevic; the level is held at 2 because the government lacks a majority in that committee and an RN senator said the Christmas target will be missed. Next: the committee's sessions and the President's 25 Dec target.",
-   "T04": "Window closed: action failed. The Chamber rejected the accusation 75–69–9 on 30 Nov (77 needed), on nine abstentions: three UDI (two of them independents), three PDG, two RN (one independent) and one Demócratas. Problem stays 3 under the carry rule; politics stays 1. Afterwards the UDI pushed Deputy Naranjo out of its caucus, the PDG split 9–2–3, coalition deputies asked for the minister's exit, and the PNL announced an accusation against judges for about mid-December.",
+   "T01": "Potential window, problem stream first. Problem stays 2 (proposed 3; set to 2 by the reviewer on 4 Dec): a Carabinero killed at a checkpoint in Lampa (1 Dec) and the Bellavista student's death (3 Dec), reported by La Tercera, 24 Horas and BioBioChile, are counted as focusing events; Operación Alcatraz in Colina 2 (3 Dec; Emol, CIPER) is not counted for this topic. Crime is 55% among CEP's priorities. Politics 0→2: Segpres put urgencies on nine security bills, seven with discusión inmediata (2 Dec) and the President pressed the Senate Constitution Committee's chair, Senator Mirosevic; the level is held at 2 because the government lacks a majority in that committee and an RN senator said the Christmas target will be missed (coalition check 1 after review). Next: the committee's sessions and the President's 25 Dec target.",
+   "T04": "Window closed: action failed. The Chamber rejected the accusation 75–69–9 on 30 Nov (77 needed), on nine abstentions: three UDI (two of them independents), three PDG, two RN (one independent) and one Demócratas. Problem 3→2 (set by the reviewer on 4 Dec; coverage this week was lower); politics stays 1, with the coalition check lowered to 1 after the failed vote. Afterwards the UDI pushed Deputy Naranjo out of its caucus, the PDG split 9–2–3, coalition deputies asked for the minister's exit, and the PNL announced an accusation against judges for about mid-December.",
    "T06": "Window open (problem stream). Problem 2→3: INE's 10.0% (27 Nov), the self-immolation outside La Moneda (30 Nov) followed by the Economy Minister's response, and employment at 35% among CEP's priorities. Politics stays 2: the 100-day target to 11 March and the hourly-contract bill approved 3–0 in the Senate Labour Committee (2 Dec), while the Finance Minister ruled out an emergency payment for the long-term unemployed. Next: the bill on the Senate floor and INE's Sep–Nov figure, about 30 Dec.",
    "T27": "New topic, opened at the reviewer's request. Politics 3: the 4.6% deal with 13 of 16 organisations (27 Nov), the bill with discusión inmediata (1 Dec) and unanimous approval in general in the Chamber's Finance Committee (3 Dec). Problem 1: ANEF counts 1,550 contrata dismissals. Next: November CPI on 7 Dec (inflation clause) and the committee vote on 14 Dec.",
    "T22": "No change in levels (3/1). The October Imacec (−1.7%), forecasts of a 2026 contraction and the OECD's −0.6% (4 Dec) keep problem at 3; the Central Bank President's resignation and the CPC's call for reforms are politics items without a government step. Next: CPI on 7 Dec and the rate decision on 15 Dec.",
@@ -5264,8 +5264,8 @@
   {
    "week": "W12",
    "label": "27 Nov–5 Dec",
-   "status": "proposed",
-   "reviewNote": "",
+   "status": "reviewed",
+   "reviewNote": "Reviewed. Cristian decided every signal and concept check of the week on 4 Dec (77 decisions). Four levels changed: Security (T01) problem 3→2 and its coalition check 2→1, and Sentence reductions (T04) problem 3→2 and its coalition check 3→1. Two T01 problem checks kept their level with comments (Operación Alcatraz is not counted as a focusing event for T01); everything else was approved as proposed.",
    "note": "Transition week, Fri 27 Nov to Sat 5 Dec 2026 (nine days), completed on Fri 4 Dec from the Thursday partial file (items D460–D470 kept, ids unchanged; D467, the October Imacec, recoded from T06 to T22). The Friday run added the text sources, polls, indicators, Congress and executive sources and what the Thursday sources aired on 3–4 Dec (D471–D560), the completeness check, concept checks and levels. Anything published after the run on Fri 4 Dec or on Sat 5 Dec is read next Thursday and coded in W13 (6–12 Dec). Security (T01) is flagged as a potential window: three focusing events (a Carabinero killed in Lampa, Operación Alcatraz, the Bellavista student's death) and urgencies on nine security bills (seven with discusión inmediata), held at politics 2 because the government lacks a majority in the Senate Constitution Committee. The Rabat accusation window (T04) closed when the Chamber rejected it 75–69–9 on 30 Nov. The employment window (T06) stays open with problem at 3 after unemployment reached 10.0%. Public-sector pay (T27) is a new topic at the reviewer's request. Step 0: the W11 decisions were already in the W11 file; the reviewer's week note of 1 Dec says the remaining W11 levels count as approved, so those signals were marked approved and W11 is now reviewed. Many sources were read only through search results because fetches of section pages needed a permission that was not given in this unattended run; see coverage and requests.",
    "signals": [
     {
@@ -5288,7 +5288,7 @@
       "D477",
       "D478"
      ],
-     "rationale": "2→3. The focusing-event check is at 3 (a Carabinero killed in Lampa, Operación Alcatraz in Colina 2, and the Bellavista student's death, from four outlets) and salience is at 2 (crime 55% in CEP; a morning show's whole police block). Together they are a strong signal. The reviewer's 1 Dec definition of a focusing event (unexpected, deep feeling, not necessarily affecting everyone) was applied to each of the three events."
+     "rationale": "2→3. The focusing-event check is at 3 (a Carabinero killed in Lampa, Operación Alcatraz in Colina 2, and the Bellavista student's death, from four outlets) and salience is at 2 (crime 55% in CEP; a morning show's whole police block). Together they are a strong signal. The reviewer's 1 Dec definition of a focusing event (unexpected, deep feeling, not necessarily affecting everyone) was applied to each of the three events. Reviewer (4 Dec): set to 2. The evidence is enough, but 3 is kept for few cases; the framing of the problem (organised crime, the Rules on the Use of Force or public insecurity in general) needs to be named, as the RUF framing was not salient."
     },
     {
      "topic": "T01",
@@ -5356,7 +5356,7 @@
      "proposed": 3,
      "concepts": [],
      "items": [],
-     "rationale": "Stays 3 (carried: last problem items in W11, one week without). The decrees and court rulings that set it at 3 are from W10–W11; the polls on removing the minister this week are politics-stream mood. It will drop under the carry rule if no new problem items appear by W14."
+     "rationale": "Stays 3 (carried: last problem items in W11, one week without). The decrees and court rulings that set it at 3 are from W10–W11; the polls on removing the minister this week are politics-stream mood. It will drop under the carry rule if no new problem items appear by W14. Reviewer (4 Dec): set to 2. Coverage of the issue this week was not enough for 3; future runs should summarise what drove this stream in earlier weeks and whether it still holds."
     },
     {
      "topic": "T04",
@@ -5745,7 +5745,7 @@
       "D474",
       "D475"
      ],
-     "rationale": "Why a focusing event: three sudden events drew national coverage within three days: a Carabinero (Cabo Camilo Jara) killed at a checkpoint in Lampa on 1 Dec, which the President called murder (La Tercera, 24 Horas); Operación Alcatraz, 49 detained including 32 prison officers accused of running a criminal ring inside Colina 2 (Emol, CIPER); and the death of a UC law student after leaving a Bellavista nightclub (BioBioChile). Each is unexpected and produced the shared feeling the reviewer's definition asks for (week note, 1 Dec, point 3); five reports from four outlets. The Bellavista case is not established as organised crime, so it supports the problem of violent crime rather than the RUF debate; without it the check would still be 3 on the Jara killing and Alcatraz."
+     "rationale": "Why a focusing event: three sudden events drew national coverage within three days: a Carabinero (Cabo Camilo Jara) killed at a checkpoint in Lampa on 1 Dec, which the President called murder (La Tercera, 24 Horas); Operación Alcatraz, 49 detained including 32 prison officers accused of running a criminal ring inside Colina 2 (Emol, CIPER); and the death of a UC law student after leaving a Bellavista nightclub (BioBioChile). Each is unexpected and produced the shared feeling the reviewer's definition asks for (week note, 1 Dec, point 3); five reports from four outlets. The Bellavista case is not established as organised crime, so it supports the problem of violent crime rather than the RUF debate; without it the check would still be 3 on the Jara killing and Alcatraz. Reviewer (4 Dec): strength kept at 3 on the Carabinero killed in Lampa and the Bellavista student's death; Operación Alcatraz is not a focusing event for this topic and may belong to a separate stream."
     },
     {
      "id": "W12-T01-Problem-salience",
@@ -5757,7 +5757,7 @@
       "D476",
       "D477"
      ],
-     "rationale": "Why salience: crime tops the CEP priorities at 55% (fieldwork 9 Oct–17 Nov), and Chilevisión's morning show gave its whole 4 Dec police block (ten segments) to the Bellavista case. Two independent sources; a weekly poll showing crime gaining as the top problem would raise it."
+     "rationale": "Why salience: crime tops the CEP priorities at 55% (fieldwork 9 Oct–17 Nov), and Chilevisión's morning show gave its whole 4 Dec police block (ten segments) to the Bellavista case. Two independent sources; a weekly poll showing crime gaining as the top problem would raise it. Reviewer (4 Dec): kept at 2; salience should compare this issue with others across more sources (polls' most-important-problem lists and coverage, including the morning shows), not one programme."
     },
     {
      "id": "W12-T01-Problem-indicator-change",
@@ -5800,14 +5800,14 @@
      "topic": "T01",
      "stream": "Politics",
      "concept": "Coalition or vote",
-     "strength": 2,
+     "strength": 1,
      "items": [
       "D483",
       "D484",
       "D485",
       "D486"
      ],
-     "rationale": "Why coalition or vote: the arithmetic runs against a fast passage. RN Senator Longton said the government has no majority in the Senate Constitution Committee and the Christmas deadline will not be met (La Tercera); the committee chair, Senator Mirosevic (PL), said the government blames him for its results (Cooperativa); former minister Tohá and PC Senator Núñez questioned the bills (Cooperativa, Estado Nacional). Four sources, all pointing to blocking in committee."
+     "rationale": "Why coalition or vote: the arithmetic runs against a fast passage. RN Senator Longton said the government has no majority in the Senate Constitution Committee and the Christmas deadline will not be met (La Tercera); the committee chair, Senator Mirosevic (PL), said the government blames him for its results (Cooperativa); former minister Tohá and PC Senator Núñez questioned the bills (Cooperativa, Estado Nacional). Four sources, all pointing to blocking in committee. Reviewer (4 Dec): set to 1. The coalition evidence runs against the move and may drag the stream down; the scale has no negative values, so the check is lowered."
     },
     {
      "id": "W12-T03-Problem-feedback",
@@ -5837,7 +5837,7 @@
      "topic": "T04",
      "stream": "Politics",
      "concept": "Coalition or vote",
-     "strength": 3,
+     "strength": 1,
      "items": [
       "D491",
       "D492",
@@ -5849,7 +5849,7 @@
       "D498",
       "D499"
      ],
-     "rationale": "Why coalition or vote: the decisive vote. On 30 Nov the Chamber rejected the accusation against the Justice Minister 75–69–9, with 77 needed (Emol), on nine abstentions: three UDI (two independents), three PDG, two RN (one independent) and one Demócratas. The aftermath is also coalition behaviour: the UDI pushed Deputy Naranjo out of its caucus for voting in favour (24 Horas), the PDG split 9–2–3 (El Desconcierto; Emol gives 10–2–3) and its leader said he had failed (El Desconcierto), coalition deputies asked for Rabat's exit and the PS asked for an investigative commission (El Dínamo), and the PNL announced an accusation against judges (Emol). Many sources; the vote itself closes the accusation."
+     "rationale": "Why coalition or vote: the decisive vote. On 30 Nov the Chamber rejected the accusation against the Justice Minister 75–69–9, with 77 needed (Emol), on nine abstentions: three UDI (two independents), three PDG, two RN (one independent) and one Demócratas. The aftermath is also coalition behaviour: the UDI pushed Deputy Naranjo out of its caucus for voting in favour (24 Horas), the PDG split 9–2–3 (El Desconcierto; Emol gives 10–2–3) and its leader said he had failed (El Desconcierto), coalition deputies asked for Rabat's exit and the PS asked for an investigative commission (El Dínamo), and the PNL announced an accusation against judges (Emol). Many sources; the vote itself closes the accusation. Reviewer (4 Dec): set to 1. The rejected accusation worked against the move and likely weakened the stream; the scale has no negative values, so the check is lowered."
     },
     {
      "id": "W12-T04-Politics-national-mood",
