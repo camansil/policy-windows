@@ -3,11 +3,11 @@
   "country": "Chile",
   "iso": "CL",
   "run": "2026-11",
-  "generated": "2026-12-04",
-  "latestWeek": "W12",
+  "generated": "2026-12-10",
+  "latestWeek": "W13",
   "title": "Policy Window Monitor — Chile",
   "protocol": "v0.4",
-  "note": "Pilot run. Levels are reviewed by a person each week. A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."
+  "note": "Pilot run. The latest week's levels are proposed and await review. A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."
  },
  "weeks": [
   {
@@ -69,6 +69,11 @@
    "id": "W12",
    "label": "27 Nov–5 Dec",
    "start": "2026-11-27"
+  },
+  {
+   "id": "W13",
+   "label": "6–12 Dec",
+   "start": "2026-12-06"
   }
  ],
  "statusLabels": {
@@ -135,6 +140,10 @@
     [
      2,
      0
+    ],
+    [
+     2,
+     2
     ],
     [
      2,
@@ -210,6 +219,10 @@
     [
      1,
      1
+    ],
+    [
+     1,
+     1
     ]
    ],
    "openWeek": 4,
@@ -268,6 +281,10 @@
     ],
     [
      0,
+     2
+    ],
+    [
+     1,
      2
     ],
     [
@@ -352,6 +369,10 @@
     [
      2,
      1
+    ],
+    [
+     2,
+     1
     ]
    ],
    "openWeek": 7,
@@ -412,6 +433,10 @@
     ],
     [
      1,
+     1
+    ],
+    [
+     0,
      1
     ],
     [
@@ -491,6 +516,10 @@
     ],
     [
      2,
+     2
+    ],
+    [
+     3,
      2
     ],
     [
@@ -577,6 +606,10 @@
     [
      2,
      2
+    ],
+    [
+     2,
+     2
     ]
    ],
    "openWeek": 1,
@@ -644,6 +677,10 @@
     [
      1,
      1
+    ],
+    [
+     1,
+     2
     ],
     [
      1,
@@ -720,6 +757,10 @@
     [
      0,
      2
+    ],
+    [
+     0,
+     2
     ]
    ],
    "openWeek": 4,
@@ -773,6 +814,10 @@
     [
      1,
      1
+    ],
+    [
+     0,
+     0
     ],
     [
      0,
@@ -837,6 +882,10 @@
     [
      0,
      0
+    ],
+    [
+     0,
+     0
     ]
    ],
    "openWeek": null,
@@ -891,6 +940,10 @@
     [
      0,
      1
+    ],
+    [
+     0,
+     0
     ],
     [
      0,
@@ -960,6 +1013,10 @@
     [
      1,
      1
+    ],
+    [
+     1,
+     0
     ],
     [
      1,
@@ -1034,6 +1091,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     2
     ]
    ],
    "openWeek": 4,
@@ -1085,6 +1146,10 @@
     ],
     [
      1,
+     1
+    ],
+    [
+     0,
      1
     ],
     [
@@ -1148,6 +1213,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     1
     ],
     [
      1,
@@ -1224,6 +1293,10 @@
     [
      0,
      2
+    ],
+    [
+     0,
+     2
     ]
    ],
    "openWeek": null,
@@ -1276,6 +1349,10 @@
     ],
     [
      1,
+     1
+    ],
+    [
+     2,
      1
     ],
     [
@@ -1344,6 +1421,10 @@
     [
      0,
      2
+    ],
+    [
+     0,
+     2
     ]
    ],
    "openWeek": null,
@@ -1381,6 +1462,10 @@
     null,
     null,
     null,
+    [
+     0,
+     0
+    ],
     [
      0,
      0
@@ -1485,6 +1570,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     2
     ]
    ],
    "P": 1,
@@ -1517,6 +1606,10 @@
     null,
     null,
     null,
+    [
+     3,
+     1
+    ],
     [
      3,
      1
@@ -1572,6 +1665,10 @@
     [
      0,
      0
+    ],
+    [
+     0,
+     0
     ]
    ],
    "changed": "Problem 1→0 under the carry rule.",
@@ -1613,6 +1710,10 @@
     null,
     null,
     null,
+    [
+     1,
+     2
+    ],
     [
      1,
      2
@@ -1673,6 +1774,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     2
     ]
    ],
    "P": 1,
@@ -1713,6 +1818,10 @@
     null,
     null,
     null,
+    [
+     2,
+     1
+    ],
     [
      2,
      1
@@ -1763,6 +1872,10 @@
     null,
     null,
     null,
+    [
+     1,
+     3
+    ],
     [
      1,
      3
@@ -2312,127 +2425,7 @@
    "Budget topics count in the problem stream only when there is an event: a cut that draws coverage, a line rejected or not approved, a failed vote or a deadlock. Routine budget debate is technical and is coded in the politics stream (from W10, reviewer's rule)."
   ]
  },
- "report": {
-  "intro": "On 30 Nov the Chamber of Deputies rejected the constitutional accusation against Justice Minister Fernando Rabat 75–69–9, with 77 votes needed, and the sentence-reductions window (T04) closed. INE put unemployment at 10.0% for Aug–Oct (27 Nov) and the Central Bank put the October Imacec at −1.7% year on year (1 Dec); on 30 Nov a man who reported five months without work or pay set himself on fire outside La Moneda. The employment window (T06) stays open, with problem at 3 and politics at 2. On 2 Dec Segpres put urgencies on nine security bills, seven with discusión inmediata, after a Carabinero was killed in Lampa on 1 Dec; on 3 Dec Operación Alcatraz detained 43 to 49 people, among them 29 to 32 prison officers (Emol, CIPER), and a UC law student was found dead after leaving a Bellavista nightclub. Security (T01) is flagged as a potential window at problem 2 and politics 2. The public-sector pay bill (4.6%) was filed on 1 Dec with discusión inmediata and approved in general by the Chamber's Finance Committee on 3 Dec; it is a new topic (T27) at politics 3 and problem 1. CEP put approval of the government at 21% and disapproval at 69% (1 Dec); Cadem had 28/68 and Criteria 26/64 (29 Nov). The Central Bank President, Rosanna Costa, resigned effective 3 Feb 2027, and on 4 Dec the Housing Minister, Iván Poduje, disputed the Budget Office's figures and was summoned by the President. The stories most covered by the outlets and programmes read were the Rabat vote, the President's dispute with the Senate Constitution Committee chair over the security bills, the CEP poll and the Imacec. Six dormant streams were lowered by the carry rule.",
-  "topics": {
-   "T01": "Potential window, problem stream first. Problem stays 2 (proposed 3; set to 2 by the reviewer on 4 Dec): a Carabinero killed at a checkpoint in Lampa (1 Dec) and the Bellavista student's death (3 Dec), reported by La Tercera, 24 Horas and BioBioChile, are counted as focusing events; Operación Alcatraz in Colina 2 (3 Dec; Emol, CIPER) is not counted for this topic. Crime is 55% among CEP's priorities. Politics 0→2: Segpres put urgencies on nine security bills, seven with discusión inmediata (2 Dec) and the President pressed the Senate Constitution Committee's chair, Senator Mirosevic; the level is held at 2 because the government lacks a majority in that committee and an RN senator said the Christmas target will be missed (coalition check 1 after review). Next: the committee's sessions and the President's 25 Dec target.",
-   "T04": "Window closed: action failed. The Chamber rejected the accusation 75–69–9 on 30 Nov (77 needed), on nine abstentions: three UDI (two of them independents), three PDG, two RN (one independent) and one Demócratas. Problem 3→2 (set by the reviewer on 4 Dec; coverage this week was lower); politics stays 1, with the coalition check lowered to 1 after the failed vote. Afterwards the UDI pushed Deputy Naranjo out of its caucus, the PDG split 9–2–3, coalition deputies asked for the minister's exit, and the PNL announced an accusation against judges for about mid-December.",
-   "T06": "Window open (problem stream). Problem 2→3: INE's 10.0% (27 Nov), the self-immolation outside La Moneda (30 Nov) followed by the Economy Minister's response, and employment at 35% among CEP's priorities. Politics stays 2: the 100-day target to 11 March and the hourly-contract bill approved 3–0 in the Senate Labour Committee (2 Dec), while the Finance Minister ruled out an emergency payment for the long-term unemployed. Next: the bill on the Senate floor and INE's Sep–Nov figure, about 30 Dec.",
-   "T27": "New topic, opened at the reviewer's request. Politics 3: the 4.6% deal with 13 of 16 organisations (27 Nov), the bill with discusión inmediata (1 Dec) and unanimous approval in general in the Chamber's Finance Committee (3 Dec). Problem 1: ANEF counts 1,550 contrata dismissals. Next: November CPI on 7 Dec (inflation clause) and the committee vote on 14 Dec.",
-   "T22": "No change in levels (3/1). The October Imacec (−1.7%), forecasts of a 2026 contraction and the OECD's −0.6% (4 Dec) keep problem at 3; the Central Bank President's resignation and the CPC's call for reforms are politics items without a government step. Next: CPI on 7 Dec and the rate decision on 15 Dec.",
-   "T08": "Politics 1→2 (window closed in W11): the executive asked the Constitutional Court to strike 25 congressional glosas from the 2027 Budget (1 Dec), and the Housing Minister's dispute with the Budget Office led the Interior Minister to call him to order and the President to summon him (4 Dec). Problem stays 1.",
-   "T07": "Politics 3→2 (window closed in W11): the copayment cap promised with Sala Cuna Universal was placed in the public-sector pay bill (1 Dec). Problem stays 2.",
-   "T03": "Problem 0→1: the Interior Undersecretary told the Senate the government never committed to 300,000 expulsions (2,320 in 2026). Politics stays 2: the detention-for-expulsion reform is under discusión inmediata.",
-   "T02": "Politics 2→1 under the carry rule.",
-   "T05": "Problem 1→0 under the carry rule.",
-   "T09": "Problem 1→0 under the carry rule; politics stays 2.",
-   "T11": "Politics 1→0 under the carry rule.",
-   "T13": "Politics 1→0 under the carry rule.",
-   "T21": "Politics stays 2 (carried: last items in W10). ENAP cut gasoline by $33.5 a litre from 3 Dec.",
-   "T23": "Problem 1→0 under the carry rule."
-  },
-  "comingUp": [
-   {
-    "date": "2026-12-06",
-    "when": "Sun 6 Dec",
-    "dateStatus": "expected",
-    "event": "Cadem Plaza Pública and Criteria weekly polls (Sunday pattern)",
-    "topic": "Cross-cutting",
-    "stream": "Politics",
-    "couldMove": "Approval rising above 30% would ease the approval constraint on T01 and T06 politics; a further fall below CEP's 21% would confirm it."
-   },
-   {
-    "date": "2026-12-07",
-    "when": "Mon 7 Dec",
-    "dateStatus": "scheduled",
-    "event": "November CPI (INE)",
-    "topic": "T22",
-    "stream": "Problem",
-    "couldMove": "12-month inflation above 4.6% triggers a top-up of the public-sector raise (T27 politics) and keeps T22 problem at 3; a lower figure eases the rate decision."
-   },
-   {
-    "date": "2026-12-07",
-    "when": "Mon 7 Dec",
-    "dateStatus": "scheduled",
-    "event": "Sixth electricity-subsidy application round opens",
-    "topic": "T16",
-    "stream": "Politics",
-    "couldMove": "Large demand or problems with the round would give T16 new items in either stream."
-   },
-   {
-    "date": "2026-12-14",
-    "when": "Mon 14 Dec",
-    "dateStatus": "scheduled",
-    "event": "Chamber Finance Committee votes the pay bill's remaining provisions, then the floor (discusión inmediata)",
-    "topic": "T27",
-    "stream": "Politics",
-    "couldMove": "Passage in both chambers in December would be a decision; a fight over the dismissals or the riders could slow it. Includes the Sala Cuna copayment cap (T07)."
-   },
-   {
-    "date": "2026-12-15",
-    "when": "Tue 15 Dec",
-    "dateStatus": "scheduled",
-    "event": "Central Bank monetary policy meeting (rate 4.5%)",
-    "topic": "T22",
-    "stream": "Politics",
-    "couldMove": "A rate rise during a contraction would add to T22 problem salience; a cut or a dovish signal is a policy response but not a government step."
-   },
-   {
-    "date": "2026-12-15",
-    "when": "about mid-Dec",
-    "dateStatus": "expected",
-    "event": "PNL constitutional accusation against judges (announced by the party president for about two weeks after 3 Dec)",
-    "topic": "T04",
-    "stream": "Politics",
-    "couldMove": "Filing it would bring new T04 politics items; it does not reopen the closed window by itself."
-   },
-   {
-    "date": "2026-12-16",
-    "when": "Wed 16 Dec",
-    "dateStatus": "scheduled",
-    "event": "December Monetary Policy Report (IPoM)",
-    "topic": "T22",
-    "stream": "Problem",
-    "couldMove": "A 2026 contraction in the Bank's own forecast would hold T22 problem at 3."
-   },
-   {
-    "date": "2026-12-25",
-    "when": "Fri 25 Dec",
-    "dateStatus": "expected",
-    "event": "President's target for the security agenda in Congress (stated by the President, not a legal deadline)",
-    "topic": "T01",
-    "stream": "Politics",
-    "couldMove": "Bills dispatched by the Senate Constitution Committee would raise T01 politics to 3; a missed target with the committee blocked would keep it at 2 or lower it."
-   },
-   {
-    "date": "2026-12-30",
-    "when": "about Wed 30 Dec",
-    "dateStatus": "expected",
-    "event": "INE unemployment, Sep–Nov (end-of-month pattern; last year this quarter came out in January)",
-    "topic": "T06",
-    "stream": "Problem",
-    "couldMove": "A rate above 10% keeps T06 problem at 3; a fall below 10% could lower the indicator check to 2."
-   },
-   {
-    "date": "2026-12-31",
-    "when": "Thu 31 Dec",
-    "dateStatus": "scheduled",
-    "event": "PNL deputies' deadline to the Health Minister on the gender-identity programme; non-renewed contratas expire",
-    "topic": "T25",
-    "stream": "Politics",
-    "couldMove": "Revised or repealed circulars would be a government step on T25 (politics 3); a PNL accusation against the minister would be a coalition item. Contrata expiries can bring T27 problem items."
-   },
-   {
-    "date": "2027-01-04",
-    "when": "about Mon 4 Jan",
-    "dateStatus": "expected",
-    "event": "Imacec, November (Banco Central; first working days of the month pattern, 1 Jan is a holiday)",
-    "topic": "T22",
-    "stream": "Problem",
-    "couldMove": "A fifth negative month keeps T22 problem at 3; a positive figure would lower the indicator check."
-   }
-  ]
- },
+ "report": {},
  "reviews": [
   {
    "week": "W9",
@@ -6294,6 +6287,15 @@
      "rationale": "Why coalition or vote: context on party positions: Spain's election read as energy for the traditional right (reviewer's reflection), UDI and PNL demands on the Magellan Strait (T13), the Caso Firmas aftermath (Mesa Central) and a column on a divided opposition's arithmetic (La Tercera). Scattered single sources, so 1."
     }
    ]
+  },
+  {
+   "week": "W13",
+   "label": "6–12 Dec",
+   "status": "proposed",
+   "reviewNote": "",
+   "note": "Partial week (Thursday run, part 1): the sources that need transcription, from Sun 6 Dec to Wed 9 Dec, plus what the Friday 4 Dec run could not see, in items D561–D568. Levels are carried from the reviewed W12 file unchanged; no new signals or concept checks (the Friday run writes them). Most programmes were read only through written coverage: video, audio and the podcast listings could not be reached, and several fetches needed a permission nobody could give in this unattended run. See coverage and requests. No W13 reflections or notes were on the review page yet; the W12 reflections were already marked as used.",
+   "signals": [],
+   "conceptSignals": []
   }
  ],
  "stories": [],
@@ -15300,6 +15302,134 @@
    "context": "La Tercera, Sat 28 Nov 2026: \"Cero a la izquierda (Daniel Matamala)\" (read in full)",
    "quote": "Las oposiciones no suman, menos multiplican.",
    "week": "W12"
+  },
+  {
+   "date": "2026-12-08",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.cnnchile.com/lodijeronencnn/toha-plantea-que-salida-de-poduje-fue-un-intento-de-reponer-la-autoridad-presidencial-de-kast-su-actitud-puso-en-una-situacion-muy-dificil-al-mandatario/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Former Interior Minister Carolina Tohá; President Kast; Finance Minister Quiroz",
+   "strength": 2,
+   "note": "New in W13 (the removal itself happened Fri 4 Dec, after the W12 run saw only Poduje's criticism of Dipres). Tohá reads Housing Minister Iván Poduje's removal as an attempt to restore the President's authority after the government kept Justice Minister Rabat. She says ministers who contradict the President go unpunished (she cites Quiroz) and that the government lacks a working political committee. Fourth original minister to leave; Natalia Aguilar is acting minister. Direction: pushes against government cohesion, no policy named.",
+   "context": "Tolerancia Cero (CNN Chile), interview with Carolina Tohá; the item's embedded posts are dated 8 Dec and the airing date is not shown; read through the CNN write-up, video not seen",
+   "quote": "reponer la autoridad presidencial",
+   "id": "D561",
+   "week": "W13"
+  },
+  {
+   "date": "2026-12-08",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.cnnchile.com/lodijeronencnn/toha-plantea-que-salida-de-poduje-fue-un-intento-de-reponer-la-autoridad-presidencial-de-kast-su-actitud-puso-en-una-situacion-muy-dificil-al-mandatario/",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Carolina Tohá (former Interior and Security Minister)",
+   "strength": 1,
+   "note": "Same interview: Tohá called the October replacement of Sen. Pedro Araya (PPD) by Vlado Mirosevic (PL) on the Senate Constitution Committee a 'brutal' way to make the change, done without consultation. It is context for the committee that holds the security bills; the evidence works against the government's timetable, so it is kept at 1.",
+   "context": "Tolerancia Cero (CNN Chile), interview with Carolina Tohá, read through the CNN write-up",
+   "quote": "",
+   "id": "D562",
+   "week": "W13"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/videos/mesa-central/mesa-central-capitulo-6-diciembre-2026-6-12-2026",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "Agenda tool used (urgency)",
+   "actor": "Sen. Andrés Longton (RN); President Kast; Sen. Mirosevic (PL)",
+   "strength": 2,
+   "note": "Longton defended Kast's public call on Mirosevic, chair of the Senate Constitution Committee, to prioritise the security agenda (ACOT, due by Christmas). He says the government lacks a majority in the committee, that Mirosevic puts opposition bills without urgency ahead of bills with urgency, and that this slows the state-of-exception bill and the bill repealing sentence reductions. Bills named: ACOT bills, state of exception, repeal of the 2003 sentence-reduction rules. Direction: evidence against the timetable (urgencies are on the bills, the committee is not moving them).",
+   "context": "Mesa Central (T13, host Iván Valenzuela), Sun 6 Dec 2026, interview with Sen. Longton; read through the t13.cl article, video not seen",
+   "quote": "Más sesiones no aseguran eficiencia",
+   "id": "D563",
+   "week": "W13"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Estado Nacional",
+   "type": "Talk show",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/06/1219225/araya-mirosevic-kast-constitucion-seguridad.html",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Pedro Araya (PPD); Sen. Mirosevic (PL); President Kast",
+   "strength": 2,
+   "note": "Araya, the PPD senator Mirosevic replaced on the Constitution Committee on 21 Oct, said the security agenda is 'trancada' since the change. A former chair on the opposition side agrees with the President: a timetable agreed with the government was not kept. He names two priorities: the constitutional reform on public security (narrower than the original proposal) and the bill extending detention of foreigners under expulsion orders. Direction: against the timetable. It shows the blockage is not only a government-opposition line.",
+   "context": "Estado Nacional (TVN), Sun 6 Dec 2026, interview with Sen. Araya; read through Emol's write-up, video not seen",
+   "quote": "el presidente tiene razón",
+   "id": "D564",
+   "week": "W13"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Estado Nacional",
+   "type": "Talk show",
+   "url": "https://www.latercera.com/politica/noticia/senador-araya-pone-en-duda-continuidad-de-alianza-entre-el-ppd-y-el-ps-en-el-senado-tras-caso-firmas/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Pedro Araya (PPD); Sen. Juan Luis Castro (PS)",
+   "strength": 1,
+   "note": "Same interview: Araya doubts the PPD–PS alliance will last the legislature after the caso Firmas (Castro's alleged use of Sen. Órdenes's signature) and says PPD senators told Castro to consider leaving his committee post; he floats other alliances. A single source; opposition split, no policy named.",
+   "context": "Estado Nacional (TVN), Sun 6 Dec 2026, interview with Sen. Araya; read through La Tercera's write-up",
+   "quote": "",
+   "id": "D565",
+   "week": "W13"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/videos/mesa-central/mesa-central-capitulo-6-diciembre-2026-6-12-2026",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Franco Parisi (PDG)",
+   "strength": 1,
+   "note": "Parisi proposed chemical castration and lifelong electronic monitoring for sex offenders, a public offender registry and a role for victims in pardons, saying current law would have to change. No bill or text. It keeps sex-offender penalties on the agenda after the Rabat accusation failed (T04 politics is at 1); one source, a party leader's proposal.",
+   "context": "Mesa Central (T13, host Iván Valenzuela), Sun 6 Dec 2026, interview with Franco Parisi; read through the t13.cl article, video not seen",
+   "quote": "",
+   "id": "D566",
+   "week": "W13"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/videos/mesa-central/mesa-central-capitulo-6-diciembre-2026-6-12-2026",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Sen. Andrés Longton (RN)",
+   "strength": 1,
+   "note": "Longton cited government figures: homicides down 17%, violent robberies down 19%, kidnappings down 24%, complaints down almost 30%, and said crime is becoming more violent and cruel. Figures are the senator's, not checked against Fiscalía or Carabineros data; the Fiscalía organised-crime series the reviewer asked to follow is still to be read on Friday.",
+   "context": "Mesa Central (T13), Sun 6 Dec 2026, interview with Sen. Longton; read through the t13.cl article",
+   "quote": "",
+   "id": "D567",
+   "week": "W13"
+  },
+  {
+   "date": "2026-12-08",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.cnnchile.com/lodijeronencnn/toha-plantea-que-salida-de-poduje-fue-un-intento-de-reponer-la-autoridad-presidencial-de-kast-su-actitud-puso-en-una-situacion-muy-dificil-al-mandatario/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Carolina Tohá",
+   "strength": 1,
+   "note": "Tohá backs merging centre-left parties or a distinct pole inside a broad opposition ('socialismo amplio' that could converge with the Frente Amplio, without the Communist Party); PPD is aligned, PS divided. She says the opposition spends too much effort answering the government. Opposition arithmetic for Senate votes, one source.",
+   "context": "Tolerancia Cero (CNN Chile), interview with Carolina Tohá, read through the CNN write-up",
+   "quote": "",
+   "id": "D568",
+   "week": "W13"
   }
  ],
  "concepts": {

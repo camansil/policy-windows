@@ -1,0 +1,387 @@
+{
+ "week": {
+  "id": "W13",
+  "label": "6–12 Dec",
+  "start": "2026-12-06",
+  "end": "2026-12-12"
+ },
+ "generated": "2026-12-10",
+ "protocol": "v0.4",
+ "reviewStatus": "proposed",
+ "partial": true,
+ "coveredTo": "2026-12-10",
+ "note": "Partial week (Thursday run, part 1): the sources that need transcription, from Sun 6 Dec to Wed 9 Dec, plus what the Friday 4 Dec run could not see, in items D561–D568. Levels are carried from the reviewed W12 file unchanged; no new signals or concept checks (the Friday run writes them). Most programmes were read only through written coverage: video, audio and the podcast listings could not be reached, and several fetches needed a permission nobody could give in this unattended run. See coverage and requests. No W13 reflections or notes were on the review page yet; the W12 reflections were already marked as used.",
+ "levels": {
+  "T01": [
+   2,
+   2
+  ],
+  "T02": [
+   1,
+   1
+  ],
+  "T03": [
+   1,
+   2
+  ],
+  "T04": [
+   2,
+   1
+  ],
+  "T05": [
+   0,
+   1
+  ],
+  "T06": [
+   3,
+   2
+  ],
+  "T07": [
+   2,
+   2
+  ],
+  "T08": [
+   1,
+   2
+  ],
+  "T09": [
+   0,
+   2
+  ],
+  "T10": [
+   0,
+   0
+  ],
+  "T11": [
+   0,
+   0
+  ],
+  "T12": [
+   0,
+   0
+  ],
+  "T13": [
+   1,
+   0
+  ],
+  "T14": [
+   1,
+   2
+  ],
+  "T15": [
+   0,
+   1
+  ],
+  "T16": [
+   1,
+   1
+  ],
+  "T17": [
+   0,
+   2
+  ],
+  "T18": [
+   2,
+   1
+  ],
+  "T19": [
+   0,
+   2
+  ],
+  "T20": [
+   0,
+   0
+  ],
+  "T21": [
+   1,
+   2
+  ],
+  "T22": [
+   3,
+   1
+  ],
+  "T23": [
+   0,
+   0
+  ],
+  "T24": [
+   1,
+   2
+  ],
+  "T25": [
+   1,
+   2
+  ],
+  "T26": [
+   2,
+   1
+  ],
+  "T27": [
+   1,
+   3
+  ]
+ },
+ "items": [
+  {
+   "date": "2026-12-08",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.cnnchile.com/lodijeronencnn/toha-plantea-que-salida-de-poduje-fue-un-intento-de-reponer-la-autoridad-presidencial-de-kast-su-actitud-puso-en-una-situacion-muy-dificil-al-mandatario/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Former Interior Minister Carolina Tohá; President Kast; Finance Minister Quiroz",
+   "strength": 2,
+   "note": "New in W13 (the removal itself happened Fri 4 Dec, after the W12 run saw only Poduje's criticism of Dipres). Tohá reads Housing Minister Iván Poduje's removal as an attempt to restore the President's authority after the government kept Justice Minister Rabat. She says ministers who contradict the President go unpunished (she cites Quiroz) and that the government lacks a working political committee. Fourth original minister to leave; Natalia Aguilar is acting minister. Direction: pushes against government cohesion, no policy named.",
+   "context": "Tolerancia Cero (CNN Chile), interview with Carolina Tohá; the item's embedded posts are dated 8 Dec and the airing date is not shown; read through the CNN write-up, video not seen",
+   "quote": "reponer la autoridad presidencial",
+   "id": "D561"
+  },
+  {
+   "date": "2026-12-08",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.cnnchile.com/lodijeronencnn/toha-plantea-que-salida-de-poduje-fue-un-intento-de-reponer-la-autoridad-presidencial-de-kast-su-actitud-puso-en-una-situacion-muy-dificil-al-mandatario/",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Carolina Tohá (former Interior and Security Minister)",
+   "strength": 1,
+   "note": "Same interview: Tohá called the October replacement of Sen. Pedro Araya (PPD) by Vlado Mirosevic (PL) on the Senate Constitution Committee a 'brutal' way to make the change, done without consultation. It is context for the committee that holds the security bills; the evidence works against the government's timetable, so it is kept at 1.",
+   "context": "Tolerancia Cero (CNN Chile), interview with Carolina Tohá, read through the CNN write-up",
+   "quote": "",
+   "id": "D562"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/videos/mesa-central/mesa-central-capitulo-6-diciembre-2026-6-12-2026",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "Agenda tool used (urgency)",
+   "actor": "Sen. Andrés Longton (RN); President Kast; Sen. Mirosevic (PL)",
+   "strength": 2,
+   "note": "Longton defended Kast's public call on Mirosevic, chair of the Senate Constitution Committee, to prioritise the security agenda (ACOT, due by Christmas). He says the government lacks a majority in the committee, that Mirosevic puts opposition bills without urgency ahead of bills with urgency, and that this slows the state-of-exception bill and the bill repealing sentence reductions. Bills named: ACOT bills, state of exception, repeal of the 2003 sentence-reduction rules. Direction: evidence against the timetable (urgencies are on the bills, the committee is not moving them).",
+   "context": "Mesa Central (T13, host Iván Valenzuela), Sun 6 Dec 2026, interview with Sen. Longton; read through the t13.cl article, video not seen",
+   "quote": "Más sesiones no aseguran eficiencia",
+   "id": "D563"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Estado Nacional",
+   "type": "Talk show",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/06/1219225/araya-mirosevic-kast-constitucion-seguridad.html",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Pedro Araya (PPD); Sen. Mirosevic (PL); President Kast",
+   "strength": 2,
+   "note": "Araya, the PPD senator Mirosevic replaced on the Constitution Committee on 21 Oct, said the security agenda is 'trancada' since the change. A former chair on the opposition side agrees with the President: a timetable agreed with the government was not kept. He names two priorities: the constitutional reform on public security (narrower than the original proposal) and the bill extending detention of foreigners under expulsion orders. Direction: against the timetable. It shows the blockage is not only a government-opposition line.",
+   "context": "Estado Nacional (TVN), Sun 6 Dec 2026, interview with Sen. Araya; read through Emol's write-up, video not seen",
+   "quote": "el presidente tiene razón",
+   "id": "D564"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Estado Nacional",
+   "type": "Talk show",
+   "url": "https://www.latercera.com/politica/noticia/senador-araya-pone-en-duda-continuidad-de-alianza-entre-el-ppd-y-el-ps-en-el-senado-tras-caso-firmas/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Pedro Araya (PPD); Sen. Juan Luis Castro (PS)",
+   "strength": 1,
+   "note": "Same interview: Araya doubts the PPD–PS alliance will last the legislature after the caso Firmas (Castro's alleged use of Sen. Órdenes's signature) and says PPD senators told Castro to consider leaving his committee post; he floats other alliances. A single source; opposition split, no policy named.",
+   "context": "Estado Nacional (TVN), Sun 6 Dec 2026, interview with Sen. Araya; read through La Tercera's write-up",
+   "quote": "",
+   "id": "D565"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/videos/mesa-central/mesa-central-capitulo-6-diciembre-2026-6-12-2026",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Franco Parisi (PDG)",
+   "strength": 1,
+   "note": "Parisi proposed chemical castration and lifelong electronic monitoring for sex offenders, a public offender registry and a role for victims in pardons, saying current law would have to change. No bill or text. It keeps sex-offender penalties on the agenda after the Rabat accusation failed (T04 politics is at 1); one source, a party leader's proposal.",
+   "context": "Mesa Central (T13, host Iván Valenzuela), Sun 6 Dec 2026, interview with Franco Parisi; read through the t13.cl article, video not seen",
+   "quote": "",
+   "id": "D566"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/videos/mesa-central/mesa-central-capitulo-6-diciembre-2026-6-12-2026",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Sen. Andrés Longton (RN)",
+   "strength": 1,
+   "note": "Longton cited government figures: homicides down 17%, violent robberies down 19%, kidnappings down 24%, complaints down almost 30%, and said crime is becoming more violent and cruel. Figures are the senator's, not checked against Fiscalía or Carabineros data; the Fiscalía organised-crime series the reviewer asked to follow is still to be read on Friday.",
+   "context": "Mesa Central (T13), Sun 6 Dec 2026, interview with Sen. Longton; read through the t13.cl article",
+   "quote": "",
+   "id": "D567"
+  },
+  {
+   "date": "2026-12-08",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.cnnchile.com/lodijeronencnn/toha-plantea-que-salida-de-poduje-fue-un-intento-de-reponer-la-autoridad-presidencial-de-kast-su-actitud-puso-en-una-situacion-muy-dificil-al-mandatario/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Carolina Tohá",
+   "strength": 1,
+   "note": "Tohá backs merging centre-left parties or a distinct pole inside a broad opposition ('socialismo amplio' that could converge with the Frente Amplio, without the Communist Party); PPD is aligned, PS divided. She says the opposition spends too much effort answering the government. Opposition arithmetic for Senate votes, one source.",
+   "context": "Tolerancia Cero (CNN Chile), interview with Carolina Tohá, read through the CNN write-up",
+   "quote": "",
+   "id": "D568"
+  }
+ ],
+ "frame": [
+  {
+   "theme": "Poduje's removal, Rabat's retention and doubts about Kast's leadership",
+   "sources": [
+    "Tolerancia Cero (Tohá, 7–8 Dec)"
+   ],
+   "said": "Kast removed Housing Minister Iván Poduje on Fri 4 Dec after he disputed Dipres's budget-execution figures; the government kept Justice Minister Rabat. Tohá read the removal as an attempt to restore presidential authority and said the government lacks a working political committee. Written coverage (not the programmes) adds Chamber president Alessandri expecting a broader adjustment, the government naming a successor on Wed 9 Dec (Guillermo Rolando reported) and a Criteria figure of 22% approval.",
+   "use": "Coded D561 under Cross-cutting events within government. The removal itself is a Friday-run item from the news sources, dated Fri 4 Dec."
+  },
+  {
+   "theme": "The security agenda stalled in the Senate Constitution Committee (Kast vs Mirosevic)",
+   "sources": [
+    "Mesa Central 6 Dec (Longton)",
+    "Estado Nacional 6 Dec (Araya)"
+   ],
+   "said": "Kast publicly blamed Sen. Mirosevic, committee chair since 21 Oct, for delays on the ACOT bills due by Christmas; Longton (RN) and Araya (PPD) both say the agenda is blocked, while Mirosevic denies obstruction (The Clinic, 6 Dec). Written coverage counts 5 of 30 bills as law and nine under urgency, seven of them discusión inmediata.",
+   "use": "Coded D562–D564 and D567 under T01 politics (urgency, coalition) and problem. The Constitution Committee and Chamber Security Committee session dates (Chamber committee: Mon 14 Dec) go to the calendar on Friday."
+  },
+  {
+   "theme": "The opposition's split and its realignment",
+   "sources": [
+    "Estado Nacional 6 Dec (Araya)",
+    "Tolerancia Cero (Tohá)"
+   ],
+   "said": "After the caso Firmas, Araya questions the PPD–PS alliance; Tohá backs a merged centre-left pole and criticises how Araya was replaced on the committee.",
+   "use": "Coded D565 and D568 as Cross-cutting coalition checks at strength 1."
+  },
+  {
+   "theme": "Penalties for sex offenders after the Rabat case",
+   "sources": [
+    "Mesa Central 6 Dec (Parisi)"
+   ],
+   "said": "Parisi proposed chemical castration, lifelong monitoring and a public registry; he said current law would need to change.",
+   "use": "Coded D566 under T04 politics at 1; no bill. A possible follow-up for Friday if a bill is filed."
+  },
+  {
+   "theme": "The 100-day / 11 March marker and public mood",
+   "sources": [
+    "Cadem 6 Dec and Criteria (text, not the programmes)"
+   ],
+   "said": "Cadem: 70% say the government is 'resolving as it goes'; 71% doubt visible results by 11 March; 61% say crime has increased. Criteria: 74% doubt the radical change promised in 100 days.",
+   "use": "Not coded today (polls are Friday-run sources); listed for the Friday salience and approval checks. No Thursday programme I could read took it up."
+  }
+ ],
+ "coverage": {
+  "CL-T03": {
+   "scanned": 7,
+   "note": "Mesa Central, Sun 6 Dec: t13.cl tag page (episode of 6 Dec, the Longton and Parisi articles, earlier episodes). I read the episode page (host Iván Valenzuela only; no guests or transcript) and the Longton and Parisi articles in full. Panel review of the week and editorial closing not read: video not reached."
+  },
+  "CL-T01": {
+   "scanned": 0,
+   "note": "Estado Nacional, Sun 6 Dec: the 24horas.cl programme page could not be fetched (permission not answered in this unattended run) and search returned only old episodes. The Araya interview is read through Emol and La Tercera; the panel, other guests, review of the week and closing are not read."
+  },
+  "CL-T02": {
+   "scanned": 12,
+   "note": "Tolerancia Cero: CNN Chile search page (newest item 30 Nov, nothing from 7 Dec) and one Tohá interview found by search (embedded posts dated 8 Dec; read). No Minuto de confianza for 7 Dec found: the search returned only older ones. Opening review and video not read."
+  },
+  "CL-N11": {
+   "scanned": 0,
+   "note": "Radio Teletrece originals: tele13radio.cl and Spotify not opened (blocked in earlier weeks); one search returned no episode list."
+  },
+  "CL-N13": {
+   "scanned": 0,
+   "note": "Radio Duna: one search found only an older Hablemos en Off episode on Poderato; no episode for 6–9 Dec found."
+  },
+  "CL-N19": {
+   "scanned": 0,
+   "note": "Buenos Días a Todos (TVN): no guest or interview for 7–9 Dec found; only a ratings article for 9 Dec (hosts, no guests)."
+  },
+  "CL-N21": {
+   "scanned": 0,
+   "note": "Contigo en la Mañana (CHV): same; no segment or guest found for 7–9 Dec."
+  },
+  "CL-T05": {
+   "scanned": 0,
+   "note": "De esto se habla: search returned nothing for December 2026; El País section page not opened."
+  },
+  "CL-P02": {
+   "scanned": 0,
+   "note": "Animales Políticos: no 7 Dec episode title found by search; the Poderato listing was not opened."
+  },
+  "CL-P04": {
+   "scanned": 0,
+   "note": "Los Columnistas de Mesa Central: listing not reached; search returned only old episodes."
+  },
+  "CL-P06": {
+   "scanned": 0,
+   "note": "Conversaciones sin Pauta: pauta.cl listing appeared in search but was not opened; no December episode found."
+  },
+  "CL-E02": {
+   "scanned": 0,
+   "note": "ICARE / ENADE: no event found for 6–9 Dec (ENADE 2026 was on 28 Oct)."
+  }
+ },
+ "requests": [
+  {
+   "source": "CL-T01",
+   "item": "Estado Nacional, Sun 6 Dec 2026 (https://www.24horas.cl/programas/estado-nacional)",
+   "need": "Video link or transcript of the whole programme: panel and other guests, the review of the week, the closing commentary and the Araya interview (it matched T01 and the opposition split)."
+  },
+  {
+   "source": "CL-T03",
+   "item": "Mesa Central, Sun 6 Dec 2026 (https://www.t13.cl/videos/mesa-central/mesa-central-capitulo-6-diciembre-2026-6-12-2026)",
+   "need": "Transcript or notes of the panel's review and editorial closing and the full Longton and Parisi interviews; the page names only the host."
+  },
+  {
+   "source": "CL-T02",
+   "item": "Tolerancia Cero, Mon 7 Dec 2026, CNN Chile / YouTube (https://www.cnnchile.com/buscador/Tolerancia%20Cero/)",
+   "need": "Transcript or captions of the opening review, every panellist's Minuto de confianza, and the full Tohá interview (Poduje, Rabat, the opposition)."
+  },
+  {
+   "source": "CL-P02",
+   "item": "Animales Políticos, Mon 7 Dec episode (https://poderato.com/shows/animales-pol-ticos)",
+   "need": "Audio notes or transcript of the weekly review (Poduje's exit, the security agenda)."
+  },
+  {
+   "source": "CL-P04",
+   "item": "Los Columnistas de Mesa Central, 7–9 Dec episodes (https://poderato.com/shows/los-columnistas-de-mesa-central)",
+   "need": "Titles and a transcript or notes of the main arguments of each episode."
+  },
+  {
+   "source": "CL-N11",
+   "item": "Tele13 Radio original podcasts, 7–9 Dec (https://tele13radio.cl/category/podcast-originales)",
+   "need": "Episode list and a transcript or notes of any political interview (cabinet change, security agenda)."
+  },
+  {
+   "source": "CL-N19/N21",
+   "item": "Matinales (TVN, Chilevisión, Mega, Canal 13), 7–9 Dec: ministers or legislators interviewed on Poduje's exit or the security agenda",
+   "need": "Titles or links of any interview with a minister or a legislator; none could be found by search."
+  },
+  {
+   "source": "Emol TV",
+   "item": "Emol TV, Mon 7 Dec 08:00 Gonzalo Müller on Poduje's exit; 08:30 Franco Parisi on the PDG after the Rabat vote (programme page https://www.emol.com/noticias/Nacional/2026/12/07/1219254/programacion-lunes-7-diciembre-emoltv.html)",
+   "need": "Video link or transcript of both interviews (not in the Thursday log; they matched T04 and the cabinet theme)."
+  },
+  {
+   "source": "CL-T05/P06/N13",
+   "item": "De esto se habla, Conversaciones sin Pauta and Hablemos en Off, week of 6 Dec",
+   "need": "Episode titles and guests; none found by search."
+  }
+ ]
+}
