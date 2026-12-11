@@ -5,12 +5,12 @@
   "start": "2026-12-06",
   "end": "2026-12-12"
  },
- "generated": "2026-12-10",
- "protocol": "v0.4",
+ "generated": "2026-12-11",
+ "protocol": "v0.5",
  "reviewStatus": "proposed",
- "partial": true,
- "coveredTo": "2026-12-10",
- "note": "Partial week (Thursday run, part 1): the sources that need transcription, from Sun 6 Dec to Wed 9 Dec, plus what the Friday 4 Dec run could not see, in items D561–D568. Levels are carried from the reviewed W12 file unchanged; no new signals or concept checks (the Friday run writes them). Most programmes were read only through written coverage: video, audio and the podcast listings could not be reached, and several fetches needed a permission nobody could give in this unattended run. See coverage and requests. No W13 reflections or notes were on the review page yet; the W12 reflections were already marked as used.",
+ "partial": false,
+ "coveredTo": "2026-12-11",
+ "note": "Complete week (Friday run, part 2): Thursday's items D561–D568 are kept and the Friday sources are added in D569–D599, read up to Fri 11 Dec. Protocol v0.5 rules of 10 Dec applied: every concept check starts 'For:' or 'Against:' and then 'New:' or 'Changed X to Y:'; topics follow a policy in play, so T01 is kept this week as the umbrella (levels carried, shared evidence and the cross-bill committee dispute) and three topics are proposed from it: T28 prisons and Gendarmería, T29 use of force and police protection, T30 public-order offences; the retención migratoria bill goes to T03. What could not be read: most programmes were again read through written coverage (no video, audio or transcripts), the El Mercurio pages, the La Tercera weekly digest, Ex-Ante, the Unholster newsletter and the Fiscalía organised-crime series; several section pages could not be fetched in this unattended run (permission not answered), so outlets were read through search-result links. Nothing from Fri 11 Dec afternoon or Sat 12 Dec is coded (next Thursday's run). No W13 comments, week notes, reflections or fetched items were on the review page; W12 was fully decided before its Saturday release, so no change was made to the W12 file.",
  "levels": {
   "T01": [
    2,
@@ -73,7 +73,7 @@
    1
   ],
   "T16": [
-   1,
+   0,
    1
   ],
   "T17": [
@@ -94,7 +94,7 @@
   ],
   "T21": [
    1,
-   2
+   1
   ],
   "T22": [
    3,
@@ -119,6 +119,18 @@
   "T27": [
    1,
    3
+  ],
+  "T28": [
+   2,
+   1
+  ],
+  "T29": [
+   1,
+   2
+  ],
+  "T30": [
+   0,
+   2
   ]
  },
  "items": [
@@ -241,6 +253,471 @@
    "context": "Tolerancia Cero (CNN Chile), interview with Carolina Tohá, read through the CNN write-up",
    "quote": "",
    "id": "D568"
+  },
+  {
+   "date": "2026-12-09",
+   "source": "Emol",
+   "type": "News article",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/09/1219436/cambio-gabinete-ministros-kast-vivienda.html",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "President Kast; Guillermo Rolando; Gonzalo Arenas; Interior Minister Claudio Alvarado",
+   "strength": 3,
+   "note": "Third cabinet change in nine months. On Fri 4 Dec Kast asked Housing Minister Iván Poduje to leave after he disputed the Budget Office's execution figures (the 4 Dec dispute is D521–D523 in W12; the removal is new). On Wed 9 Dec the government named Guillermo Rolando (civil engineer, ex-undersecretary) Housing Minister and promoted Gonzalo Arenas, Segegob undersecretary since 21 Oct, to minister and spokesperson; Alvarado keeps only Interior. Kast thanked Poduje and said disagreements are settled inside the team. Justice Minister Rabat stays. Direction: a change of people at the top of the government; no policy named.",
+   "context": "Emol, Wed 9 Dec 2026, news report on the cabinet change (read in full)",
+   "quote": "",
+   "id": "D569"
+  },
+  {
+   "date": "2026-12-09",
+   "source": "El Dínamo",
+   "type": "News analysis",
+   "url": "https://www.eldinamo.cl/politica/2026/12/09/que-gana-y-que-queda-pendiente-tras-el-tercer-cambio-de-gabinete/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Gonzalo Arenas; UDI president Guillermo Ramírez; Evópoli's Jorge Guzmán",
+   "strength": 2,
+   "note": "After the change, Arenas said the President 'no ha descartado nada' on further changes and has no fixed date; the plan to merge Interior and Segegob stays 'vigente' and waits for the Nueva Arquitectura del Estado commission (chair Bettina Horst), whose 120-day term ends in late December. UDI's Ramírez said one bi-minister post ended 'and two remain'; Evópoli's Guzmán asked for 'cirugía mayor'. The 100-day target (11 March 2027) stays on employment. Second source for the reshuffle and its aftermath.",
+   "context": "El Dínamo, 9 Dec 2026, analysis 'Qué gana y qué queda pendiente tras el tercer cambio de gabinete'",
+   "quote": "cirugía mayor",
+   "id": "D570"
+  },
+  {
+   "date": "2026-12-07",
+   "source": "Emol",
+   "type": "News article",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/07/1219301/columnistas-criticas-renuncia-ivan-poduke.html",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Carlos Peña and Juan Ignacio Brito (El Mercurio); Daniel Matamala and Gonzalo Cordero (La Tercera)",
+   "strength": 1,
+   "note": "Emol's round-up of the weekend columns on Poduje's exit (read through the round-up, not the columns). Peña (El Mercurio, Sun 6 Dec): the exit reflects the lack of a narrative in the presidency. Brito (El Mercurio): the exit marks the end of Kast's management model and calls for a reset. Matamala (La Tercera): Poduje was the Finance Minister's last internal rival. Cordero (La Tercera): by asking for his resignation Kast reasserted his authority. Weekend opinion pages: four columns, two outlets.",
+   "context": "Emol, Mon 7 Dec 2026, round-up of Sunday and Saturday columns (El Mercurio and La Tercera opinion pages)",
+   "quote": "",
+   "id": "D571"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Cadem",
+   "type": "Opinion poll",
+   "url": "https://www.eldinamo.cl/politica/2026/12/06/encuesta-cadem-chilenos-evaluan-el-2026-con-nota-30-y-kast-mantiene-un-68-de-desaprobacion/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "actor": "Cadem Plaza Pública",
+   "strength": 2,
+   "note": "Cadem, published Sun 6 Dec: 29% approve of the President (+1), 68% disapprove (unchanged); 70% say the government solves problems as they arise, 23% that it has a clear plan; 71% doubt concrete improvements by 11 March, the anniversary. Fieldwork dates not given in the write-up.",
+   "context": "Cadem Plaza Pública, 6 Dec 2026, read through El Dínamo and El Desconcierto write-ups (report not downloaded)",
+   "quote": "",
+   "id": "D572"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Criteria",
+   "type": "Opinion poll",
+   "url": "https://www.24horas.cl/actualidad/politica/aprobacion-del-presidente-kast-cae-al-22-segun-encuesta-criteria",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "actor": "Agenda Criteria",
+   "strength": 2,
+   "note": "Criteria, 6 Dec: 22% approve (−4), 70% disapprove (64 before). On the Rabat case: 61% disagree with the Chamber rejecting the accusation and 68% disagree with Kast keeping the minister (17% agree). Fieldwork dates not given in the write-up.",
+   "context": "Agenda Criteria, 6 Dec 2026, read through 24 Horas",
+   "quote": "",
+   "id": "D573"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Cadem",
+   "type": "Opinion poll",
+   "url": "https://eldesconcierto.cl/actualidad/cadem-70-cree-que-gobierno-kast-no-tiene-un-plan-claro-y-61-considera-que-la-delincuencia-ha-aumentado-n5464711",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Salience",
+   "actor": "Cadem Plaza Pública",
+   "strength": 2,
+   "note": "Same Cadem poll, crime module: 61% say crime has increased in recent months (+8 points since October), 73% that crimes are more violent, 76% worry about being a victim. Priorities: fighting drug trafficking and organised crime 40%, judicial reform 39%. Of the year's top news, 41% name economic stagnation and 10% unemployment, 33% fuel prices. Polls' crime figures are shared evidence for the security topics (reviewer, 10 Dec); counted once for the poll under this concept.",
+   "context": "Cadem Plaza Pública, 6 Dec 2026, crime module, read through El Desconcierto and El Dínamo",
+   "quote": "",
+   "id": "D574"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Cadem",
+   "type": "Opinion poll",
+   "url": "https://eldesconcierto.cl/actualidad/cadem-70-cree-que-gobierno-kast-no-tiene-un-plan-claro-y-61-considera-que-la-delincuencia-ha-aumentado-n5464711",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "National mood",
+   "actor": "Cadem Plaza Pública",
+   "strength": 1,
+   "note": "Cadem asked who is to blame for crime: 58% the government and 28% courts and judges. On the security bills, 56% say the main problem is that the executive's bills contribute little, 37% blame parliamentary delays. Direction: public opinion does not follow the government's account that the Senate is the bottleneck.",
+   "context": "Cadem Plaza Pública, 6 Dec 2026, security items, read through El Desconcierto",
+   "quote": "",
+   "id": "D575"
+  },
+  {
+   "date": "2026-12-09",
+   "source": "Emol",
+   "type": "News article",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/09/1219458/nanco-maximiliano-rosas-argentina.html",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Fiscalía; Argentine police; brothers Camilo and Johnny Ñanco Pérez",
+   "strength": 2,
+   "note": "Follow-up on the Bellavista case counted as a focusing event in W12. Law student Maximiliano Rosas was approached in Bellavista by a group and his body was later found in La Pintana; the Ñanco Pérez brothers fled through La Araucanía, crossed irregularly into Argentina near Icalma and were detained on Tue 8 Dec in Choele Choel (Río Negro) with a third man. the transfer to Chile was set for Thu 10 Dec (Meganoticias, Radio Agricultura headlines; not on the Emol page; completion not confirmed). CNN Chile describes the case as robbery with homicide. This settles the W12 open question: a robbery-homicide, not shown to be organised crime.",
+   "context": "Emol, Wed 9 Dec 2026, report on the detention in Argentina (read in full); transfer date from Meganoticias and Radio Agricultura headlines, charge from CNN Chile (read)",
+   "quote": "",
+   "id": "D576"
+  },
+  {
+   "date": "2026-12-09",
+   "source": "24 Horas",
+   "type": "News article",
+   "url": "https://www.24horas.cl/actualidad/politica/ministro-arrau-acusa-a-la-oposicion-de-frenar-agenda-de-seguridad-voluntad-dano-gobierno",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Security Minister Martín Arrau",
+   "strength": 1,
+   "note": "Arrau said 2026 homicides will probably end below 1,000. It is the minister's projection, not an independent figure; the Fiscalía organised-crime series the reviewer asked to follow was not found this week. Same article as the three coalition items on the stalled bills.",
+   "context": "24 Horas, Wed 9 Dec 2026, interview report (read in full)",
+   "quote": "",
+   "id": "D577"
+  },
+  {
+   "date": "2026-12-10",
+   "source": "CNN Chile",
+   "type": "News article",
+   "url": "https://www.cnnchile.com/pais/al-ministro-se-le-olvida-que-en-los-80-en-chile-se-secuestraba-elizalde-cuestiona-dichos-de-arrau-sobre-seguridad/",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Security Minister Arrau; Álvaro Elizalde (PS); Sen. Vodanovic; Carolina Tohá",
+   "strength": 1,
+   "note": "Arrau said 'nos queda un largo camino' to recover the quieter Chile of the 1980s and 1990s; Elizalde (PS), Sen. Vodanovic and others criticised the remark, and Tohá denied Arrau's claim about megaphones used at the border. Government–opposition exchange over the security agenda, one source; no vote or bill.",
+   "context": "CNN Chile, Thu 10 Dec 2026, news report (read in full)",
+   "quote": "",
+   "id": "D578"
+  },
+  {
+   "date": "2026-12-09",
+   "source": "24 Horas",
+   "type": "News article",
+   "url": "https://www.24horas.cl/actualidad/politica/ministro-arrau-acusa-a-la-oposicion-de-frenar-agenda-de-seguridad-voluntad-dano-gobierno",
+   "topic": "T03",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Security Minister Arrau; Sen. Mirosevic",
+   "strength": 1,
+   "note": "Arrau accused the opposition of stalling the security and migration agenda ('falta de voluntad') and named seven bills under discusión inmediata still pending, among them retención migratoria (extends the current five-day limit on detention before expulsion). Direction: against the timetable; the bill is held in committee.",
+   "context": "24 Horas, Wed 9 Dec 2026, interview report (read in full)",
+   "quote": "",
+   "id": "D579"
+  },
+  {
+   "date": "2026-12-09",
+   "source": "24 Horas",
+   "type": "News article",
+   "url": "https://www.24horas.cl/actualidad/politica/ministro-arrau-acusa-a-la-oposicion-de-frenar-agenda-de-seguridad-voluntad-dano-gobierno",
+   "topic": "T29",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Security Minister Arrau",
+   "strength": 1,
+   "note": "Same article: the bill extending privileged self-defence to off-duty police and military (17 weeks waiting, discusión inmediata) is listed among those not moving. Direction: against the timetable.",
+   "context": "24 Horas, Wed 9 Dec 2026, interview report (read in full)",
+   "quote": "",
+   "id": "D580"
+  },
+  {
+   "date": "2026-12-09",
+   "source": "24 Horas",
+   "type": "News article",
+   "url": "https://www.24horas.cl/actualidad/politica/ministro-arrau-acusa-a-la-oposicion-de-frenar-agenda-de-seguridad-voluntad-dano-gobierno",
+   "topic": "T30",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Security Minister Arrau",
+   "strength": 1,
+   "note": "Same article: the Antiencapuchados bill (23 weeks waiting) and the Antibarricadas bill are among the seven with discusión inmediata that Arrau says the Senate Constitution Committee has not moved. Direction: against the timetable.",
+   "context": "24 Horas, Wed 9 Dec 2026, interview report (read in full)",
+   "quote": "",
+   "id": "D581"
+  },
+  {
+   "date": "2026-12-08",
+   "source": "Emol",
+   "type": "News article",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/08/1219406/operacion-alcatraz-formalizacion.html",
+   "topic": "T28",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Fiscalía Occidente; PDI; Gendarmería",
+   "strength": 2,
+   "note": "Follow-up on Operación Alcatraz (3 Dec). Fifty people are detained, 33 of them Gendarmería officers (29 active, 4 dismissed during the investigation); the formalisation hearing was set for Wed 9 Dec at 09:00. Charges under investigation: criminal association, drug trafficking, aggravated bribery, bringing communication devices into prisons, money laundering, embezzlement and 'apremios y torturas'. The result of the hearing was not found. Under the T01 split, prisons and Gendarmería is its own topic and Alcatraz is counted here, as the reviewer suggested on 4 Dec.",
+   "context": "Emol, Tue 8 Dec 2026, preview of the formalisation hearing (read in full)",
+   "quote": "",
+   "id": "D582"
+  },
+  {
+   "date": "2026-12-05",
+   "source": "Emol",
+   "type": "News article",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/05/1219140/perfil-gendarmeria-casos-corrupcion-detenidos.html",
+   "topic": "T28",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Gendarmería director Rubén Pérez; Fiscalía",
+   "strength": 2,
+   "note": "Published Sat 5 Dec, after the W12 run, so coded in W13. Evidence on how prison control works: Operación Apocalipsis (Dec 2025) led to 66 detentions including 44 officers; other cases at Alto Hospicio (13 officers among 17), Alto Bonito, Illapel and Collipulli. Gendarmería dismissed 106 officers for corruption in 2025 and 42 in 2026 (to Sep); 5,393 administrative inquiries were open in July.",
+   "context": "Emol, Sat 5 Dec 2026, profile of corruption cases in Gendarmería (read in full)",
+   "quote": "",
+   "id": "D583"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Meganoticias",
+   "type": "News article",
+   "url": "https://www.meganoticias.cl/nacional/538071-exministro-justicia-jaime-gajardo-lentitud-traspaso-gendarmeria-ministerio-de-seguridad-video-06-12-2026.html",
+   "topic": "T28",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Former Justice Minister Jaime Gajardo",
+   "strength": 1,
+   "note": "Gajardo said the transfer of Gendarmería to the Security Ministry (Law 21.810, April 2026) is slow, that the ministry 'ya debería haber asumido el control total', and that the bill creating the Servicio Nacional de Reinserción has not been filed. An opposition-side former minister on implementation.",
+   "context": "Meganoticias, Sun 6 Dec 2026, interview report (read in full)",
+   "quote": "ya debería haber asumido el control total",
+   "id": "D584"
+  },
+  {
+   "date": "2026-12-05",
+   "source": "Emol",
+   "type": "News article",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/05/1219140/perfil-gendarmeria-casos-corrupcion-detenidos.html",
+   "topic": "T28",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Security Minister Martín Arrau",
+   "strength": 2,
+   "note": "Published Sat 5 Dec (the announcement was made on 3 Dec, W12). Arrau announced a 20% budget increase for Gendarmería and a new Organic Constitutional Law, to be filed 'in the coming weeks' (about 30 legal bodies would change; Pauta, 3 Dec), framed as 'una limpieza de los funcionarios corruptos'. No bill number or filing date.",
+   "context": "Emol, Sat 5 Dec 2026, profile of corruption cases in Gendarmería (read in full)",
+   "quote": "",
+   "id": "D585"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Pauta",
+   "type": "News article",
+   "url": "https://www.pauta.cl/actualidad/2026/12/06/del-10-al-65-de-desempleo-la-meta-que-mantiene-el-gobierno-y-las-medidas-que-prepara-para-generar-empleo.html",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Labour Minister Tomás Rau",
+   "strength": 2,
+   "note": "Rau said the government keeps its goal of cutting unemployment to 6.5% and will present about ten measures 'next week' (CNN Chile: this week or the one after): apprenticeship contract to age 30, a trial contract, multifunction clauses and possibly an extension of hiring subsidies beyond 31 March 2027; severance pay is left out (CNN Chile). He said unemployment will start to fall when the economy grows and 'no lo sabemos' when. No bill was filed by Fri 11 Dec in the sources read.",
+   "context": "Pauta, Sun 6 Dec 2026, report on Rau's statements (read in full); timing from CNN Chile (read)",
+   "quote": "El desempleo va a empezar a bajar cuando la economía empiece a crecer",
+   "id": "D586"
+  },
+  {
+   "date": "2026-12-10",
+   "source": "24 Horas",
+   "type": "News article",
+   "url": "https://www.24horas.cl/actualidad/politica/pdg-quiroz-retiro-cesantia",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "PDG deputies; Finance Minister Jorge Quiroz",
+   "strength": 1,
+   "note": "The PDG proposed that people who exhausted their unemployment insurance could withdraw up to three minimum wages from their savings within three months. Quiroz ruled it out ('no hay retiros por ningún motivo') and said the government will not push it (CNN Chile reports the same, calling it a new 10% withdrawal). Direction: against, the executive rejects the idea; no bill number or vote.",
+   "context": "24 Horas, Thu 10 Dec 2026, news report (read in full)",
+   "quote": "no hay retiros por ningún motivo",
+   "id": "D587"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Cadem",
+   "type": "Opinion poll",
+   "url": "https://www.eldinamo.cl/politica/2026/12/06/encuesta-cadem-chilenos-evaluan-el-2026-con-nota-30-y-kast-mantiene-un-68-de-desaprobacion/",
+   "topic": "T06",
+   "stream": "Problem",
+   "concept": "Salience",
+   "actor": "Cadem Plaza Pública",
+   "strength": 1,
+   "note": "In Cadem's year review, 41% name economic stagnation and 10% unemployment as the top news of 2026 (fuel prices 33%, floods and tornadoes 22%). One poll; counted once under this concept.",
+   "context": "Cadem Plaza Pública, 6 Dec 2026 (read through El Dínamo)",
+   "quote": "",
+   "id": "D588"
+  },
+  {
+   "date": "2026-12-07",
+   "source": "Emol",
+   "type": "News article",
+   "url": "https://www.emol.com/noticias/Economia/2026/12/07/1219261/ipc-noviembre-2026.html",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "INE",
+   "strength": 2,
+   "note": "INE: November CPI rose 0.6% (the Central Bank survey expected 0.4%), 4.8% over twelve months, the highest since March 2025 (target 3%); gasoline +2.4% in the month and +29.3% in the year, transport +1.1%. The article notes unemployment of 10% and October's Imacec −1.7%, and that experts consider a fall in 2026 GDP.",
+   "context": "Emol, Mon 7 Dec 2026, CPI report (read in full)",
+   "quote": "",
+   "id": "D589"
+  },
+  {
+   "date": "2026-12-07",
+   "source": "Emol",
+   "type": "News analysis",
+   "url": "https://www.emol.com/noticias/Economia/2026/12/07/1219337/estanflacion-chile-ipc-noviembre-economistas.html",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Frame consensus",
+   "actor": "Felipe Morandé (UC); Valentina Apablaza (OCEC-UDP); Javier Mella (U. de los Andes); Felipe Larraín (Clapes UC)",
+   "strength": 2,
+   "note": "Four economists from four institutions read the CPI and activity data together: Morandé calls it 'quasi-stagflation', Mella says plainly it is stagflation, Apablaza finds the label more subjective (core inflation 3.4%); Larraín calls stagflation one of the hardest problems for a central bank. The article says a fall in 2026 GDP is 'practically a fact' for specialists; October's Imacec was the fourth straight fall. Three of the four lean towards a hold; Apablaza does not rule out a 25-point rise; no policy proposal other than the rate.",
+   "context": "Emol, Mon 7 Dec 2026, economists' views (read in full)",
+   "quote": "",
+   "id": "D590"
+  },
+  {
+   "date": "2026-12-07",
+   "source": "El Mostrador",
+   "type": "News analysis",
+   "url": "https://www.elmostrador.cl/el-semanal/2026/12/07/ivan-poduje-la-primera-victima-politica-del-ajuste-fiscal-del-kast-y-quiroz/",
+   "topic": "T22",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "actor": "Hermann González (Clapes UC); Antonio Walker (CPC); Labour Minister Rau",
+   "strength": 1,
+   "note": "El Semanal piece: Hermann González says fiscal policy deepened the fall (fuel pass-through, cut in public investment); the CPC's Walker criticises the 'bencinazo' and warns of a political deficit; Rau says he did not expect unemployment to reach 10%. The piece presents Poduje's exit as the first political casualty of the fiscal adjustment (the author's reading; the dispute itself is in W12).",
+   "context": "El Mostrador, El Semanal, Mon 7 Dec 2026 (read in full)",
+   "quote": "",
+   "id": "D591"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Cadem",
+   "type": "Opinion poll",
+   "url": "https://www.eldinamo.cl/politica/2026/12/06/encuesta-cadem-chilenos-evaluan-el-2026-con-nota-30-y-kast-mantiene-un-68-de-desaprobacion/",
+   "topic": "T22",
+   "stream": "Politics",
+   "concept": "National mood",
+   "actor": "Cadem Plaza Pública",
+   "strength": 1,
+   "note": "Chileans graded 2026 with a 3.0 (3.9 for 2025) and their own and their family's situation with 3.8 (4.5). One poll, a long series.",
+   "context": "Cadem Plaza Pública, 6 Dec 2026 (read through El Dínamo)",
+   "quote": "",
+   "id": "D592"
+  },
+  {
+   "date": "2026-12-09",
+   "source": "Pauta",
+   "type": "News article",
+   "url": "https://www.pauta.cl/actualidad/2026/12/09/mas-de-2-mil-desvinculaciones-en-el-estado-anef-advierte-sobre-posible-impacto-en-servicios-publicos.html",
+   "topic": "T27",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "ANEF (Carlos Insunza); Andime",
+   "strength": 2,
+   "note": "ANEF counts more than 2,000 dismissals in the central administration as contratas are renewed for 2027 (1,550 on 4 Dec), which it calls the largest in 15 years: Injuv 75% of staff, Indap 80, Mujer 36; Andime says 145 Education Ministry workers were not renewed. ANEF asks the government to reconsider; no government answer and no mobilisation date in the report. ANEF's own count, not independently verified.",
+   "context": "Pauta, Wed 9 Dec 2026, report (read in full)",
+   "quote": "Exigimos al gobierno que detenga el desmantelamiento de las áreas de Estado",
+   "id": "D593"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Pauta",
+   "type": "News article",
+   "url": "https://www.pauta.cl/actualidad/2026/12/06/ipc-de-noviembre-define-este-lunes-si-el-reajuste-del-sector-publico-supera-el-46.html",
+   "topic": "T27",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Finance Ministry; Mesa del Sector Público",
+   "strength": 1,
+   "note": "Pauta explains the pay bill's clause: if twelve-month CPI to November exceeds 4.6% the excess is added to the 1 Sep 2027 step (formula not given). November CPI came in at 4.8% (D589), so the clause applies by about 0.2 points. The bill (boletín 18940) also carries bonuses of $180,000 or $90,000; the Chamber's Finance Committee votes the remaining provisions on Mon 14 Dec.",
+   "context": "Pauta, Sun 6 Dec 2026, explainer (read in full)",
+   "quote": "",
+   "id": "D594"
+  },
+  {
+   "date": "2026-12-07",
+   "source": "The Clinic",
+   "type": "News article",
+   "url": "https://www.theclinic.cl/2026/12/07/esta-semana-el-pleno-del-tc-revisara-los-tres-requerimientos-al-proyecto-de-ley-de-presupuestos-2027/",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Constitutional Court; Republicanos, PNL, PC and PDG deputies; the executive",
+   "strength": 2,
+   "note": "The Constitutional Court's plenary reviews three requerimientos on the 2027 Budget: Wed 9 Dec the bill's constitutionality, Thu 10 Dec admissibility. They are the regional 'fondos espejo' glosa (37 deputies, 27 Nov), the INDH allocation of $16,971 million (55 deputies of PNL, Republicanos, UDI, RN and Evópoli, 30 Nov) and the executive's challenge to about 20 (25 in other reports) glosas, among them the Subsidio Unificado al Empleo expansion, a pension-supervisor audit and a tax on online betting houses (1 Dec). The ruling date is not given; the result of the hearings was not found.",
+   "context": "The Clinic, Mon 7 Dec 2026, preview (read in full)",
+   "quote": "",
+   "id": "D595"
+  },
+  {
+   "date": "2026-12-08",
+   "source": "Emol",
+   "type": "News article",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/08/1219381/temas-extensa-reunion-kast-kaiser.html",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "President Kast; Johannes Kaiser (PNL)",
+   "strength": 1,
+   "note": "Kast and PNL leader Kaiser met for about two hours at La Moneda on Mon 7 Dec: employment and security, prison policy and migration, the INDH funding dispute (Kaiser said the Constitutional Court will decide) and Poduje's exit. No formal agreements; Kaiser ruled out the PNL joining the cabinet ('Absolutamente descartado') and said there were no signals on pardons.",
+   "context": "Emol, Tue 8 Dec 2026, report on the meeting (read in full)",
+   "quote": "",
+   "id": "D596"
+  },
+  {
+   "date": "2026-12-08",
+   "source": "Emol",
+   "type": "News article",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/08/1219381/temas-extensa-reunion-kast-kaiser.html",
+   "topic": "T25",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Johannes Kaiser (PNL); Health Minister May Chomali",
+   "strength": 1,
+   "note": "In the same meeting Kaiser said the Health Minister must decide on the direction of the gender-affirming programme by 31 Dec (the deadline set on 3 Dec, W12). No change of position by the Health Ministry reported this week.",
+   "context": "Emol, Tue 8 Dec 2026, report on the Kast–Kaiser meeting (read in full)",
+   "quote": "",
+   "id": "D597"
+  },
+  {
+   "date": "2026-12-11",
+   "source": "CNN Chile",
+   "type": "News article",
+   "url": "https://www.cnnchile.com/pais/empresas-y-personas-habrian-gastado-us-2-170-millones-de-forma-adicional-en-combustibles-tras-el-bencinazo-de-marzo-segun-la-ccs/",
+   "topic": "T21",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Cámara de Comercio de Santiago (CCS)",
+   "strength": 1,
+   "note": "Headline read on CNN Chile's section page: the CCS estimates that people and companies spent an extra US$2,170 million on fuel after the March price rise ('bencinazo'). Article body not opened. ENAP's weekly report for 3 Dec cut gasoline by $33.5 a litre; no report for 10 Dec was found.",
+   "context": "CNN Chile, section page, Fri 11 Dec 2026 (headline only)",
+   "quote": "",
+   "id": "D598"
+  },
+  {
+   "date": "2026-12-10",
+   "source": "CNN Chile",
+   "type": "News article",
+   "url": "https://www.cnnchile.com/pais/victimas-de-trauma-ocular-cuestionan-revocacion-de-pensiones-de-gracia-y-acusan-que-se-busca-instaurar-la-impunidad/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "actor": "Coordinadora de Víctimas de Trauma Ocular; President Kast",
+   "strength": 1,
+   "note": "Reaction to the revocation of 232 lifetime pensiones de gracia granted after the 2019 unrest (213 for severity and permanence, 19 for criminal records; W12 D556–D557). Victims' coordinator says the pensions were for a human-rights violation and the revocation 'instaura impunidad'. Kast said the 418 lifetime pensions granted to injured protesters are being reviewed case by case (the page does not say whether the 232 are part of the 418). The page gives no date; 'este jueves' is read as 10 Dec.",
+   "context": "CNN Chile, around Thu 10 Dec 2026, report (read in full; date inferred)",
+   "quote": "",
+   "id": "D599"
   }
  ],
  "frame": [
@@ -285,6 +762,42 @@
    ],
    "said": "Cadem: 70% say the government is 'resolving as it goes'; 71% doubt visible results by 11 March; 61% say crime has increased. Criteria: 74% doubt the radical change promised in 100 days.",
    "use": "Not coded today (polls are Friday-run sources); listed for the Friday salience and approval checks. No Thursday programme I could read took it up."
+  },
+  {
+   "theme": "Prices and the economy: November CPI 4.8% with unemployment at 10%",
+   "sources": [
+    "Emol (CPI, economists, 7 Dec)",
+    "El Mostrador El Semanal (7 Dec)",
+    "Cadem (6 Dec: 41% name stagnation and unemployment as the year's top news)"
+   ],
+   "said": "INE put November CPI at 0.6% in the month and 4.8% in twelve months, above expectations; economists from four institutions discussed 'stagflation' and a possible hold or 25-point rise at the Central Bank's 15 Dec meeting.",
+   "use": "Coded D589–D592 (T22) and D588 (T06 salience); public-sector pay clause in D594 (T27)."
+  },
+  {
+   "theme": "The labour package and unemployment ideas",
+   "sources": [
+    "Pauta (Rau, 6 Dec)",
+    "24 Horas and CNN Chile (PDG proposal and Quiroz's rejection, 10 Dec)"
+   ],
+   "said": "Labour Minister Rau said about ten hiring and flexibility measures would be filed in the following one to two weeks; the PDG proposed withdrawals from savings for people who exhausted unemployment insurance and the Finance Minister rejected it.",
+   "use": "Coded D586–D587 (T06 politics)."
+  },
+  {
+   "theme": "Prison corruption and a robbery-homicide that drew national coverage",
+   "sources": [
+    "Emol (Alcatraz hearing, 8 Dec)",
+    "Emol, Meganoticias, Radio Agricultura (Bellavista case, 6–10 Dec)"
+   ],
+   "said": "Operación Alcatraz moved to its formalisation hearing (9 Dec); the Ñanco Pérez brothers, suspected in the Bellavista killing, were caught in Argentina on 8 Dec, with their transfer to Chile set for 10 Dec.",
+   "use": "Coded D576 (T01 focusing event) and D582–D585 (T28)."
+  },
+  {
+   "theme": "Dismissals in the public sector alongside the pay bill",
+   "sources": [
+    "Pauta (ANEF, 9 Dec)"
+   ],
+   "said": "ANEF counts more than 2,000 non-renewals of contratas; the pay bill's remaining provisions go to the Finance Committee on Mon 14 Dec.",
+   "use": "Coded D593–D594 (T27)."
   }
  ],
  "coverage": {
@@ -334,7 +847,207 @@
   },
   "CL-E02": {
    "scanned": 0,
-   "note": "ICARE / ENADE: no event found for 6–9 Dec (ENADE 2026 was on 28 Oct)."
+   "note": "ICARE events: nothing found for 6–11 Dec."
+  },
+  "CL-N01": {
+   "scanned": 12,
+   "note": "La Tercera: no section page fetched (permission not answered). Read through search-result links: opinion pieces ('Kast entre la emergencia y la unidad', 'El gobierno como campana', 'De la autoridad presidencial') were titles only; the Matamala and Cordero columns are read through Emol's round-up (D571). Metered paywall: headlines only."
+  },
+  "CL-N02": {
+   "scanned": 0,
+   "note": "El Mercurio (paywall): headlines only through Emol's round-up of the Peña and Brito columns (D571). No full text."
+  },
+  "CL-N03": {
+   "scanned": 45,
+   "note": "Emol: the /movil/nacional section page could not be fetched (permission not answered), so I read it through search-result links dated 2026/12/05–12/09 and fetched nine articles in full (CPI, economists, cabinet change, Alcatraz, Kast–Kaiser, Bellavista, columnists, Gendarmería profile). Count is headlines seen in search results, not a section listing."
+  },
+  "CL-N04": {
+   "scanned": 22,
+   "note": "The Clinic: article pages loaded when reached through search results (TC requerimientos 7 Dec read in full; headlines on Mirosevic, the cabinet change, Alcatraz and the Ñanco case seen). The section page was not opened."
+  },
+  "CL-N05": {
+   "scanned": 6,
+   "note": "BioBioChile: section page could not be fetched (permission not answered); only search-result headlines."
+  },
+  "CL-N06": {
+   "scanned": 4,
+   "note": "Diario Financiero: section page not fetched (permission not answered); four headlines seen through search ('Lo que debes saber a esta hora de la tarde', editorial list). Partial paywall."
+  },
+  "CL-N07": {
+   "scanned": 0,
+   "note": "El País Chile: not opened; the RSS or mobile route decided on 10 Dec was not tried because no feed URL is in the log."
+  },
+  "CL-N08": {
+   "scanned": 9,
+   "note": "24 Horas: read the section page https://www.24horas.cl/actualidad/politica (nine items dated 9–10 Dec) and fetched four articles (Arrau 9 Dec, PDG–Quiroz 10 Dec, Criteria 6 Dec)."
+  },
+  "CL-N09": {
+   "scanned": 15,
+   "note": "CNN Chile: read the https://www.cnnchile.com/pais/ page (15 items, mostly without dates) and fetched five articles (PDG, pensiones de gracia, Bellavista, Arrau on the 1980s; Montes's piece had no date and was not coded)."
+  },
+  "CL-N10": {
+   "scanned": 0,
+   "note": "Teletrece (T13): not opened this run beyond search-result headlines."
+  },
+  "CL-N12": {
+   "scanned": 5,
+   "note": "Radio Pauta: five articles read through search results (employment measures 6 Dec, CPI clause 6 Dec, ANEF 9 Dec, Arrau on Gendarmería 3 Dec, TC glosas 3 Dec). No section page."
+  },
+  "CL-N14": {
+   "scanned": 0,
+   "note": "Tu Día (Canal 13): video only; nothing found for 7–11 Dec."
+  },
+  "CL-N20": {
+   "scanned": 0,
+   "note": "Mucho Gusto (Mega): video only; nothing found."
+  },
+  "CL-N22": {
+   "scanned": 6,
+   "note": "Meganoticias: six headlines through search results (cabinet change, Rolando's priorities, Ñanco expulsion, Gajardo on Gendarmería); one article read in full (Gajardo)."
+  },
+  "CL-N23": {
+   "scanned": 4,
+   "note": "El Dínamo: Cadem and the cabinet change read in full through search-result links; section page not opened."
+  },
+  "CL-N25": {
+   "scanned": 0,
+   "note": "Cooperativa: section page could not be fetched (permission not answered)."
+  },
+  "CL-N15": {
+   "scanned": 1,
+   "note": "CIPER: one letter to the editor on 8 Dec ('Poduje se va, Rabat se queda'), read in full; used as context in D569 only (a reader's letter, not CIPER reporting)."
+  },
+  "CL-N16": {
+   "scanned": 2,
+   "note": "El Desconcierto: two pages read through search results (Cadem 6 Dec, cabinet change 9 Dec headline)."
+  },
+  "CL-N17": {
+   "scanned": 0,
+   "note": "Ex-Ante: refuses automated fetches and is email-only (ledger); not read. Listed in requests."
+  },
+  "CL-N18": {
+   "scanned": 1,
+   "note": "El Mostrador: El Semanal of 7 Dec read in full (D591)."
+  },
+  "CL-N24": {
+   "scanned": 0,
+   "note": "La Nación: not opened."
+  },
+  "CL-N26": {
+   "scanned": 0,
+   "note": "Radio Universidad de Chile: not opened this run."
+  },
+  "CL-N27": {
+   "scanned": 0,
+   "note": "El Líbero: not opened."
+  },
+  "CL-N28": {
+   "scanned": 1,
+   "note": "Radio Agricultura: one headline on the Ñanco expulsion (9 Dec); article not opened."
+  },
+  "CL-N29": {
+   "scanned": 0,
+   "note": "Pulso Congreso: not opened."
+  },
+  "CL-S01": {
+   "scanned": 3,
+   "note": "Cadem Plaza Pública, 6 Dec: read through El Dínamo, El Desconcierto and Emol write-ups (approval 29/68, crime module, year grade); the full report with fieldwork dates was not downloaded (ledger: manual download)."
+  },
+  "CL-S02": {
+   "scanned": 1,
+   "note": "Criteria, 6 Dec: 24 Horas write-up only (approval 22/70, Rabat questions); no fieldwork dates."
+  },
+  "CL-S03": {
+   "scanned": 1,
+   "note": "Pulso Ciudadano: the last edition found was 29 Nov (21.4% approval, already in W12); no new edition for 6 Dec found."
+  },
+  "CL-S04": {
+   "scanned": 0,
+   "note": "Panel Ciudadano UDD: no new edition found."
+  },
+  "CL-S05": {
+   "scanned": 0,
+   "note": "Radar Electoral: not opened."
+  },
+  "CL-S06": {
+   "scanned": 0,
+   "note": "CEP: no new wave this week (last published 1 Dec)."
+  },
+  "CL-S07": {
+   "scanned": 0,
+   "note": "Black & White: no new edition found (last 4 Dec, in W12)."
+  },
+  "CL-I01": {
+   "scanned": 1,
+   "note": "Imacec: no release this week (October's was 1 Dec; November's about 4 Jan)."
+  },
+  "CL-I02": {
+   "scanned": 1,
+   "note": "IPC: November CPI (Mon 7 Dec) read through Emol (D589); the INE page was not opened. Decimals as reported by Emol."
+  },
+  "CL-I03": {
+   "scanned": 0,
+   "note": "INE unemployment: no release this week (Aug–Oct was 27 Nov; Sep–Nov expected about 30 Dec)."
+  },
+  "CL-I04": {
+   "scanned": 0,
+   "note": "Investment rate: no release this week."
+  },
+  "CL-C01": {
+   "scanned": 3,
+   "note": "Senado and Cámara: camara.cl news pages for the pay bill (3 Dec) were read; the open-data services decided on 10 Dec (senado.cl votaciones, opendata.camara.cl) were not tried because their URLs are not in the log and could not be fetched without permission. Vote tallies and committee minutes for 7–11 Dec are therefore missing."
+  },
+  "CL-E01": {
+   "scanned": 0,
+   "note": "Executive documents (gob.cl, Segpres): Segpres's weekly urgencies were not found; the 10 Dec decision (official feeds or pages) could not be tried in this run. Executive facts come from press reports."
+  },
+  "CL-E03": {
+   "scanned": 0,
+   "note": "CPC events: no CPC event found for 6–11 Dec; Walker's remarks were read through El Mostrador (D591)."
+  },
+  "CL-L01": {
+   "scanned": 0,
+   "note": "InfoLobby: CSV not downloaded (ledger: manual download)."
+  },
+  "CL-O01": {
+   "scanned": 0,
+   "note": "El Mercurio opinion pages (paywall): Peña and Brito columns of 6 Dec known only through Emol (D571)."
+  },
+  "CL-O02": {
+   "scanned": 2,
+   "note": "La Tercera opinion: Matamala and Cordero columns of the weekend read through Emol's round-up; the weekly opinion digest (email-only) was not received."
+  },
+  "CL-O03": {
+   "scanned": 1,
+   "note": "Editorials: DF's editorial list was seen; El Mercurio and La Tercera editorials of 6–11 Dec could not be fetched."
+  },
+  "CL-D01": {
+   "scanned": 0,
+   "note": "Unholster DataDriven (email-only): not received; a search returned nothing."
+  },
+  "CL-P01": {
+   "scanned": 0,
+   "note": "Lo Que Importa: no episode list opened."
+  },
+  "CL-P03": {
+   "scanned": 0,
+   "note": "Cómo te lo explico (La Tercera): not opened this week."
+  },
+  "CL-P05": {
+   "scanned": 0,
+   "note": "Al Pan Pan (El Mostrador): not opened."
+  },
+  "CL-P07": {
+   "scanned": 0,
+   "note": "The Clinic podcast Entender es todo: the RSS or mobile route decided on 10 Dec was not tried; no episode list found."
+  },
+  "CL-T04": {
+   "scanned": 0,
+   "note": "Hablemos a las 12: episode titles not found by search."
+  },
+  "CL-M01": {
+   "scanned": 0,
+   "note": "Budget debate (calendar of moments): the Constitutional Court's review of the Budget (9–10 Dec) is read in D595."
   }
  },
  "requests": [
@@ -382,6 +1095,1379 @@
    "source": "CL-T05/P06/N13",
    "item": "De esto se habla, Conversaciones sin Pauta and Hablemos en Off, week of 6 Dec",
    "need": "Episode titles and guests; none found by search."
+  },
+  {
+   "source": "CL-O02",
+   "item": "La Tercera weekly opinion digest, edition of Sun 6 Dec (email-only)",
+   "need": "Forward or paste the digest: the week's frame source, unread since W10."
+  },
+  {
+   "source": "CL-N17",
+   "item": "Ex-Ante, 8–11 Dec: the full text of the one or two stories on the cabinet change and the Senate Constitution Committee",
+   "need": "Paste only those stories (email-only; site refuses fetches)."
+  },
+  {
+   "source": "CL-N02",
+   "item": "El Mercurio, Sun 6 Dec: Carlos Peña's and Juan Ignacio Brito's columns on Poduje's exit",
+   "need": "Paste the two columns (paywall)."
+  },
+  {
+   "source": "CL-C01",
+   "item": "Senate Constitution Committee: sessions and votes of 7–11 Dec on the security bills (senado.cl votaciones and tramitación)",
+   "need": "Official open-data link or a list of the votes and session dates; I could not fetch the service in this run."
+  },
+  {
+   "source": "CL-E01",
+   "item": "Segpres urgencies filed or renewed 7–11 Dec",
+   "need": "Link to the Segpres weekly list (gob.cl); none found."
+  },
+  {
+   "source": "CL-S01",
+   "item": "Cadem Plaza Pública, 6 Dec, full report",
+   "need": "Fieldwork dates and the most-important-problems table."
+  },
+  {
+   "source": "CL-T02",
+   "item": "Tolerancia Cero, Mon 7 Dec: Montes's 'nadie manda más que Quiroz' piece (CNN Chile, undated)",
+   "need": "Confirm the programme and date; if it was a Minuto de confianza, paste it."
+  },
+  {
+   "source": "CL-N03",
+   "item": "Operación Alcatraz: result of the 9 Dec formalisation hearing (precautionary measures)",
+   "need": "A link to the court result; not found in the press read."
+  },
+  {
+   "source": "CL-N04",
+   "item": "Constitutional Court: outcome of the 9–10 Dec hearings on the three Budget requerimientos",
+   "need": "A link to the Court's note or press report; not found."
   }
- ]
+ ],
+ "completeness": [
+  {
+   "story": "Poduje's removal (4 Dec), Guillermo Rolando at Housing, Arenas as spokesperson: third cabinet change",
+   "status": "coded",
+   "items": [
+    "D561",
+    "D569",
+    "D570",
+    "D571"
+   ]
+  },
+  {
+   "story": "Kast, Mirosevic and the Senate Constitution Committee: Arrau's accusation, Araya and Longton on the stalled security bills",
+   "status": "coded",
+   "items": [
+    "D562",
+    "D563",
+    "D564",
+    "D567",
+    "D575",
+    "D578",
+    "D579",
+    "D580",
+    "D581"
+   ]
+  },
+  {
+   "story": "Bellavista case: Ñanco Pérez brothers detained in Argentina (8 Dec) and their transfer to Chile was set for 10 Dec",
+   "status": "coded",
+   "items": [
+    "D576"
+   ]
+  },
+  {
+   "story": "Operación Alcatraz: 50 detained, 33 Gendarmería officers, formalisation 9 Dec; reform announced",
+   "status": "coded",
+   "items": [
+    "D582",
+    "D583",
+    "D584",
+    "D585"
+   ]
+  },
+  {
+   "story": "November CPI 4.8% and the stagflation debate; Central Bank meeting 15 Dec",
+   "status": "coded",
+   "items": [
+    "D589",
+    "D590",
+    "D591",
+    "D592"
+   ]
+  },
+  {
+   "story": "Cadem and Criteria polls of 6 Dec (29/68 and 22/70; 61% say crime rose)",
+   "status": "coded",
+   "items": [
+    "D572",
+    "D573",
+    "D574",
+    "D575",
+    "D588"
+   ]
+  },
+  {
+   "story": "Employment: Rau's package of about ten measures; PDG savings-withdrawal proposal rejected by Quiroz",
+   "status": "coded",
+   "items": [
+    "D586",
+    "D587"
+   ]
+  },
+  {
+   "story": "Public-sector dismissals (ANEF over 2,000) and the pay bill with its inflation clause (vote 14 Dec)",
+   "status": "coded",
+   "items": [
+    "D593",
+    "D594"
+   ]
+  },
+  {
+   "story": "Constitutional Court review of three Budget 2027 requerimientos (9–10 Dec)",
+   "status": "coded",
+   "items": [
+    "D595"
+   ]
+  },
+  {
+   "story": "Pensiones de gracia: reaction of eye-trauma victims, 418 pensions under review",
+   "status": "coded",
+   "items": [
+    "D599"
+   ]
+  },
+  {
+   "story": "Kast–Kaiser meeting (7 Dec): no agreements, PNL will not join the cabinet; 31 Dec deadline on the hormonisation programme",
+   "status": "coded",
+   "items": [
+    "D596",
+    "D597"
+   ]
+  },
+  {
+   "story": "Senate changes to its rules with fines of up to 25% of the allowance for ethics breaches (CNN Chile headline)",
+   "status": "set aside: headline only, no monitored policy; revisit if a vote is scheduled"
+  },
+  {
+   "story": "Rabat kept in office after the failed accusation: Criteria shows 68% disagree",
+   "status": "coded",
+   "items": [
+    "D573"
+   ]
+  }
+ ],
+ "discovery": [
+  "Nueva Arquitectura del Estado commission (chair Bettina Horst): its 120-day term ends in late December and the government says the Interior–Segegob merger waits for it; a possible topic if a bill follows.",
+  "PDG proposal to let people who exhausted unemployment insurance withdraw up to three minimum wages (rejected by the Finance Minister on 10 Dec): coded under T06 politics; a new topic only if a bill is filed.",
+  "Revision of the remaining 418 pensiones de gracia (Kast, week of 3 Dec): coded Cross-cutting; a possible topic if the Comptroller or courts act."
+ ],
+ "conceptSignals": [
+  {
+   "id": "W13-Cross-cutting-Politics-government-approval",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "strength": 2,
+   "items": [
+    "D572",
+    "D573"
+   ],
+   "rationale": "Against: Changed 3 to 2: Why government approval: two polls published on 6 Dec put approval of the President at 29% (Cadem, +1) and 22% (Criteria, −4), with disapproval at 68% and 70%. Low approval narrows the room for unpopular moves; CEP (21%) and Pulso Ciudadano (21.4%) are carried from W12 and not counted again. Two independent pollsters; would rise to 3 with a third new poll below 30%."
+  },
+  {
+   "id": "W13-Cross-cutting-Politics-events-within-government",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "strength": 3,
+   "items": [
+    "D561",
+    "D569",
+    "D570",
+    "D571"
+   ],
+   "rationale": "Against: Changed 2 to 3: Why events within government: the President removed the Housing Minister on 4 Dec after a public dispute with the Budget Office, named a successor on 9 Dec and moved the spokesperson's post to a separate minister, while keeping the Justice Minister; Tohá (Tolerancia Cero), El Dínamo and four weekend columnists describe a government short of a political committee and counterweights. Several outlets and a cabinet decision, not a rumour; no policy is named, so it works on cohesion and on who decides, not on a topic."
+  },
+  {
+   "id": "W13-Cross-cutting-Politics-coalition-or-vote",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 1,
+   "items": [
+    "D565",
+    "D568",
+    "D596"
+   ],
+   "rationale": "Against: Changed 1 to 1: Why coalition or vote: party positioning without a vote: Araya (PPD) doubts the PPD–PS alliance after the caso Firmas, Tohá backs a merged centre-left pole, and the PNL's Kaiser met the President, ruled out joining the cabinet and reached no agreement. Three sources, none a count of votes; would rise with a vote that shows the Senate arithmetic."
+  },
+  {
+   "id": "W13-Cross-cutting-Politics-organised-forces",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "strength": 1,
+   "items": [
+    "D599"
+   ],
+   "rationale": "Against: New: Why organised forces: the victims' coordinator for eye trauma opposes the government's revocation of 232 lifetime pensions granted after the 2019 unrest and says it creates impunity; Kast says the 418 lifetime pensions are under case-by-case review. One organised group, one outlet; a court or Comptroller step would raise it."
+  },
+  {
+   "id": "W13-T01-Problem-salience",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Salience",
+   "strength": 2,
+   "items": [
+    "D574"
+   ],
+   "rationale": "For: Changed 2 to 2: Why salience: Cadem (6 Dec) finds 61% say crime increased (+8 points since October), 73% that it is more violent and 76% worry about being a victim; drug trafficking and organised crime (40%) lead the priorities. One poll, counted once; coverage of the Senate dispute, the Bellavista case and the prison scandal adds to it, and CEP's 55% (W12) is carried. Would fall to 1 if the next polls show crime losing ground to employment."
+  },
+  {
+   "id": "W13-T01-Problem-focusing-event",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "strength": 2,
+   "items": [
+    "D576"
+   ],
+   "rationale": "For: Changed 3 to 2: Why focusing event: the Bellavista killing (a law student approached in Bellavista, found dead in La Pintana) had a national follow-up this week: the suspects fled into Argentina, were detained on 8 Dec, with their transfer to Chile set for 10 Dec, and the charge is robbery with homicide. Four outlets covered it (Emol, Meganoticias, Radio Agricultura, CNN Chile); it is an unexpected violent death that drew deep feeling, but it is a violent robbery, not organised crime or the use of force. The W12 events (Lampa killing, 1 Dec; Alcatraz, moved to T28) are a week old."
+  },
+  {
+   "id": "W13-T01-Problem-indicator-change",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "strength": 1,
+   "items": [
+    "D567",
+    "D577"
+   ],
+   "rationale": "Against: Changed 1 to 1: Why indicator change: the figures cited point to improvement: Longton (RN) says homicides are down 17%, violent robberies 19% and kidnappings 24%, and Arrau says 2026 homicides will probably end below 1,000; both are officials' claims, not checked against Fiscalía or Carabineros data, and the Fiscalía organised-crime series (W12) was not found this week. One senator and one minister."
+  },
+  {
+   "id": "W13-T01-Politics-agenda-tool-used-urgency",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "Agenda tool used (urgency)",
+   "strength": 2,
+   "items": [
+    "D563"
+   ],
+   "rationale": "For: Changed 3 to 2: Why agenda tool used (urgency): the urgencies Segpres put on nine bills on 2 Dec (seven with discusión inmediata) stay in force and Longton (Mesa Central, 6 Dec) cites them as the executive's tool; no new urgency was found this week (the Segpres list could not be read). One source this week; the 25 Dec target is the next test."
+  },
+  {
+   "id": "W13-T01-Politics-coalition-or-vote",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 2,
+   "items": [
+    "D562",
+    "D564",
+    "D578"
+   ],
+   "rationale": "Against: Changed 1 to 2: Why coalition or vote: the committee that holds the bills is not moving them on the executive's timetable: Araya (PPD, replaced by Mirosevic on 21 Oct) says the agenda is stuck and 'el presidente tiene razón', Longton says the government lacks a majority there, Tohá calls the replacement 'brutal', and the exchange with Arrau (9–10 Dec) continues; Mirosevic says the committee meets three times a week and has dispatched four bills. Several first-hand legislators from both sides, so stronger than W12's 1 although it works against the move; the bills are now coded by policy under T03, T29 and T30."
+  },
+  {
+   "id": "W13-T01-Politics-national-mood",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "National mood",
+   "strength": 1,
+   "items": [
+    "D575"
+   ],
+   "rationale": "Against: New: Why national mood: Cadem finds 56% say the executive's security bills contribute little and 37% blame parliamentary delays, and 58% hold the government responsible for crime: the public does not back the account that the Senate is the bottleneck. One poll; it narrows the political cost of blaming Congress."
+  },
+  {
+   "id": "W13-T03-Politics-coalition-or-vote",
+   "topic": "T03",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 1,
+   "items": [
+    "D579"
+   ],
+   "rationale": "Against: New: Why coalition or vote: Arrau named the retención migratoria bill (extending the five-day limit on detention before expulsion, discusión inmediata) among the seven the Senate Constitution Committee has not moved. One source and a minister's account; the W12 urgency check (2) is carried."
+  },
+  {
+   "id": "W13-T04-Politics-coalition-or-vote",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 1,
+   "items": [
+    "D566"
+   ],
+   "rationale": "For: Changed 1 to 1: Why coalition or vote: Parisi (PDG) proposed chemical castration, lifelong monitoring and a public registry for sex offenders after the Rabat accusation failed; no bill or text. A party leader's proposal from one programme; would rise with a bill filed."
+  },
+  {
+   "id": "W13-T06-Problem-salience",
+   "topic": "T06",
+   "stream": "Problem",
+   "concept": "Salience",
+   "strength": 1,
+   "items": [
+    "D588"
+   ],
+   "rationale": "For: Changed 2 to 1: Why salience: in Cadem's year review 41% name economic stagnation and 10% unemployment as the top news of 2026. One poll, one new data point; CEP's rise from 18% to 35% (W12) is carried and not counted again."
+  },
+  {
+   "id": "W13-T06-Politics-government-intention",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 2,
+   "items": [
+    "D586"
+   ],
+   "rationale": "For: Changed 2 to 2: Why government intention: the Labour Minister says about ten hiring and flexibility measures will be filed 'next week' (Pauta) or this week or the one after (CNN Chile) (apprenticeship contract to 30, trial contract, multifunction clauses, possible extension of subsidies beyond 31 March 2027) and keeps the 6.5% goal; no bill was filed by 11 Dec in the sources read. Executive statements outweigh congressional signals, but no filing yet."
+  },
+  {
+   "id": "W13-T06-Politics-coalition-or-vote",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 1,
+   "items": [
+    "D587"
+   ],
+   "rationale": "Against: Changed 2 to 1: Why coalition or vote: the PDG's proposal to let people who exhausted unemployment insurance draw up to three minimum wages from savings was rejected by the Finance Minister on 10 Dec ('no hay retiros por ningún motivo'). Against that one idea; the W12 Labour Committee vote (3–0 on the hourly-contract bill) is carried."
+  },
+  {
+   "id": "W13-T22-Problem-indicator-change",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "strength": 2,
+   "items": [
+    "D589"
+   ],
+   "rationale": "For: Changed 3 to 2: Why indicator change: November CPI was 0.6% in the month against 0.4% expected and 4.8% in twelve months, the highest since March 2025, with gasoline +29.3% in the year; it adds inflation to the activity indicators of W12 (Imacec −1.7%, 1 Dec; OECD −0.6%) that are carried. One INE release this week; the next are the Imacec (about 4 Jan) and December CPI (about 8 Jan)."
+  },
+  {
+   "id": "W13-T22-Problem-frame-consensus",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Frame consensus",
+   "strength": 2,
+   "items": [
+    "D590"
+   ],
+   "rationale": "For: Changed 2 to 2: Why frame consensus: four economists from four institutions (UC, UDP, Los Andes, Clapes UC) describe activity as weak and inflation above target and a fall in 2026 GDP as nearly certain; they disagree on whether to call it stagflation and on the rate, so consensus is on the diagnosis of the two problems, not the label. One outlet's panel."
+  },
+  {
+   "id": "W13-T22-Politics-national-mood",
+   "topic": "T22",
+   "stream": "Politics",
+   "concept": "National mood",
+   "strength": 1,
+   "items": [
+    "D592"
+   ],
+   "rationale": "For: Changed 2 to 1: Why national mood: Cadem's year grade is 3.0 (3.9 in 2025) and the personal situation 3.8 (4.5). One poll with a long series; CEP's 62% bad economy (W12) is carried."
+  },
+  {
+   "id": "W13-T22-Politics-organised-forces",
+   "topic": "T22",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "strength": 1,
+   "items": [
+    "D591"
+   ],
+   "rationale": "For: Changed 2 to 1: Why organised forces: the CPC's Walker criticises the fuel price rise and warns of a political deficit; Hermann González (Clapes UC) says fiscal policy deepened the fall. One piece, one economist and one business leader; the CPC call for faster reforms (W12) is carried."
+  },
+  {
+   "id": "W13-T27-Problem-feedback",
+   "topic": "T27",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "strength": 2,
+   "items": [
+    "D593"
+   ],
+   "rationale": "For: Changed 2 to 2: Why feedback: ANEF counts more than 2,000 contrata non-renewals (1,550 on 4 Dec), which it calls the largest in 15 years, with Injuv at 75% of staff and Education at 145; the Finance Ministry's official count and a government answer were not found. One organised source's count, not independently verified; feedback alone does not make the stream 2."
+  },
+  {
+   "id": "W13-T27-Politics-government-intention",
+   "topic": "T27",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 1,
+   "items": [
+    "D594"
+   ],
+   "rationale": "For: Changed 2 to 1: Why government intention: the pay bill's clause adds the excess of twelve-month CPI over 4.6% to the September 2027 step; November's 4.8% puts it about 0.2 points over (formula not stated in the source read). A mechanical clause, one source; the urgency (3) and the unanimous committee vote (2) of W12 are carried."
+  },
+  {
+   "id": "W13-T08-Politics-coalition-or-vote",
+   "topic": "T08",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 2,
+   "items": [
+    "D595"
+   ],
+   "rationale": "For: Changed 1 to 2: Why coalition or vote: the Constitutional Court's plenary was scheduled to review three requerimientos on 9–10 Dec: 37 deputies of Republicanos, PNL, Partido Cristiano and PDG against the regional fondos espejo glosa, 55 deputies against the INDH allocation and the executive against about 20 glosas. It is a formal step that keeps the Budget dispute on the agenda although the Budget was dispatched on 25 Nov; the direction for the topic (a challenge to Congress's changes) is ambiguous and the result is unknown. One source plus Kaiser's remark on the INDH."
+  },
+  {
+   "id": "W13-T21-Problem-feedback",
+   "topic": "T21",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "strength": 1,
+   "items": [
+    "D598"
+   ],
+   "rationale": "For: New: Why feedback: the CCS estimates US$2,170 million of extra fuel spending since the March price rise. Headline only on a section page; the body was not read."
+  },
+  {
+   "id": "W13-T25-Politics-coalition-or-vote",
+   "topic": "T25",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 1,
+   "items": [
+    "D597"
+   ],
+   "rationale": "For: Changed 1 to 1: Why coalition or vote: Kaiser (PNL) repeated that the Health Minister must decide on the gender-affirming programme by 31 Dec; no response from the Ministry found. One source; the W12 PNL deadline is carried."
+  },
+  {
+   "id": "W13-T28-Problem-focusing-event",
+   "topic": "T28",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "strength": 2,
+   "items": [
+    "D582"
+   ],
+   "rationale": "For: New: Why focusing event: Operación Alcatraz (3 Dec): 50 detained, 33 of them Gendarmería officers (29 active), with formalisation on 9 Dec for criminal association, drug trafficking, bribery, money laundering and 'apremios y torturas'. Reported by Emol, CIPER, 24 Horas, Meganoticias, The Clinic and Pauta; the reviewer judged on 4 Dec that it is not a focusing event for T01 and may belong to prisons. Unexpected and widely covered; the hearing result is unknown."
+  },
+  {
+   "id": "W13-T28-Problem-feedback",
+   "topic": "T28",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "strength": 2,
+   "items": [
+    "D583",
+    "D584"
+   ],
+   "rationale": "For: New: Why feedback: two independent accounts of how prison control works: Emol's profile counts earlier ring cases (Apocalipsis, Dec 2025: 66 detained; Alto Hospicio) and 106 officers dismissed in 2025 and 42 in 2026, and Gajardo (former Justice Minister) says the transfer of Gendarmería to Security under Law 21.810 is slow and the Reinserción bill is not filed. Evidence of recurrence and of implementation delay; official figures are Gendarmería's own."
+  },
+  {
+   "id": "W13-T28-Politics-government-intention",
+   "topic": "T28",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 2,
+   "items": [
+    "D585"
+   ],
+   "rationale": "For: New: Why government intention: Announced on 3 Dec (W12 D474 held it under T01) and re-coded here after the split: Arrau announced a 20% budget increase for Gendarmería and an organic constitutional law to be filed 'in the coming weeks' (about 30 legal bodies). An executive announcement without a bill number or date; would rise to 3 with the bill filed or an urgency."
+  },
+  {
+   "id": "W13-T29-Politics-coalition-or-vote",
+   "topic": "T29",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 1,
+   "items": [
+    "D580"
+   ],
+   "rationale": "Against: New: Why coalition or vote: the bill extending privileged self-defence to off-duty police and military (17 weeks waiting, discusión inmediata) is listed by Arrau among those not moving. One source; the W12 urgency check (3, filed under T01) covers this bill and is carried here."
+  },
+  {
+   "id": "W13-T30-Politics-coalition-or-vote",
+   "topic": "T30",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 1,
+   "items": [
+    "D581"
+   ],
+   "rationale": "Against: New: Why coalition or vote: the Antiencapuchados (23 weeks waiting) and Antibarricadas bills are listed by Arrau among the seven with discusión inmediata that the committee has not moved. One source; the W12 urgency check (3, filed under T01) is carried here."
+  }
+ ],
+ "signals": [
+  {
+   "topic": "T01",
+   "stream": "Problem",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Salience",
+    "Focusing event",
+    "Indicator change"
+   ],
+   "items": [
+    "D574",
+    "D576",
+    "D567",
+    "D577"
+   ],
+   "rationale": "Unchanged 2: The problem stream rests this week on salience (Cadem, 61% say crime rose) and the Bellavista follow-up; the prison scandal now counts under T28. Carried from W12: the Lampa killing (1 Dec) and CEP's 55%. Homicide figures cited by officials point down, which pulls against. Held at 2 as the umbrella; the reviewer asked on 4 Dec to name the framing: this week it is violent crime and organised crime (Cadem priorities), the use-of-force framing did not appear in any source read. History (W9–W12): 3, 2, 2, 2."
+  },
+  {
+   "topic": "T01",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Agenda tool used (urgency)",
+    "Coalition or vote",
+    "National mood"
+   ],
+   "items": [
+    "D563",
+    "D562",
+    "D564",
+    "D578",
+    "D575"
+   ],
+   "rationale": "Unchanged 2: The executive's urgencies (For, 2) are met by a committee that is not moving the bills (Against, 2) and a poll that does not back the government's blame of the Senate (Against, 1); Arrau and Mirosevic are still exchanging accusations. Held at 2 as the umbrella; the bill-by-bill evidence is under T03, T29 and T30. The 25 Dec target is two weeks away with no committee vote found. History (W9–W12): 1, 1, 0, 2."
+  },
+  {
+   "topic": "T03",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Coalition or vote"
+   ],
+   "items": [
+    "D579"
+   ],
+   "rationale": "Unchanged 2: Retención migratoria remains under discusión inmediata and in committee (Arrau, 9 Dec). Held at 2 on the W12 urgency check (2) with one Against check at 1. History (W9–W12): 1, 1, 2, 2."
+  },
+  {
+   "topic": "T04",
+   "stream": "Problem",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W11). W12 review: change at 2.  History (W9–W12): 3, 3, 3, 2."
+  },
+  {
+   "topic": "T04",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 1,
+   "concepts": [
+    "Coalition or vote"
+   ],
+   "items": [
+    "D566"
+   ],
+   "rationale": "Unchanged 1: One new item (D566) holds it at 1. W12 review: approve at 1.  History (W9–W12): 2, 2, 1, 1."
+  },
+  {
+   "topic": "T06",
+   "stream": "Problem",
+   "prev": 3,
+   "proposed": 3,
+   "concepts": [
+    "Salience"
+   ],
+   "items": [
+    "D588"
+   ],
+   "rationale": "Unchanged 3: Held at 3 on carried W12 evidence (INE 10.0% on 27 Nov, indicator 3; self-immolation outside La Moneda 30 Nov, focusing event 2), with one new salience point (Cadem 41%). The stream has had no new indicator or event this week; if INE's Sep–Nov figure (about 30 Dec) does not move it or no new event follows, it should drop to 2 in W14. History (W9–W12): 2, 2, 2, 3."
+  },
+  {
+   "topic": "T06",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Government intention",
+    "Coalition or vote"
+   ],
+   "items": [
+    "D586",
+    "D587"
+   ],
+   "rationale": "Unchanged 2: Government intention (the ten-measure package, not yet filed) at 2 against one rejected idea (PDG withdrawals) at 1. Held at 2; it rises to 3 when the package is filed with an urgency. History (W9–W12): 2, 1, 2, 2."
+  },
+  {
+   "topic": "T07",
+   "stream": "Problem",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W11). W12 review: approve at 2.  History (W9–W12): 2, 2, 2, 2."
+  },
+  {
+   "topic": "T07",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W12). W12 review: approve at 2.  History (W9–W12): 3, 3, 3, 2."
+  },
+  {
+   "topic": "T08",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Coalition or vote"
+   ],
+   "items": [
+    "D595"
+   ],
+   "rationale": "Unchanged 2: The Constitutional Court review keeps a formal step open on a closed topic. Held at 2 (W12 reviewer-approved level); the window stays closed because the decision was taken on 25 Nov. History (W9–W12): 2, 3, 1, 2."
+  },
+  {
+   "topic": "T09",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W11). W12 review: approve at 2.  History (W9–W12): 3, 2, 2, 2."
+  },
+  {
+   "topic": "T14",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W12). W12 review: approve at 2.  History (W9–W12): 2, 3, 2, 2."
+  },
+  {
+   "topic": "T16",
+   "stream": "Problem",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Changed 1→0: Dropped 1→0 under the carry rule: the last problem item was in W10 (three weeks without). History (W9–W12): 1, 1, 1, 1."
+  },
+  {
+   "topic": "T17",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W12). W12 review: approve at 2.  History (W9–W12): 2, 2, 2, 2."
+  },
+  {
+   "topic": "T18",
+   "stream": "Problem",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W12). W12 review: approve at 2.  History (W9–W12): 1, 1, 2, 2."
+  },
+  {
+   "topic": "T19",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W11). W12 review: approve at 2.  History (W9–W12): 1, 1, 2, 2."
+  },
+  {
+   "topic": "T21",
+   "stream": "Problem",
+   "prev": 1,
+   "proposed": 1,
+   "concepts": [
+    "Feedback"
+   ],
+   "items": [
+    "D598"
+   ],
+   "rationale": "Unchanged 1: One new item (D598, headline only) holds it at 1.  History (W9–W12): 3, 3, 1, 1."
+  },
+  {
+   "topic": "T21",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 1,
+   "concepts": [],
+   "items": [],
+   "rationale": "Changed 2→1: Dropped 2→1 under the carry rule: the last politics item was in W10 (three weeks without). The fuel price cap of Ley 21.857 stands until 7 Apr 2027. History (W9–W12): 3, 3, 2, 2."
+  },
+  {
+   "topic": "T22",
+   "stream": "Problem",
+   "prev": 3,
+   "proposed": 3,
+   "concepts": [
+    "Indicator change",
+    "Frame consensus"
+   ],
+   "items": [
+    "D589",
+    "D590"
+   ],
+   "rationale": "Unchanged 3: CPI at 4.8% joins the activity data (Imacec −1.7%) and the stagflation diagnosis from four economists. Held at 3; the Central Bank's 15 Dec meeting and the IPoM are the next events. History (W9–W12): –, 3, 3, 3."
+  },
+  {
+   "topic": "T22",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 1,
+   "concepts": [
+    "National mood",
+    "Organised forces"
+   ],
+   "items": [
+    "D592",
+    "D591"
+   ],
+   "rationale": "Unchanged 1: Mood (Cadem 3.0) and the CPC and Clapes criticism are mild; there is no government growth measure. Held at 1 (mood and business criticism without a government step stay at 1). History (W9–W12): –, 1, 1, 1."
+  },
+  {
+   "topic": "T24",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W12). W12 review: approve at 2.  History (W9–W12): –, 2, 2, 2."
+  },
+  {
+   "topic": "T25",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Coalition or vote"
+   ],
+   "items": [
+    "D597"
+   ],
+   "rationale": "Unchanged 2: One deadline reminder from the PNL (For, 1); held at 2 on W12 evidence. History (W9–W12): –, 2, 2, 2."
+  },
+  {
+   "topic": "T26",
+   "stream": "Problem",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W11). W12 review: approve at 2.  History (W9–W12): –, –, 2, 2."
+  },
+  {
+   "topic": "T27",
+   "stream": "Problem",
+   "prev": 1,
+   "proposed": 1,
+   "concepts": [
+    "Feedback"
+   ],
+   "items": [
+    "D593"
+   ],
+   "rationale": "Unchanged 1: ANEF's count of non-renewals (>2,000) is feedback only; held at 1. History (W9–W12): –, –, –, 1."
+  },
+  {
+   "topic": "T27",
+   "stream": "Politics",
+   "prev": 3,
+   "proposed": 3,
+   "concepts": [
+    "Government intention"
+   ],
+   "items": [
+    "D594"
+   ],
+   "rationale": "Unchanged 3: The pay bill is under discusión inmediata, was approved unanimously in committee on 2–3 Dec and has its remaining provisions on 14 Dec; the CPI clause adds about 0.2 points. Held at 3. History (W9–W12): –, –, –, 3."
+  },
+  {
+   "topic": "T28",
+   "stream": "Problem",
+   "prev": null,
+   "proposed": 2,
+   "concepts": [
+    "Focusing event",
+    "Feedback"
+   ],
+   "items": [
+    "D582",
+    "D583",
+    "D584"
+   ],
+   "rationale": "New: New: prisons and Gendarmería split from T01. A focusing event (Alcatraz, 2) and feedback on recurrent corruption cases and the slow transfer to Security (2): two checks from different sources make a signal (2)."
+  },
+  {
+   "topic": "T28",
+   "stream": "Politics",
+   "prev": null,
+   "proposed": 1,
+   "concepts": [
+    "Government intention"
+   ],
+   "items": [
+    "D585"
+   ],
+   "rationale": "New: New: one executive announcement (20% budget increase, organic law 'in the coming weeks') with no bill filed: weak signal (1). A window would need politics at 2: a bill or urgency."
+  },
+  {
+   "topic": "T29",
+   "stream": "Problem",
+   "prev": null,
+   "proposed": 1,
+   "concepts": [],
+   "items": [],
+   "rationale": "New: New: use of force and police protection split from T01. Carried from W12: the Carabinero killed in Lampa (D471, T01 focusing event); no new item this week, so the level is the carry from that evidence and the reviewer should confirm it."
+  },
+  {
+   "topic": "T29",
+   "stream": "Politics",
+   "prev": null,
+   "proposed": 2,
+   "concepts": [
+    "Coalition or vote"
+   ],
+   "items": [
+    "D580"
+   ],
+   "rationale": "New: New: the privileged self-defence and police-protection bills carry discusión inmediata (W12 urgency check, 3 under T01) but the committee has not moved them (Against, 1). Held at 2."
+  },
+  {
+   "topic": "T30",
+   "stream": "Politics",
+   "prev": null,
+   "proposed": 2,
+   "concepts": [
+    "Coalition or vote"
+   ],
+   "items": [
+    "D581"
+   ],
+   "rationale": "New: New: Antiencapuchados and Antibarricadas carry discusión inmediata (W12 urgency check, 3 under T01); not moved by the committee (Against, 1). Held at 2; no problem-stream evidence this week (0)."
+  },
+  {
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "prev": null,
+   "proposed": null,
+   "concepts": [
+    "Government approval",
+    "Events within government",
+    "Coalition or vote",
+    "Organised forces"
+   ],
+   "items": [
+    "D561",
+    "D565",
+    "D568",
+    "D569",
+    "D570",
+    "D571",
+    "D572",
+    "D573",
+    "D596",
+    "D599"
+   ],
+   "rationale": "Context, not a topic level: approval is below 30% in two new polls (Against), the third cabinet change in nine months and the removal of Poduje after his dispute with the Budget Office (Against, 3), opposition and PNL positioning without a vote, and the pension-revocation reaction. These constrain the politics stream of every topic: the Senate arithmetic and approval lower politics by one where noted."
+  }
+ ],
+ "newTopics": [
+  {
+   "id": "T28",
+   "name": "Prisons and Gendarmería: corruption control and the Gendarmería organic law",
+   "short": "Prisons and Gendarmería",
+   "ministry": "Seguridad Pública / Justicia",
+   "cap": "12 Law, Crime and Family Issues",
+   "status": "watch",
+   "statusLabel": "Watch: problem stream (Operación Alcatraz); organic law announced",
+   "type": "—",
+   "coupling": "—",
+   "opened": null,
+   "timing": "Organic law for Gendarmería to be filed 'in the coming weeks' (no date); Law 21.810 transfer to the Security Ministry ongoing; no dated step known",
+   "openWeek": null,
+   "closeWeek": null,
+   "problem": "Operación Alcatraz (3 Dec): 50 detained, 33 Gendarmería officers, a ring at Colina 2 that allegedly moved more than $3,900 million since 2023; torture allegations; earlier rings (Apocalipsis, Dec 2025); 106 officers dismissed in 2025 and 42 in 2026.",
+   "politics": "Arrau announced a 20% budget increase for Gendarmería and an organic constitutional law (about 30 legal bodies) 'in the coming weeks'; Gajardo says the transfer to Security is slow and the Reinserción bill is not filed.",
+   "frames": "Cleaning out corrupt officers (government) vs. slow institutional reform and a transfer left unfinished (opposition-side former minister).",
+   "brokers": [],
+   "entrepreneurs": [
+    "Security Minister Martín Arrau",
+    "Gendarmería director Rubén Pérez",
+    "Former Justice Minister Jaime Gajardo (critic)"
+   ],
+   "changed": "Proposed in W13 under the 10 Dec ruling: prisons and Gendarmería split from T01 (the reviewer said on 4 Dec that Operación Alcatraz belongs to a separate stream). Problem 2, politics 1."
+  },
+  {
+   "id": "T29",
+   "name": "Police use of force and legal protection of police (RUF, privileged self-defence, police protection)",
+   "short": "Use of force and police protection",
+   "ministry": "Seguridad Pública / Interior",
+   "cap": "12 Law, Crime and Family Issues",
+   "status": "watch",
+   "statusLabel": "Watch: politics (bills under urgency not moving)",
+   "type": "—",
+   "coupling": "—",
+   "opened": null,
+   "timing": "Senate Constitution Committee sessions the week of 14 Dec (three a week per its chair; agenda not published); the President's 25 Dec target for the security agenda (stated)",
+   "openWeek": null,
+   "closeWeek": null,
+   "problem": "Carried from W12: a Carabinero killed at a checkpoint in Lampa (1 Dec). The Rules on the Use of Force framing did not appear in any W13 source (the reviewer noted on 4 Dec that it was not salient).",
+   "politics": "Bills under discusión inmediata since 2 Dec: privileged self-defence for off-duty police and military (17 weeks in the Senate per Arrau) and higher penalties for attacks on police; the committee has not moved them.",
+   "frames": "Protecting police and widening self-defence (government, RN) vs. concerns about rights and the committee's own agenda (Mirosevic, PC).",
+   "brokers": [],
+   "entrepreneurs": [
+    "President José Antonio Kast",
+    "Security Minister Martín Arrau",
+    "Sen. Andrés Longton (RN)",
+    "Sen. Vlado Mirosevic (committee chair)"
+   ],
+   "changed": "Proposed in W13 under the 10 Dec ruling: the police-focused bills under urgency and the RUF split from T01. Problem 1 (carried), politics 2."
+  },
+  {
+   "id": "T30",
+   "name": "Public-order offences: Antibarricadas 2.0 and Antiencapuchados",
+   "short": "Public-order offences",
+   "ministry": "Seguridad Pública / Interior",
+   "cap": "12 Law, Crime and Family Issues",
+   "status": "watch",
+   "statusLabel": "Watch: politics (bills under urgency not moving)",
+   "type": "—",
+   "coupling": "—",
+   "opened": null,
+   "timing": "Senate Constitution Committee sessions the week of 14 Dec (agenda not published); the President's 25 Dec target for the security agenda (stated)",
+   "openWeek": null,
+   "closeWeek": null,
+   "problem": "No problem-stream evidence this week.",
+   "politics": "Antiencapuchados (criminalises concealing identity at mass events; 23 weeks waiting per Arrau) and Antibarricadas 2.0 (obstruction of transport) carry discusión inmediata since 2 Dec; the committee has not moved them.",
+   "frames": "Public order and the cost of disruptions (government) vs. the committee chair's account that the committee meets three times a week and has dispatched four bills.",
+   "brokers": [],
+   "entrepreneurs": [
+    "President José Antonio Kast",
+    "Security Minister Martín Arrau",
+    "Sen. Vlado Mirosevic (committee chair)"
+   ],
+   "changed": "Proposed in W13 under the 10 Dec ruling: public-order bills under urgency split from T01. Problem 0, politics 2."
+  }
+ ],
+ "topicUpdates": {
+  "T01": {
+   "statusLabel": "Problem window: umbrella this week (split into T28–T30 proposed); security bills under urgency",
+   "timing": "Senate Constitution Committee sessions the week of 14 Dec (three a week per its chair; agenda not published); the President's 25 Dec target for the security agenda (stated)",
+   "changed": "Window stays flagged at problem 2 and politics 2 (carried as the umbrella under the 10 Dec ruling). Problem: Cadem finds 61% say crime rose, the Bellavista suspects were caught in Argentina and their transfer to Chile was set for 10 Dec, and officials cite falling homicides. Politics: the urgencies of 2 Dec remain; the Senate Constitution Committee has not moved the bills according to Arrau, Araya (PPD) and Longton (RN), its chair denies obstructing, and Cadem finds 56% say the executive's bills contribute little. Prisons (T28), police protection (T29) and public-order offences (T30) are proposed as topics and the retención migratoria bill is under T03.",
+   "politics": "Urgencies on nine bills (2 Dec); the committee, chaired by Sen. Mirosevic (PL), has dispatched four bills and meets three times a week per its chair. The government lacks a majority there. Arrau (9 Dec): seven bills under discusión inmediata pending."
+  },
+  "T03": {
+   "timing": "Senate Constitution Committee on the retención migratoria bill (week of 14 Dec; no session announced); next FACH expulsion flight (no date)",
+   "changed": "Unchanged at problem 1 and politics 2: Arrau (9 Dec) names the retención migratoria bill (extends the five-day limit before expulsion) among the seven bills not moved by the Senate Constitution Committee."
+  },
+  "T06": {
+   "timing": "Labour Ministry's package of about ten measures, to be filed by about 21 Dec ('next week or the one after', 6 Dec); INE unemployment Sep–Nov, about 30 Dec (expected; may slip to January)",
+   "changed": "Window stays open at problem 3 and politics 2. Rau said on 6 Dec that about ten hiring and flexibility measures would be filed 'next week' (Pauta) or within two weeks (CNN Chile) and kept the 6.5% goal; the Finance Minister rejected the PDG's savings-withdrawal proposal on 10 Dec. No new indicator or event this week: the problem level rests on W12 evidence (INE 10.0%, the La Moneda self-immolation) and drops in W14 without a new one."
+  },
+  "T08": {
+   "timing": "Constitutional Court ruling on the three Budget requerimientos (hearings 9–10 Dec; no ruling date); Budget Law 2027 in force 1 Jan 2027 (scheduled)",
+   "changed": "Topic stays closed (decision taken 25 Nov). Politics held at 2: the Constitutional Court's plenary was scheduled to review three requerimientos on 9–10 Dec (regional fondos espejo glosa, INDH allocation, about 20 glosas challenged by the executive); the result was not found."
+  },
+  "T21": {
+   "timing": "ENAP weekly price report each Wednesday (next 16 Dec, expected); fuel price cap of Ley 21.857 expires 7 Apr 2027",
+   "changed": "Politics 2→1 under the carry rule (last politics item in W10). Problem stays 1: CCS estimates US$2,170 million of extra fuel spending since the March price rise (headline only)."
+  },
+  "T22": {
+   "timing": "Central Bank monetary policy meeting Tue 15 Dec and IPoM Wed 16 Dec (scheduled); Imacec for November about 4 Jan 2027 and December CPI about 8 Jan 2027 (expected)",
+   "changed": "Problem stays 3: November CPI 4.8% in twelve months (7 Dec), above expectations, joins October's Imacec −1.7% and unemployment of 10%; economists from four institutions call it stagflation or quasi-stagflation and lean towards a hold (Apablaza does not rule out a 25-point rise). Politics stays 1: Cadem's year grade of 3.0 and the CPC and Clapes criticism, no growth measure."
+  },
+  "T25": {
+   "changed": "Politics stays 2: Kaiser (PNL) repeated after meeting Kast on 7 Dec that the Health Minister must decide on the programme by 31 Dec.",
+   "timing": "Kaiser's 31 Dec deadline for the Health Minister's decision (stated)"
+  },
+  "T27": {
+   "timing": "Chamber Finance Committee votes the remaining provisions Mon 14 Dec from 08:30 and the floor session follows at 17:00 (scheduled); Senate passage in December so the bonus is paid this month (expected)",
+   "changed": "Politics stays 3, problem 1. November CPI of 4.8% exceeds the 4.6% threshold in the clause, so the excess (about 0.2 points) is added to the September 2027 step; ANEF counts more than 2,000 non-renewals of contratas (9 Dec), up from 1,550 on 4 Dec."
+  },
+  "T16": {
+   "timing": "No dated event known (the sixth electricity-subsidy round opened 7 Dec; results not scheduled)",
+   "changed": "Problem 1→0 under the carry rule (last problem item in W10); politics stays 1."
+  },
+  "T02": {
+   "timing": "No dated event known"
+  },
+  "T09": {
+   "timing": "Budget Law 2027 in force 1 Jan 2027 (scheduled)"
+  },
+  "T11": {
+   "timing": "Budget Law 2027 in force 1 Jan 2027 (scheduled)"
+  },
+  "T13": {
+   "timing": "No dated event known"
+  },
+  "T17": {
+   "timing": "No dated event known"
+  }
+ },
+ "approval": [
+  {
+   "poll": "Cadem",
+   "date": "2026-12-06",
+   "approve": 29,
+   "disapprove": 68
+  },
+  {
+   "poll": "Criteria",
+   "date": "2026-12-06",
+   "approve": 22,
+   "disapprove": 70
+  }
+ ],
+ "context": {
+  "approvalNote": "Cadem (6 Dec): 29% approve, 68% disapprove; Criteria (6 Dec): 22% and 70% (from 26% and 64% on 29 Nov). CEP (1 Dec) had 21% and 69%; Pulso Ciudadano 21.4% and 66.5% (29 Nov); Black & White 21% (4 Dec). Cadem: 70% say the government solves problems as they arise, 71% doubt visible results by 11 March.",
+  "problems": [
+   "November CPI 4.8% over twelve months, 0.6% in the month (INE, 7 Dec); unemployment 10.0% in Aug–Oct; October Imacec −1.7%; Central Bank meeting 15 Dec.",
+   "Crime: Cadem 61% say it increased and 73% that it is more violent; Operación Alcatraz (50 detained, 33 Gendarmería officers); the suspects in the Bellavista killing were detained in Argentina on 8 Dec, with their transfer to Chile set for 10 Dec.",
+   "Public sector: ANEF counts more than 2,000 contrata non-renewals (9 Dec); pay bill (4.6% plus the inflation clause) votes on 14 Dec."
+  ],
+  "budget": "Budget 2027 dispatched on 25 Nov; the Constitutional Court's plenary was scheduled to review three requerimientos on 9–10 Dec (regional funds, INDH allocation, about 20 glosas challenged by the executive). Public-sector pay bill (boletín 18940) with discusión inmediata; Finance Committee votes the remaining provisions on 14 Dec.",
+  "cabinet": "Third cabinet change in nine months: Housing Minister Iván Poduje left on 4 Dec; Guillermo Rolando took Housing and Gonzalo Arenas became Segegob minister and spokesperson on 9 Dec; Interior Minister Alvarado keeps only Interior. Justice Minister Rabat stays. The President has not ruled out further changes; the Nueva Arquitectura del Estado commission reports in late December."
+ },
+ "calendar": [
+  {
+   "date": "2026-12-13",
+   "end": null,
+   "label": "Cadem Plaza Pública and Criteria weekly polls (Sunday pattern, expected)",
+   "short": "Polls",
+   "lane": "Approval",
+   "topic": "Cross-cutting"
+  },
+  {
+   "date": "2026-12-14",
+   "end": null,
+   "label": "Public-sector pay bill: Chamber Finance Committee votes the remaining provisions (08:30), then the floor session (17:00)",
+   "short": "Pay bill",
+   "lane": "Public-sector pay",
+   "topic": "T27",
+   "key": true
+  },
+  {
+   "date": "2026-12-14",
+   "end": "2026-12-18",
+   "label": "Senate Constitution Committee sessions on the security bills (three a week per its chair; agenda not published)",
+   "short": "Committee",
+   "lane": "Security",
+   "topic": "T01",
+   "key": true
+  },
+  {
+   "date": "2026-12-15",
+   "end": null,
+   "label": "Central Bank monetary policy meeting (TPM 4.5%)",
+   "short": "RPM",
+   "lane": "Growth and employment",
+   "topic": "T22",
+   "key": true
+  },
+  {
+   "date": "2026-12-15",
+   "end": "2026-12-20",
+   "label": "PNL constitutional accusation against judges (announced for about mid-December)",
+   "short": "PNL accusation",
+   "lane": "Sentence reductions",
+   "topic": "T04"
+  },
+  {
+   "date": "2026-12-16",
+   "end": null,
+   "label": "December Monetary Policy Report (IPoM)",
+   "short": "IPoM",
+   "lane": "Growth and employment",
+   "topic": "T22"
+  },
+  {
+   "date": "2026-12-16",
+   "end": null,
+   "label": "ENAP weekly fuel price report (Wednesday pattern, expected)",
+   "short": "ENAP",
+   "lane": "Fuel prices",
+   "topic": "T21"
+  },
+  {
+   "date": "2026-12-21",
+   "end": null,
+   "label": "Labour Ministry's package of about ten measures filed ('next week or the one after', said 6 Dec)",
+   "short": "Labour package",
+   "lane": "Growth and employment",
+   "topic": "T06",
+   "key": true
+  },
+  {
+   "date": "2026-12-25",
+   "end": null,
+   "label": "President's target for the security agenda (bills under urgency)",
+   "short": "Security target",
+   "lane": "Security",
+   "topic": "T01",
+   "key": true
+  },
+  {
+   "date": "2026-12-27",
+   "end": null,
+   "label": "Nueva Arquitectura del Estado commission ends its 120-day term (late December; Interior–Segegob merger waits for it)",
+   "short": "State architecture",
+   "lane": "Cabinet",
+   "topic": "Cross-cutting"
+  },
+  {
+   "date": "2026-12-30",
+   "end": null,
+   "label": "INE unemployment, Sep–Nov (expected about 30 Dec; may slip to January)",
+   "short": "INE",
+   "lane": "Growth and employment",
+   "topic": "T06",
+   "key": true
+  },
+  {
+   "date": "2026-12-31",
+   "end": null,
+   "label": "PNL deadline for the Health Minister on the gender-affirming programme",
+   "short": "PNL deadline",
+   "lane": "Health",
+   "topic": "T25"
+  },
+  {
+   "date": "2027-01-01",
+   "end": null,
+   "label": "Budget Law 2027 in force",
+   "short": "Budget in force",
+   "lane": "Budget",
+   "topic": "T08"
+  },
+  {
+   "date": "2027-01-04",
+   "end": null,
+   "label": "Imacec for November (expected; 1 Jan is a holiday)",
+   "short": "Imacec",
+   "lane": "Growth and employment",
+   "topic": "T22",
+   "key": true
+  },
+  {
+   "date": "2027-01-08",
+   "end": null,
+   "label": "December CPI (INE pattern, about the 8th; expected)",
+   "short": "CPI",
+   "lane": "Growth and employment",
+   "topic": "T22"
+  },
+  {
+   "date": "2027-02-03",
+   "end": null,
+   "label": "Central Bank President Rosanna Costa's resignation takes effect",
+   "short": "3 Feb",
+   "lane": "Growth and employment",
+   "topic": "T22"
+  },
+  {
+   "date": "2027-03-11",
+   "end": null,
+   "label": "First anniversary of the government and the President's 100-day employment target",
+   "short": "100 days",
+   "lane": "Growth and employment",
+   "topic": "T06",
+   "key": true
+  },
+  {
+   "date": "2027-04-07",
+   "end": null,
+   "label": "Fuel price cap of Ley 21.857 expires",
+   "short": "Cap expires",
+   "lane": "Fuel prices",
+   "topic": "T21",
+   "key": true
+  }
+ ],
+ "report": {
+  "intro": "INE put November CPI at 0.6% in the month and 4.8% over twelve months (Mon 7 Dec), above the 0.4% monthly rise the Central Bank's survey expected; the public-sector pay bill adds any excess over 4.6% to the September 2027 step. On Fri 4 Dec President Kast removed Housing Minister Iván Poduje after he disputed the Budget Office's execution figures, and on Wed 9 Dec he named Guillermo Rolando to Housing and promoted Gonzalo Arenas to Segegob minister and spokesperson, the third cabinet change in nine months. Cadem (6 Dec) had approval at 29% and disapproval at 68%, and Criteria 22% and 70%. On 9 Dec Security Minister Martín Arrau said the Senate Constitution Committee, chaired by Senator Vlado Mirosevic, had not moved seven bills under discusión inmediata; Mirosevic says the committee meets three times a week and has dispatched four bills, and Cadem found 56% say the executive's bills contribute little against 37% who blame parliamentary delays. Operación Alcatraz reached its formalisation hearing on 9 Dec with 50 detained, 33 of them Gendarmería officers, and the suspects in the Bellavista killing were detained in Argentina on 8 Dec, with their transfer to Chile set for 10 Dec. ANEF counted more than 2,000 non-renewals of contrata staff on 9 Dec, and the Chamber's Finance Committee votes the remaining provisions of the pay bill on Mon 14 Dec. Labour Minister Tomás Rau said on 6 Dec that about ten hiring measures would be filed 'next week' (Pauta) or this week or the one after (CNN Chile), and the Finance Minister rejected a PDG proposal to withdraw savings (10 Dec). Security (T01) stays flagged as a potential window at problem 2 and politics 2 as an umbrella topic this week; prisons and Gendarmería (T28), police use of force and protection (T29) and public-order offences (T30) are proposed as topics for the reviewer to approve, and the employment window (T06) stays open at problem 3 and politics 2.",
+  "topics": {
+   "T01": "Potential window, carried as the umbrella under the 10 Dec ruling. Problem stays 2: Cadem (6 Dec) finds 61% say crime increased and 73% that it is more violent, the Bellavista suspects were detained in Argentina on 8 Dec, with their transfer to Chile set for 10 Dec (charge: robbery with homicide), and Longton (RN) and Arrau cite falling homicides. Politics stays 2: the urgencies of 2 Dec remain; Arrau (9 Dec), Araya (PPD, 6 Dec) and Longton (RN, 6 Dec) say the Senate Constitution Committee is not moving the bills, Mirosevic denies obstructing, and Cadem finds 56% say the executive's bills contribute little. Next: the committee's sessions the week of 14 Dec and the President's 25 Dec target.",
+   "T28": "New topic, problem 2 and politics 1. Operación Alcatraz (3 Dec) reached its formalisation hearing on 9 Dec with 50 detained, 33 of them Gendarmería officers (29 active), for criminal association, drug trafficking, bribery, money laundering and 'apremios y torturas'; Emol counts 106 officers dismissed for corruption in 2025 and 42 in 2026, and Gajardo says the transfer of Gendarmería to the Security Ministry is slow. Arrau announced a 20% budget increase and an organic law to be filed 'in the coming weeks'. Next: the court result and the bill.",
+   "T29": "New topic, problem 1 (carried from the Lampa killing of 1 Dec) and politics 2. The bills extending privileged self-defence to off-duty police and military and raising penalties for attacks on police carry discusión inmediata since 2 Dec; Arrau lists the first among those the committee has not moved (17 weeks).",
+   "T30": "New topic, politics 2. Antiencapuchados (23 weeks waiting per Arrau) and Antibarricadas 2.0 carry discusión inmediata since 2 Dec and have not been moved by the committee.",
+   "T03": "Unchanged at problem 1 and politics 2. Arrau named the retención migratoria bill, which extends the five-day limit on detention before expulsion, among the seven bills pending in the Senate Constitution Committee.",
+   "T06": "Window open, problem 3 and politics 2, both carried. Rau said on 6 Dec that about ten measures (apprenticeship contract to 30, trial contract, multifunction clauses, a possible extension of hiring subsidies) would be filed 'next week' (Pauta) or within two weeks (CNN Chile); the PDG's proposal to withdraw savings was rejected by the Finance Minister (10 Dec). No new unemployment figure or event appeared; the next INE figure is expected about 30 Dec.",
+   "T22": "Problem stays 3, politics stays 1. November CPI was 4.8% in twelve months, the highest since March 2025; economists at UC, UDP, Los Andes and Clapes UC discussed stagflation, three of the four leaning towards a hold at the Central Bank's meeting (Apablaza does not rule out a 25-point rise). Next: the 15 Dec meeting and the IPoM on 16 Dec.",
+   "T27": "Politics stays 3, problem stays 1. November CPI of 4.8% exceeds the 4.6% threshold in the pay bill, adding about 0.2 points to the September 2027 step; ANEF counted more than 2,000 contrata non-renewals (9 Dec). The Finance Committee votes the remaining provisions on Mon 14 Dec and the floor session follows at 17:00.",
+   "T08": "Topic closed, politics stays 2. The Constitutional Court's plenary was scheduled to review three requerimientos on the 2027 Budget on 9–10 Dec (regional funds, the INDH allocation of $16,971 million, and about 20 glosas challenged by the executive); the outcome was not found.",
+   "T21": "Politics 2→1 under the carry rule (last politics item in W10); problem stays 1. The CCS estimates US$2,170 million of extra fuel spending since the March price rise.",
+   "T16": "Problem 1→0 under the carry rule (last problem item in W10); politics stays 1."
+  },
+  "comingUp": [
+   {
+    "date": "2026-12-13",
+    "when": "Sun 13 Dec",
+    "dateStatus": "expected",
+    "event": "Cadem Plaza Pública and Criteria weekly polls (Sunday pattern)",
+    "topic": "Cross-cutting",
+    "stream": "Politics",
+    "couldMove": "Approval at or above 30% would ease the approval constraint on T01 and T06 politics; a further fall in Criteria below 22% would confirm it."
+   },
+   {
+    "date": "2026-12-14",
+    "when": "Mon 14 Dec",
+    "dateStatus": "scheduled",
+    "event": "Chamber Finance Committee votes the remaining provisions of the public-sector pay bill (08:30), floor session at 17:00",
+    "topic": "T27",
+    "stream": "Politics",
+    "couldMove": "Passage on the floor keeps T27 politics at 3; a change to the Sala Cuna copayment cap or the dismissals review could add items under T07 or T27 problem."
+   },
+   {
+    "date": "2026-12-14",
+    "when": "Week of Mon 14 Dec",
+    "dateStatus": "expected",
+    "event": "Senate Constitution Committee sessions on the security bills (three a week per its chair; agenda not published)",
+    "topic": "T01",
+    "stream": "Politics",
+    "couldMove": "A committee vote on retención migratoria (T03), privileged self-defence (T29) or Antiencapuchados (T30) would raise that topic's politics level to 3; no vote before 25 Dec would lower T01 politics."
+   },
+   {
+    "date": "2026-12-15",
+    "when": "about Tue 15–Sun 20 Dec",
+    "dateStatus": "expected",
+    "event": "PNL constitutional accusation against judges (announced for about mid-December)",
+    "topic": "T04",
+    "stream": "Politics",
+    "couldMove": "A filed accusation would add a Coalition or vote item under T04; none keeps T04 politics at 1."
+   },
+   {
+    "date": "2026-12-15",
+    "when": "Tue 15 Dec",
+    "dateStatus": "scheduled",
+    "event": "Central Bank monetary policy meeting (TPM 4.5%)",
+    "topic": "T22",
+    "stream": "Politics",
+    "couldMove": "A 25-point rise would add a government-independent step to T22 politics; a hold keeps it at 1. Inflation at 4.8% keeps T22 problem at 3."
+   },
+   {
+    "date": "2026-12-16",
+    "when": "Wed 16 Dec",
+    "dateStatus": "scheduled",
+    "event": "Central Bank December Monetary Policy Report (IPoM): 2026 and 2027 growth and inflation projections",
+    "topic": "T22",
+    "stream": "Problem",
+    "couldMove": "A 2026 growth projection below zero would confirm T22 problem at 3; a rise in the 2027 projection would lower it."
+   },
+   {
+    "date": "2026-12-16",
+    "when": "Wed 16 Dec",
+    "dateStatus": "expected",
+    "event": "ENAP weekly fuel price report (Wednesday pattern)",
+    "topic": "T21",
+    "stream": "Problem",
+    "couldMove": "A rise of more than $20 a litre would give T21 new problem items; a fall keeps it at 1."
+   },
+   {
+    "date": "2026-12-21",
+    "when": "by about Mon 21 Dec",
+    "dateStatus": "expected",
+    "event": "Labour Ministry files its package of about ten measures ('next week or the one after', said 6 Dec)",
+    "topic": "T06",
+    "stream": "Politics",
+    "couldMove": "Filing with an urgency would raise T06 politics to 3; a delay past the holidays would hold it at 2."
+   },
+   {
+    "date": "2026-12-25",
+    "when": "Fri 25 Dec",
+    "dateStatus": "expected",
+    "event": "The President's target for the security agenda (stated); date set by Kast on 2 Dec",
+    "topic": "T01",
+    "stream": "Politics",
+    "couldMove": "Bills dispatched by this date would move the topics concerned toward a decision; none dispatched would lower T01, T29 and T30 politics by one."
+   },
+   {
+    "date": "2026-12-27",
+    "when": "late Dec",
+    "dateStatus": "expected",
+    "event": "Nueva Arquitectura del Estado commission ends its 120-day term; the Interior–Segegob merger waits for its report",
+    "topic": "Cross-cutting",
+    "stream": "Politics",
+    "couldMove": "A recommendation to merge ministries would add a government-intention item; none lowers the events-within-government evidence."
+   },
+   {
+    "date": "2026-12-30",
+    "when": "Wed 30 Dec",
+    "dateStatus": "expected",
+    "event": "INE unemployment for Sep–Nov (end-of-month pattern; may slip to January)",
+    "topic": "T06",
+    "stream": "Problem",
+    "couldMove": "A rate above 10.0% would keep T06 problem at 3; a fall of 0.5 points or more would lower it to 2."
+   },
+   {
+    "date": "2026-12-31",
+    "when": "Thu 31 Dec",
+    "dateStatus": "scheduled",
+    "event": "PNL deadline for the Health Minister on the gender-affirming programme (stated by Kaiser)",
+    "topic": "T25",
+    "stream": "Politics",
+    "couldMove": "A decision to end the programme would raise T25 politics to 3; none keeps it at 2."
+   },
+   {
+    "date": "2027-01-01",
+    "when": "Fri 1 Jan",
+    "dateStatus": "scheduled",
+    "event": "Budget Law 2027 comes into force; the Constitutional Court's ruling on the three requerimientos is pending (no date)",
+    "topic": "T08",
+    "stream": "Politics",
+    "couldMove": "A ruling striking the executive's 25 glosas would add a formal step to T08 politics; one upholding them lowers it."
+   },
+   {
+    "date": "2027-01-04",
+    "when": "Mon 4 Jan",
+    "dateStatus": "expected",
+    "event": "Imacec for November (1 Jan is a holiday)",
+    "topic": "T22",
+    "stream": "Problem",
+    "couldMove": "A fifth monthly fall would keep T22 problem at 3; a rise would lower it to 2."
+   },
+   {
+    "date": "2027-01-08",
+    "when": "Fri 8 Jan",
+    "dateStatus": "expected",
+    "event": "December CPI (INE pattern, about the 8th)",
+    "topic": "T22",
+    "stream": "Problem",
+    "couldMove": "Inflation above 5% would keep T22 problem at 3."
+   }
+  ]
+ },
+ "audit": {
+  "by": "second model (independent check, sub-agent)",
+  "date": "2026-12-11",
+  "applied": [
+   "Bellavista suspects: the sources confirm the transfer to Chile was set for Thu 10 Dec, not that it happened; wording changed everywhere",
+   "Pensiones de gracia: 418 is the total of lifetime pensions under review, not the remainder after the 232; 232 is what the government will revoke",
+   "Removed an unsourced claim that the Chamber dispatched the privileged self-defence bill in August (D580)",
+   "Rau's package: removed 'a draft text exists'; timing given as 'next week' (Pauta) or this week or the next (CNN Chile); severance exclusion attributed to CNN Chile",
+   "Economists: three of four lean towards a hold, Apablaza does not rule out a 25-point rise; removed Scotiabank and the 15 Dec date from the Emol attribution",
+   "Removed the claim that December CPI could raise the pay-bill top-up (the clause uses twelve-month CPI to November)",
+   "Constitutional Court wording changed to 'was scheduled to review' (source is a 7 Dec preview); filers named as in the source",
+   "Signal text for T04, T21, T22 and T25 corrected; T28 timing and T25 timing now name future dated events; PNL accusation added to comingUp",
+   "Eleven facts checked against their sources and confirmed (D569, D572, D573, D576 in part, D577, D582, D583, D586, D587, D589, D593, D594, D595)"
+  ],
+  "forReviewer": [
+   "D563 is coded 'Agenda tool used (urgency)' but records no new urgency (it is Longton on the committee majority); it could be recoded to Coalition or vote and the W12 urgency check carried",
+   "The same W12 urgency evidence (urgencies on nine bills, check 3 under T01) now supports T01, T03, T29 and T30 politics; T29 problem 1 is the Lampa killing still counted under T01: confirm 'shared evidence' is intended",
+   "Mirosevic's statement that the committee meets three times a week and has dispatched four bills (CNN Chile, 2–3 Dec) was read this week but has no coded item",
+   "T28 politics is 1 although the government-intention check is 2 (announced 3 Dec, no bill); T06 intention at 2 gives politics 2 because a Labour Committee vote also counts",
+   "T08 politics: the Constitutional Court step is coded 'Coalition or vote', direction 'For', but a challenge to Congress's glosas could be read as Against; the result of the hearings was not found",
+   "Strength 2 on single sources: D589 (one INE release via Emol), D590 (one outlet's four economists who disagree on the label), D593 (ANEF's own count)",
+   "T22 problem held at 3 although both new checks are 2; the level rests on W12 evidence carried",
+   "T28 focusing event and the T01 Bellavista check are follow-ups to W12 events; the T01 check is lowered to 2",
+   "D583 and D585 are dated 5 Dec (published after the previous Friday run); the runbook allows coding them in W13",
+   "Facts from other sources: 'third cabinet change in nine months' is El Dínamo's and CNN Chile's wording; Poduje's 4 Dec removal date is from W12 and CIPER's letter",
+   "T02 politics 1 has had no item since W9: carried; confirm"
+  ]
+ }
 }
