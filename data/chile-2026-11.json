@@ -7,7 +7,7 @@
   "latestWeek": "W13",
   "title": "Policy Window Monitor — Chile",
   "protocol": "v0.4",
-  "note": "Pilot run. The latest week's levels are proposed and await review. A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."
+  "note": "Pilot run. The latest week was published after a partial review: no reviewer decision on W13 signals or concept checks was recorded on the Signal Review page before the Saturday release (12 Dec). Decisions made later are applied at the start of the next run. A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."
  },
  "weeks": [
   {
@@ -6620,8 +6620,8 @@
   {
    "week": "W13",
    "label": "6–12 Dec",
-   "status": "proposed",
-   "reviewNote": "",
+   "status": "partly reviewed",
+   "reviewNote": "Published as proposed by the Friday run and checked by a second model: no reviewer decision on W13 signals or concept checks was recorded on the Signal Review page before the Saturday release (12 Dec). Decisions made later are applied at the start of the next run.",
    "note": "Complete week (Friday run, part 2): Thursday's items D561–D568 are kept and the Friday sources are added in D569–D599, read up to Fri 11 Dec. Protocol v0.5 rules of 10 Dec applied: every concept check starts 'For:' or 'Against:' and then 'New:' or 'Changed X to Y:'; topics follow a policy in play, so T01 is kept this week as the umbrella (levels carried, shared evidence and the cross-bill committee dispute) and three topics are proposed from it: T28 prisons and Gendarmería, T29 use of force and police protection, T30 public-order offences; the retención migratoria bill goes to T03. What could not be read: most programmes were again read through written coverage (no video, audio or transcripts), the El Mercurio pages, the La Tercera weekly digest, Ex-Ante, the Unholster newsletter and the Fiscalía organised-crime series; several section pages could not be fetched in this unattended run (permission not answered), so outlets were read through search-result links. Nothing from Fri 11 Dec afternoon or Sat 12 Dec is coded (next Thursday's run). No W13 comments, week notes, reflections or fetched items were on the review page; W12 was fully decided before its Saturday release, so no change was made to the W12 file.",
    "signals": [
     {
