@@ -7,7 +7,7 @@
   "latestWeek": "W13",
   "title": "Policy Window Monitor — Chile",
   "protocol": "v0.4",
-  "note": "Pilot run. The latest week was published after a partial review: no reviewer decision on W13 signals or concept checks was recorded on the Signal Review page before the Saturday release (12 Dec). Decisions made later are applied at the start of the next run. A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."
+  "note": "Pilot run. Levels are reviewed by a person each week. A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."
  },
  "weeks": [
   {
@@ -249,7 +249,7 @@
    "ministry": "Interior",
    "cap": "9 Immigration",
    "P": 1,
-   "Po": 2,
+   "Po": 1,
    "status": "closed",
    "statusLabel": "Closed (law dispatched 20 Oct)",
    "type": "Political window",
@@ -289,7 +289,7 @@
     ],
     [
      1,
-     2
+     1
     ]
    ],
    "openWeek": 7,
@@ -302,7 +302,7 @@
    "entrepreneurs": [
     "José García Ruminot (Segpres)"
    ],
-   "changed": "Unchanged at problem 1 and politics 2: Arrau (9 Dec) names the retención migratoria bill (extends the five-day limit before expulsion) among the seven bills not moved by the Senate Constitution Committee.",
+   "changed": "Problem unchanged at 1; politics set to 1 by the reviewer (13 Dec), from 2: Arrau (9 Dec) names the retención migratoria bill (extends the five-day limit before expulsion) among the seven bills not moved by the Senate Constitution Committee.",
    "closing": "Decision taken; action failed (60-day detention)",
    "reopen": "Detention reform or irregular-entry offence revived",
    "policyCheck": false
@@ -550,7 +550,7 @@
    "short": "Sala Cuna Universal",
    "ministry": "Trabajo / Mujer",
    "cap": "5 Labor",
-   "P": 2,
+   "P": 1,
    "Po": 2,
    "status": "closed",
    "statusLabel": "Closed (decision taken: Sala Cuna law dispatched 25 Nov)",
@@ -608,7 +608,7 @@
      2
     ],
     [
-     2,
+     1,
      2
     ]
    ],
@@ -635,7 +635,7 @@
    "ministry": "Hacienda / Dipres",
    "cap": "1 Macroeconomics",
    "P": 1,
-   "Po": 2,
+   "Po": 1,
    "status": "closed",
    "statusLabel": "Closed (decision taken: Budget 2027 dispatched 25 Nov)",
    "type": "Political window",
@@ -684,7 +684,7 @@
     ],
     [
      1,
-     2
+     1
     ]
    ],
    "openWeek": 4,
@@ -699,7 +699,7 @@
    "entrepreneurs": [
     "Jorge Quiroz (Minister of Finance)"
    ],
-   "changed": "Topic stays closed (decision taken 25 Nov). Politics held at 2: the Constitutional Court's plenary was scheduled to review three requerimientos on 9–10 Dec (regional fondos espejo glosa, INDH allocation, about 20 glosas challenged by the executive); the result was not found.",
+   "changed": "Topic stays closed (decision taken 25 Nov). Politics set to 1 after review (13 Dec): the reviewer rejected counting the Constitutional Court's review of three Budget requerimientos (regional fondos espejo glosa, INDH allocation, about 20 glosas) under this topic, because they concern separate subjects that may be topics of their own; the result was not found.",
    "closing": "Decision taken: Congress dispatched Budget 2027 on 25 Nov (Chamber 113–9–9, Senate 44–4; D350)",
    "reopen": "The Constitutional Court's ruling on the 25 glosas, or a mid-year spending cut",
    "policyCheck": true
@@ -1045,7 +1045,7 @@
    "ministry": "Educación",
    "cap": "6 Education",
    "P": 1,
-   "Po": 2,
+   "Po": 1,
    "status": "closed",
    "statusLabel": "Closed (decision taken: Education line in Budget 2027)",
    "type": "Political window",
@@ -1094,7 +1094,7 @@
     ],
     [
      1,
-     2
+     1
     ]
    ],
    "openWeek": 4,
@@ -1320,7 +1320,7 @@
    "short": "Storm response",
    "ministry": "Interior / Senapred",
    "cap": "15 Disasters",
-   "P": 2,
+   "P": 1,
    "Po": 1,
    "status": "none",
    "statusLabel": "No window",
@@ -1360,7 +1360,7 @@
      1
     ],
     [
-     2,
+     1,
      1
     ]
    ],
@@ -1384,7 +1384,7 @@
    "ministry": "Relaciones Exteriores",
    "cap": "19 International Affairs",
    "P": 0,
-   "Po": 2,
+   "Po": 1,
    "status": "none",
    "statusLabel": "No window",
    "type": "—",
@@ -1424,7 +1424,7 @@
     ],
     [
      0,
-     2
+     1
     ]
    ],
    "openWeek": null,
@@ -1619,12 +1619,12 @@
      1
     ],
     [
-     3,
+     2,
      1
     ]
    ],
-   "changed": "Problem stays 3: November CPI 4.8% in twelve months (7 Dec), above expectations, joins October's Imacec −1.7% and unemployment of 10%; economists from four institutions call it stagflation or quasi-stagflation and lean towards a hold (Apablaza does not rule out a 25-point rise). Politics stays 1: Cadem's year grade of 3.0 and the CPC and Clapes criticism, no growth measure.",
-   "P": 3,
+   "changed": "Problem set to 2 by the reviewer (13 Dec), from 3: November CPI 4.8% in twelve months (7 Dec), above expectations, joins October's Imacec −1.7% and unemployment of 10%; economists from four institutions call it stagflation or quasi-stagflation and lean towards a hold (Apablaza does not rule out a 25-point rise). Politics stays 1: Cadem's year grade of 3.0 and the CPC and Clapes criticism, no growth measure.",
+   "P": 2,
    "Po": 1,
    "policyCheck": false
   },
@@ -1909,6 +1909,12 @@
     "Former Justice Minister Jaime Gajardo (critic)"
    ],
    "changed": "Proposed in W13 under the 10 Dec ruling: prisons and Gendarmería split from T01 (the reviewer said on 4 Dec that Operación Alcatraz belongs to a separate stream). Problem 2, politics 1.",
+   "review": {
+    "decision": "approve",
+    "note": "Approved as a topic with the rest of the week (13 Dec), under the 10 Dec ruling that topics follow a policy in play.",
+    "by": "Cristian",
+    "at": "2026-12-13"
+   },
    "traj": [
     null,
     null,
@@ -1956,6 +1962,12 @@
     "Sen. Vlado Mirosevic (committee chair)"
    ],
    "changed": "Proposed in W13 under the 10 Dec ruling: the police-focused bills under urgency and the RUF split from T01. Problem 1 (carried), politics 2.",
+   "review": {
+    "decision": "approve",
+    "note": "Approved as a topic with the rest of the week (13 Dec), under the 10 Dec ruling that topics follow a policy in play.",
+    "by": "Cristian",
+    "at": "2026-12-13"
+   },
    "traj": [
     null,
     null,
@@ -2002,6 +2014,12 @@
     "Sen. Vlado Mirosevic (committee chair)"
    ],
    "changed": "Proposed in W13 under the 10 Dec ruling: public-order bills under urgency split from T01. Problem 0, politics 2.",
+   "review": {
+    "decision": "approve",
+    "note": "Approved as a topic with the rest of the week (13 Dec), under the 10 Dec ruling that topics follow a policy in play.",
+    "by": "Cristian",
+    "at": "2026-12-13"
+   },
    "traj": [
     null,
     null,
@@ -2609,11 +2627,11 @@
    "T28": "New topic, problem 2 and politics 1. Operación Alcatraz (3 Dec) reached its formalisation hearing on 9 Dec with 50 detained, 33 of them Gendarmería officers (29 active), for criminal association, drug trafficking, bribery, money laundering and 'apremios y torturas'; Emol counts 106 officers dismissed for corruption in 2025 and 42 in 2026, and Gajardo says the transfer of Gendarmería to the Security Ministry is slow. Arrau announced a 20% budget increase and an organic law to be filed 'in the coming weeks'. Next: the court result and the bill.",
    "T29": "New topic, problem 1 (carried from the Lampa killing of 1 Dec) and politics 2. The bills extending privileged self-defence to off-duty police and military and raising penalties for attacks on police carry discusión inmediata since 2 Dec; Arrau lists the first among those the committee has not moved (17 weeks).",
    "T30": "New topic, politics 2. Antiencapuchados (23 weeks waiting per Arrau) and Antibarricadas 2.0 carry discusión inmediata since 2 Dec and have not been moved by the committee.",
-   "T03": "Unchanged at problem 1 and politics 2. Arrau named the retención migratoria bill, which extends the five-day limit on detention before expulsion, among the seven bills pending in the Senate Constitution Committee.",
+   "T03": "Problem unchanged at 1; the reviewer set politics to 1, from 2. Arrau named the retención migratoria bill, which extends the five-day limit on detention before expulsion, among the seven bills pending in the Senate Constitution Committee.",
    "T06": "Window open, problem 3 and politics 2, both carried. Rau said on 6 Dec that about ten measures (apprenticeship contract to 30, trial contract, multifunction clauses, a possible extension of hiring subsidies) would be filed 'next week' (Pauta) or within two weeks (CNN Chile); the PDG's proposal to withdraw savings was rejected by the Finance Minister (10 Dec). No new unemployment figure or event appeared; the next INE figure is expected about 30 Dec.",
-   "T22": "Problem stays 3, politics stays 1. November CPI was 4.8% in twelve months, the highest since March 2025; economists at UC, UDP, Los Andes and Clapes UC discussed stagflation, three of the four leaning towards a hold at the Central Bank's meeting (Apablaza does not rule out a 25-point rise). Next: the 15 Dec meeting and the IPoM on 16 Dec.",
+   "T22": "The reviewer set the problem stream to 2, from 3; politics stays 1. November CPI was 4.8% in twelve months, the highest since March 2025; economists at UC, UDP, Los Andes and Clapes UC discussed stagflation, three of the four leaning towards a hold at the Central Bank's meeting (Apablaza does not rule out a 25-point rise). Next: the 15 Dec meeting and the IPoM on 16 Dec.",
    "T27": "Politics stays 3, problem stays 1. November CPI of 4.8% exceeds the 4.6% threshold in the pay bill, adding about 0.2 points to the September 2027 step; ANEF counted more than 2,000 contrata non-renewals (9 Dec). The Finance Committee votes the remaining provisions on Mon 14 Dec and the floor session follows at 17:00.",
-   "T08": "Topic closed, politics stays 2. The Constitutional Court's plenary was scheduled to review three requerimientos on the 2027 Budget on 9–10 Dec (regional funds, the INDH allocation of $16,971 million, and about 20 glosas challenged by the executive); the outcome was not found.",
+   "T08": "Topic closed; politics set to 1 after review. The Constitutional Court's plenary was scheduled to review three requerimientos on the 2027 Budget on 9–10 Dec (regional funds, the INDH allocation of $16,971 million, and about 20 glosas challenged by the executive). The reviewer did not count them under the Budget topic, since each concerns a separate subject; the outcome was not found.",
    "T21": "Politics 2→1 under the carry rule (last politics item in W10); problem stays 1. The CCS estimates US$2,170 million of extra fuel spending since the March price rise.",
    "T16": "Problem 1→0 under the carry rule (last problem item in W10); politics stays 1."
   },
@@ -6620,8 +6638,8 @@
   {
    "week": "W13",
    "label": "6–12 Dec",
-   "status": "partly reviewed",
-   "reviewNote": "Published as proposed by the Friday run and checked by a second model: no reviewer decision on W13 signals or concept checks was recorded on the Signal Review page before the Saturday release (12 Dec). Decisions made later are applied at the start of the next run.",
+   "status": "reviewed",
+   "reviewNote": "Reviewed. Cristian decided 35 signals and concept checks on 13 Dec, after the Saturday release, and approved the rest as proposed. Seven levels changed: Migration (T03) politics 2→1, Sala Cuna (T07) problem 2→1, Budget (T08) politics 2→1 (the Constitutional Court check was rejected as covering separate subjects), Education budget (T14) politics 2→1, Storm emergency (T18) problem 2→1, Coalición de las Américas (T19) politics 2→1 and Economic slowdown (T22) problem 3→2. Two concept checks were raised: Parisi's proposal for sentence reductions (T04, coalition or vote 1→2) and unemployment salience (T06, 1→2); the stream levels stayed as proposed. The new topics T28–T30 (prisons and Gendarmería, police use of force, public-order offences) were approved. No window opened or closed as a result.",
    "note": "Complete week (Friday run, part 2): Thursday's items D561–D568 are kept and the Friday sources are added in D569–D599, read up to Fri 11 Dec. Protocol v0.5 rules of 10 Dec applied: every concept check starts 'For:' or 'Against:' and then 'New:' or 'Changed X to Y:'; topics follow a policy in play, so T01 is kept this week as the umbrella (levels carried, shared evidence and the cross-bill committee dispute) and three topics are proposed from it: T28 prisons and Gendarmería, T29 use of force and police protection, T30 public-order offences; the retención migratoria bill goes to T03. What could not be read: most programmes were again read through written coverage (no video, audio or transcripts), the El Mercurio pages, the La Tercera weekly digest, Ex-Ante, the Unholster newsletter and the Fiscalía organised-crime series; several section pages could not be fetched in this unattended run (permission not answered), so outlets were read through search-result links. Nothing from Fri 11 Dec afternoon or Sat 12 Dec is coded (next Thursday's run). No W13 comments, week notes, reflections or fetched items were on the review page; W12 was fully decided before its Saturday release, so no change was made to the W12 file.",
    "signals": [
     {
@@ -6672,7 +6690,7 @@
      "items": [
       "D579"
      ],
-     "rationale": "Unchanged 2: Retención migratoria remains under discusión inmediata and in committee (Arrau, 9 Dec). Held at 2 on the W12 urgency check (2) with one Against check at 1. History (W9–W12): 1, 1, 2, 2."
+     "rationale": "Unchanged 2: Retención migratoria remains under discusión inmediata and in committee (Arrau, 9 Dec). Held at 2 on the W12 urgency check (2) with one Against check at 1. History (W9–W12): 1, 1, 2, 2. Reviewer (13 Dec): set to 1."
     },
     {
      "topic": "T04",
@@ -6731,7 +6749,7 @@
      "proposed": 2,
      "concepts": [],
      "items": [],
-     "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W11). W12 review: approve at 2.  History (W9–W12): 2, 2, 2, 2."
+     "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W11). W12 review: approve at 2.  History (W9–W12): 2, 2, 2, 2. Reviewer (13 Dec): set to 1."
     },
     {
      "topic": "T07",
@@ -6753,7 +6771,7 @@
      "items": [
       "D595"
      ],
-     "rationale": "Unchanged 2: The Constitutional Court review keeps a formal step open on a closed topic. Held at 2 (W12 reviewer-approved level); the window stays closed because the decision was taken on 25 Nov. History (W9–W12): 2, 3, 1, 2."
+     "rationale": "Unchanged 2: The Constitutional Court review keeps a formal step open on a closed topic. Held at 2 (W12 reviewer-approved level); the window stays closed because the decision was taken on 25 Nov. History (W9–W12): 2, 3, 1, 2. Reviewer (13 Dec): rejected."
     },
     {
      "topic": "T09",
@@ -6771,7 +6789,7 @@
      "proposed": 2,
      "concepts": [],
      "items": [],
-     "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W12). W12 review: approve at 2.  History (W9–W12): 2, 3, 2, 2."
+     "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W12). W12 review: approve at 2.  History (W9–W12): 2, 3, 2, 2. Reviewer (13 Dec): set to 1."
     },
     {
      "topic": "T16",
@@ -6798,7 +6816,7 @@
      "proposed": 2,
      "concepts": [],
      "items": [],
-     "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W12). W12 review: approve at 2.  History (W9–W12): 1, 1, 2, 2."
+     "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W12). W12 review: approve at 2.  History (W9–W12): 1, 1, 2, 2. Reviewer (13 Dec): set to 1."
     },
     {
      "topic": "T19",
@@ -6807,7 +6825,7 @@
      "proposed": 2,
      "concepts": [],
      "items": [],
-     "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W11). W12 review: approve at 2.  History (W9–W12): 1, 1, 2, 2."
+     "rationale": "Unchanged 2: No new items this week; carried under the two-week rule (last items in W11). W12 review: approve at 2.  History (W9–W12): 1, 1, 2, 2. Reviewer (13 Dec): set to 1."
     },
     {
      "topic": "T21",
@@ -6844,7 +6862,7 @@
       "D589",
       "D590"
      ],
-     "rationale": "Unchanged 3: CPI at 4.8% joins the activity data (Imacec −1.7%) and the stagflation diagnosis from four economists. Held at 3; the Central Bank's 15 Dec meeting and the IPoM are the next events. History (W9–W12): –, 3, 3, 3."
+     "rationale": "Unchanged 3: CPI at 4.8% joins the activity data (Imacec −1.7%) and the stagflation diagnosis from four economists. Held at 3; the Central Bank's 15 Dec meeting and the IPoM are the next events. History (W9–W12): –, 3, 3, 3. Reviewer (13 Dec): set to 2."
     },
     {
      "topic": "T22",
@@ -7148,7 +7166,7 @@
      "items": [
       "D566"
      ],
-     "rationale": "For: Changed 1 to 1: Why coalition or vote: Parisi (PDG) proposed chemical castration, lifelong monitoring and a public registry for sex offenders after the Rabat accusation failed; no bill or text. A party leader's proposal from one programme; would rise with a bill filed."
+     "rationale": "For: Changed 1 to 1: Why coalition or vote: Parisi (PDG) proposed chemical castration, lifelong monitoring and a public registry for sex offenders after the Rabat accusation failed; no bill or text. A party leader's proposal from one programme; would rise with a bill filed. Reviewer (13 Dec): set to 2."
     },
     {
      "id": "W13-T06-Problem-salience",
@@ -7159,7 +7177,7 @@
      "items": [
       "D588"
      ],
-     "rationale": "For: Changed 2 to 1: Why salience: in Cadem's year review 41% name economic stagnation and 10% unemployment as the top news of 2026. One poll, one new data point; CEP's rise from 18% to 35% (W12) is carried and not counted again."
+     "rationale": "For: Changed 2 to 1: Why salience: in Cadem's year review 41% name economic stagnation and 10% unemployment as the top news of 2026. One poll, one new data point; CEP's rise from 18% to 35% (W12) is carried and not counted again. Reviewer (13 Dec): set to 2."
     },
     {
      "id": "W13-T06-Politics-government-intention",
@@ -7258,7 +7276,7 @@
      "items": [
       "D595"
      ],
-     "rationale": "For: Changed 1 to 2: Why coalition or vote: the Constitutional Court's plenary was scheduled to review three requerimientos on 9–10 Dec: 37 deputies of Republicanos, PNL, Partido Cristiano and PDG against the regional fondos espejo glosa, 55 deputies against the INDH allocation and the executive against about 20 glosas. It is a formal step that keeps the Budget dispute on the agenda although the Budget was dispatched on 25 Nov; the direction for the topic (a challenge to Congress's changes) is ambiguous and the result is unknown. One source plus Kaiser's remark on the INDH."
+     "rationale": "For: Changed 1 to 2: Why coalition or vote: the Constitutional Court's plenary was scheduled to review three requerimientos on 9–10 Dec: 37 deputies of Republicanos, PNL, Partido Cristiano and PDG against the regional fondos espejo glosa, 55 deputies against the INDH allocation and the executive against about 20 glosas. It is a formal step that keeps the Budget dispute on the agenda although the Budget was dispatched on 25 Nov; the direction for the topic (a challenge to Congress's changes) is ambiguous and the result is unknown. One source plus Kaiser's remark on the INDH. Reviewer (13 Dec): rejected."
     },
     {
      "id": "W13-T21-Problem-feedback",
