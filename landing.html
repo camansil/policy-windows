@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Policy windows: the right moment for evidence</title>
+<meta name="description" content="A policy window is the short stretch of time when a problem is recognised, politics is ready to act and a solution is at hand. The Policy Window Monitor watches for them every week in Latin America.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0f1e2e;
+  --ink-2: #1b2f44;
+  --paper: #f3f5f2;
+  --paper-2: #e6ebe6;
+  --text: #16212c;
+  --text-2: #4a5563;
+  --problem: #e9a23b;
+  --politics: #4a7bea;
+  --policy: #26a37c;
+  --light: #fff1c4;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --measure: 66ch;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--text); font: 400 19px/1.62 var(--body); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--light); outline-offset: 3px; border-radius: 4px; }
+.paper :focus-visible { outline-color: var(--politics); }
+.wrap { width: min(1160px, 100% - 48px); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; margin: 0; }
+h2 { font-size: clamp(32px, 4.4vw, 52px); max-width: 18ch; }
+h3 { font-size: 24px; font-weight: 600; letter-spacing: -0.01em; }
+p { margin: 0; max-width: var(--measure); }
+.lede { font-size: 22px; line-height: 1.55; color: var(--text-2); }
+
+/* ---------- hero ---------- */
+.hero { background: var(--ink); color: #eef2f4; position: relative; overflow: hidden; isolation: isolate; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding-block: 22px; font: 600 16px/1 var(--display); position: relative; z-index: 2; }
+.brand { display: flex; gap: 10px; align-items: center; text-decoration: none; }
+.brand-mark { display: inline-grid; gap: 3px; }
+.brand-mark span { display: block; height: 3px; border-radius: 2px; }
+.brand-mark span:nth-child(1) { width: 22px; background: var(--problem); }
+.brand-mark span:nth-child(2) { width: 22px; background: var(--politics); }
+.brand-mark span:nth-child(3) { width: 22px; background: var(--policy); }
+.topbar nav { display: flex; gap: 22px; }
+.topbar nav a { text-decoration: none; color: #c9d3db; }
+.topbar nav a:hover { color: #fff; }
+.hero-copy { position: relative; z-index: 2; padding-top: clamp(24px, 5vh, 64px); padding-bottom: 8px; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px 56px; align-items: end; }
+.hero h1 { font-size: clamp(40px, 5.6vw, 82px); max-width: 13ch; }
+.hero .lede { color: #c3ccd4; max-width: 42ch; font-size: 20px; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+.btn { font: 600 17px/1 var(--display); text-decoration: none; padding: 16px 22px; border-radius: 999px; display: inline-block; }
+.btn-light { background: var(--light); color: var(--ink); }
+.btn-light:hover { background: #fff; }
+.btn-ghost { color: #eef2f4; box-shadow: inset 0 0 0 1.5px rgba(238, 242, 244, .45); }
+.btn-ghost:hover { box-shadow: inset 0 0 0 1.5px #eef2f4; }
+.streams { display: block; width: 100%; height: auto; max-height: 46vh; margin-top: 0; position: relative; z-index: 1; }
+.streams .s { fill: none; stroke-width: 7; stroke-linecap: round; }
+.streams .s1 { stroke: var(--problem); } .streams .s2 { stroke: var(--politics); } .streams .s3 { stroke: var(--policy); }
+.streams .lbl { font: 600 15px var(--display); }
+.streams .win { fill: url(#glow); }
+.streams .win-edge { stroke: var(--light); stroke-width: 1.5; fill: none; opacity: .85; }
+.streams .win-lbl { font: 600 16px var(--display); fill: var(--light); }
+@media (prefers-reduced-motion: no-preference) {
+  .streams .s { stroke-dasharray: 1600; stroke-dashoffset: 1600; animation: draw 2.4s cubic-bezier(.6,.05,.3,1) forwards; }
+  .streams .s2 { animation-delay: .25s; } .streams .s3 { animation-delay: .5s; }
+  .streams .window { opacity: 0; animation: open 1.2s ease-out 2.1s forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes open { from { opacity: 0; transform: scaleY(.6); } to { opacity: 1; transform: scaleY(1); } }
+  .streams .window { transform-origin: 70% 50%; transform-box: fill-box; }
+}
+.legend-m { display: none; gap: 16px; font: 600 14px/1 var(--display); padding-top: 10px; position: relative; z-index: 2; }
+.legend-m span::before { content: ""; display: inline-block; width: 14px; height: 4px; border-radius: 2px; background: var(--c); margin-right: 6px; vertical-align: middle; }
+.live { position: relative; z-index: 2; border-top: 1px solid rgba(238, 242, 244, .14); padding-block: 18px 26px; font: 400 16px/1.5 var(--display); color: #c3ccd4; display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: baseline; }
+.live b { color: #fff; font-weight: 600; }
+.live a { color: var(--light); }
+.live .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--light); margin-right: 8px; box-shadow: 0 0 0 4px rgba(255, 241, 196, .18); }
+
+/* ---------- light sections ---------- */
+section.paper { padding-block: clamp(72px, 11vw, 132px); }
+section.paper + section.paper { padding-top: 0; }
+.split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 88px); align-items: start; }
+.split > div > p + p { margin-top: 18px; }
+.split h2 + p { margin-top: 24px; }
+
+/* time comparison */
+.timecmp { background: #fff; border-radius: 18px; padding: 30px 30px 26px; display: grid; gap: 26px; }
+.trow { display: grid; gap: 10px; }
+.tlabel { font: 600 17px/1.3 var(--display); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.tlabel span { font-weight: 400; color: var(--text-2); }
+.track { height: 34px; border-radius: 8px; background: var(--paper-2); position: relative; overflow: hidden; }
+.bar-study { position: absolute; inset: 0 0 0 0; background: repeating-linear-gradient(90deg, #c9d2cb 0 calc(100%/36 - 2px), transparent calc(100%/36 - 2px) calc(100%/36)); }
+.bar-window { position: absolute; top: 0; bottom: 0; left: 62%; width: max(6px, calc(100% * 8 / 1095)); background: var(--ink); }
+.bar-window::after { content: ""; position: absolute; inset: -4px -10px; border-radius: 6px; box-shadow: 0 0 0 2px var(--problem); }
+.tcap { font-size: 16px; color: var(--text-2); }
+.tcap b { color: var(--text); font-weight: 600; }
+
+/* the three streams */
+.streamlist { margin-top: 48px; display: grid; gap: 0; border-top: 1px solid var(--paper-2); }
+.stream { display: grid; grid-template-columns: 220px minmax(0, 1fr) minmax(0, 1fr); gap: 20px 40px; padding-block: 34px; border-bottom: 1px solid var(--paper-2); align-items: start; }
+.stream h3 { display: flex; align-items: center; gap: 14px; }
+.stream h3::before { content: ""; width: 34px; height: 7px; border-radius: 4px; background: var(--c); flex: none; }
+.stream .q { font: 600 22px/1.3 var(--display); letter-spacing: -0.01em; }
+.stream .what { font-size: 17px; color: var(--text-2); }
+.stream.you { background: linear-gradient(90deg, rgba(38, 163, 124, .09), transparent 70%); }
+.stream .you-tag { display: inline-block; margin-top: 10px; font: 600 14px/1 var(--display); color: #136b50; }
+
+/* levels and lifecycle */
+.dark { background: var(--ink); color: #eef2f4; padding-block: clamp(72px, 11vw, 132px); }
+.dark .lede { color: #c3ccd4; }
+.grid-levels { margin-top: 48px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; }
+.matrix { display: grid; grid-template-columns: 44px repeat(4, 1fr); grid-template-rows: repeat(4, 1fr) 40px; gap: 5px; aspect-ratio: 1.15; max-width: 480px; font: 600 14px var(--display); }
+.matrix .c { border-radius: 6px; background: var(--ink-2); }
+.matrix .c.w { background: var(--light); }
+.matrix .c.one { background: #2b4560; }
+.matrix .ax { display: grid; place-items: center; color: #9fb0bf; }
+.matrix .axy { writing-mode: vertical-rl; transform: rotate(180deg); }
+.axes-cap { font: 400 15px/1.5 var(--display); color: #9fb0bf; margin-top: 12px; max-width: 480px; }
+.axes-cap b { color: var(--light); font-weight: 600; }
+.lifecycle { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.lifecycle li { display: grid; grid-template-columns: 26px 1fr; gap: 16px; padding-bottom: 26px; position: relative; }
+.lifecycle li::before { content: ""; width: 14px; height: 14px; border-radius: 50%; margin-top: 7px; margin-left: 6px; background: var(--d, #4b6479); }
+.lifecycle li:not(:last-child)::after { content: ""; position: absolute; left: 12px; top: 28px; bottom: 2px; width: 2px; background: #2b4560; }
+.lifecycle b { font: 600 20px/1.3 var(--display); display: block; }
+.lifecycle span { color: #c3ccd4; font-size: 17px; display: block; margin-top: 4px; }
+
+/* audiences */
+.aud { margin-top: 48px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+.aud h3 { font-size: 22px; }
+.aud p { margin-top: 10px; font-size: 17px; color: var(--text-2); }
+.aud .k { font: 600 15px/1 var(--display); color: var(--text-2); margin-top: 14px; display: block; }
+
+/* weekly rhythm */
+.rhythm { margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; counter-reset: d; }
+.rhythm li { list-style: none; padding: 22px 24px 0 0; border-top: 3px solid var(--ink); }
+.rhythm li:last-child { border-top-color: var(--problem); }
+.rhythm .day { font: 800 30px/1 var(--display); letter-spacing: -0.02em; }
+.rhythm p { margin-top: 10px; font-size: 17px; color: var(--text-2); }
+
+
+/* countries */
+.countries { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 12px; }
+.country { font: 600 18px/1 var(--display); padding: 14px 18px; border-radius: 999px; background: #fff; display: flex; gap: 10px; align-items: center; }
+.country small { font: 400 15px/1 var(--display); color: var(--text-2); }
+.country.live-c { background: var(--ink); color: #fff; text-decoration: none; }
+.country.live-c small { color: var(--light); }
+
+/* closing */
+.closing { background: var(--ink); color: #eef2f4; padding-block: clamp(80px, 12vw, 140px); position: relative; overflow: hidden; }
+.closing::before { content: ""; position: absolute; top: 0; bottom: 0; left: 68%; width: 120px; background: linear-gradient(90deg, transparent, rgba(255, 241, 196, .16), transparent); }
+.closing h2 { max-width: 16ch; position: relative; }
+.closing .lede { margin-top: 22px; color: #c3ccd4; position: relative; }
+.closing .cta-row { position: relative; }
+footer { background: var(--ink); color: #9fb0bf; font: 400 15px/1.6 var(--display); padding-block: 26px 40px; border-top: 1px solid rgba(238, 242, 244, .12); }
+footer p { max-width: 90ch; }
+footer p + p { margin-top: 6px; }
+
+@media (max-width: 900px) {
+  .split, .grid-levels, .hero-copy { grid-template-columns: 1fr; }
+  .streams { max-height: none; }
+  .stream { grid-template-columns: 1fr; gap: 10px; }
+  .aud { grid-template-columns: 1fr; gap: 30px; }
+  .rhythm { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 26px; }
+  .topbar nav a:not(:last-child) { display: none; }
+}
+@media (max-width: 560px) {
+  body { font-size: 17.5px; }
+  .lede { font-size: 19px; }
+  .rhythm { grid-template-columns: 1fr; }
+  .timecmp { padding: 22px 18px; }
+  .streams { height: 230px; }
+  .streams .lbl { display: none; }
+  .streams .win-lbl { font-size: 22px; }
+  .legend-m { display: flex; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap topbar">
+    <a class="brand" href="landing.html"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>Policy Window Monitor</a>
+    <nav aria-label="Page">
+      <a href="#streams">The three streams</a>
+      <a href="#timing">When to act</a>
+      <a href="index.html">Open the monitor</a>
+    </nav>
+  </div>
+
+  <div class="wrap hero-copy">
+    <h1>Policy changes when three streams meet. The moment doesn't last.</h1>
+    <div>
+    <p class="lede">A policy window is the short stretch of time when a problem is recognised, politics is ready to act and a solution is at hand. We watch for these windows every week, so that evidence arrives while a decision can still be made.</p>
+    <div class="cta-row">
+      <a class="btn btn-light" href="index.html">See this week in Chile</a>
+      <a class="btn btn-ghost" href="#streams">How a window opens</a>
+    </div>
+    </div>
+  </div>
+
+  <svg class="streams" viewBox="0 0 1440 360" role="img" aria-labelledby="streams-t streams-d" preserveAspectRatio="xMaxYMid slice">
+    <title id="streams-t">Three streams converging into a policy window</title>
+    <desc id="streams-d">The problem, politics and policy streams run separately, meet for a short stretch where a window opens, and then drift apart again.</desc>
+    <defs>
+      <linearGradient id="glow" x1="0" x2="1">
+        <stop offset="0" stop-color="#fff1c4" stop-opacity="0"/>
+        <stop offset=".5" stop-color="#fff1c4" stop-opacity=".30"/>
+        <stop offset="1" stop-color="#fff1c4" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <g class="window">
+      <rect class="win" x="930" y="20" width="200" height="320"/>
+      <line class="win-edge" x1="970" y1="40" x2="970" y2="320"/>
+      <line class="win-edge" x1="1090" y1="40" x2="1090" y2="320"/>
+      <text class="win-lbl" x="1030" y="34" text-anchor="middle">the window</text>
+    </g>
+    <path class="s s1" d="M-20 70 C 200 40, 380 130, 560 100 S 870 130, 970 176 L 1090 176 C 1190 176, 1300 60, 1460 90"/>
+    <path class="s s2" d="M-20 190 C 180 230, 360 150, 560 200 S 880 176, 970 188 L 1090 188 C 1190 188, 1320 270, 1460 240"/>
+    <path class="s s3" d="M-20 300 C 220 330, 420 250, 600 290 S 880 214, 970 200 L 1090 200 C 1190 200, 1340 320, 1460 300"/>
+    <text class="lbl" x="40" y="52" fill="#e9a23b">Problems</text>
+    <text class="lbl" x="40" y="172" fill="#4a7bea">Politics</text>
+    <text class="lbl" x="40" y="282" fill="#26a37c">Policies</text>
+  </svg>
+
+  <div class="wrap legend-m" aria-hidden="true"><span style="--c: var(--problem)">Problems</span><span style="--c: var(--politics)">Politics</span><span style="--c: var(--policy)">Policies</span></div>
+  <div class="wrap live" id="live" hidden></div>
+</header>
+
+<main>
+  <section class="paper">
+    <div class="wrap split">
+      <div>
+        <h2>Evidence takes years. Windows last weeks.</h2>
+        <p class="lede" style="margin-top:24px">A rigorous study can take one to three years. The chance to use it in a decision can open and close in a few days.</p>
+      </div>
+      <div>
+        <div class="timecmp" role="img" aria-label="A three-year study shown as a long bar; an eight-day policy window shown as a thin slice of it.">
+          <div class="trow">
+            <div class="tlabel">A typical evaluation <span>up to 36 months</span></div>
+            <div class="track"><div class="bar-study"></div></div>
+          </div>
+          <div class="trow">
+            <div class="tlabel">Chile's fuel-price window <span>8 days</span></div>
+            <div class="track"><div class="bar-window"></div></div>
+          </div>
+          <p class="tcap">In November 2026 Chile's truckers blocked highways over rising fuel prices. <b>Eight days after the first stoppage, Congress had passed a law on fuel prices.</b> Whoever had evidence on fuel subsidies had a week to be heard.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="paper" id="streams">
+    <div class="wrap">
+      <h2>Three streams, usually apart</h2>
+      <p class="lede" style="margin-top:24px">John Kingdon's multiple streams framework explains why some issues suddenly move while others wait for decades. Problems, politics and policy ideas each follow their own course. Change becomes likely when they meet.</p>
+      <div class="streamlist">
+        <div class="stream" style="--c: var(--problem)">
+          <h3>Problems</h3>
+          <p class="q">Is the issue seen as a problem that needs action?</p>
+          <p class="what">A shocking event, an indicator that jumps, a policy that visibly fails, an issue that tops the polls.</p>
+        </div>
+        <div class="stream" style="--c: var(--politics)">
+          <h3>Politics</h3>
+          <p class="q">Can politics act on it now?</p>
+          <p class="what">The national mood, the government's priorities, the votes in Congress, a cabinet change, organised pressure from unions, guilds or movements.</p>
+        </div>
+        <div class="stream you" style="--c: var(--policy)">
+          <h3>Policies</h3>
+          <p class="q">Is there a solution ready to use?</p>
+          <p class="what">Proposals that have been worked out, costed and tested. This stream is where research and evidence come in.<span class="you-tag">This is where you come in.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark" id="timing">
+    <div class="wrap">
+      <h2>When is the right time?</h2>
+      <p class="lede" style="margin-top:24px">Each week we rate the problem and politics streams for every topic, from 0 (no signal) to 3 (strong signal). When both reach 2 or more in the same week, a window may be open.</p>
+      <div class="grid-levels">
+        <div>
+          <div class="matrix" aria-hidden="true">
+            <div class="ax axy" style="grid-row:1/5;grid-column:1">Politics 0 to 3</div>
+            <div class="c one" style="grid-row:1;grid-column:2"></div><div class="c one" style="grid-row:1;grid-column:3"></div><div class="c w" style="grid-row:1;grid-column:4"></div><div class="c w" style="grid-row:1;grid-column:5"></div>
+            <div class="c one" style="grid-row:2;grid-column:2"></div><div class="c one" style="grid-row:2;grid-column:3"></div><div class="c w" style="grid-row:2;grid-column:4"></div><div class="c w" style="grid-row:2;grid-column:5"></div>
+            <div class="c" style="grid-row:3;grid-column:2"></div><div class="c" style="grid-row:3;grid-column:3"></div><div class="c one" style="grid-row:3;grid-column:4"></div><div class="c one" style="grid-row:3;grid-column:5"></div>
+            <div class="c" style="grid-row:4;grid-column:2"></div><div class="c" style="grid-row:4;grid-column:3"></div><div class="c one" style="grid-row:4;grid-column:4"></div><div class="c one" style="grid-row:4;grid-column:5"></div>
+            <div class="ax" style="grid-row:5;grid-column:2/6">Problem 0 to 3</div>
+          </div>
+          <p class="axes-cap"><b>Light squares:</b> both streams at 2 or 3, a potential window. Darker squares: one stream is moving, so the topic is worth watching.</p>
+        </div>
+        <ol class="lifecycle">
+          <li style="--d: #4b6479"><div><b>Watch</b><span>One stream is moving. A strike, a poll or a bill puts the topic on the radar.</span></div></li>
+          <li style="--d: var(--problem)"><div><b>Window opening</b><span>The second stream starts to move. This is the moment to get evidence ready.</span></div></li>
+          <li style="--d: var(--light)"><div><b>Window open</b><span>Problem and politics are both strong. Decisions are being drafted and voted.</span></div></li>
+          <li style="--d: #8a9aa8"><div><b>Closed</b><span>A decision was taken, the attempt failed, or attention moved on. Some windows reopen later, for example when a new law needs its regulations.</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="paper">
+    <div class="wrap">
+      <h2>Who it is for</h2>
+      <div class="aud">
+        <div>
+          <h3>Researchers and evidence producers</h3>
+          <p>Know which of your findings are about to matter, and to whom, before the debate is over.</p>
+          <span class="k">Start with the Topics view</span>
+        </div>
+        <div>
+          <h3>Decision-makers and their teams</h3>
+          <p>See which issues are converging this week and what evidence exists for each, in one short read.</p>
+          <span class="k">Start with the Overview</span>
+        </div>
+        <div>
+          <h3>Funders and knowledge brokers</h3>
+          <p>Time briefs, convenings and rapid reviews to the weeks when they can change a decision.</p>
+          <span class="k">Start with the Weekly report</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="paper">
+    <div class="wrap">
+      <h2>Every week, read and reviewed</h2>
+      <p class="lede" style="margin-top:24px">An AI-assisted reading of television, radio, podcasts, newspapers, polls and Congress, checked by a second model and reviewed by a person before anything is published.</p>
+      <ol class="rhythm">
+        <li><span class="day">Thursday</span><p>The week's political programmes and podcasts are read and coded.</p></li>
+        <li><span class="day">Friday</span><p>Newspapers, polls, official data and Congress are added, and both streams are rated for each topic.</p></li>
+        <li><span class="day">Friday evening</span><p>A reviewer approves, changes or rejects every rating, with notes.</p></li>
+        <li><span class="day">Saturday</span><p>The week is published, with what changed and the dates coming up.</p></li>
+      </ol>
+      <div class="countries">
+        <a class="country live-c" href="index.html">Chile <small>weekly since September 2026</small></a>
+        <span class="country">Colombia <small>pilot in preparation</small></span>
+        <span class="country">Brazil <small>coming soon</small></span>
+        <span class="country">Mexico <small>coming soon</small></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <h2>Bring evidence while the window is open.</h2>
+      <p class="lede">See which topics are converging in Chile this week, what changed and what is coming up.</p>
+      <div class="cta-row">
+        <a class="btn btn-light" href="index.html">Open the monitor</a>
+        <a class="btn btn-ghost" href="index.html#method">Read the method</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Based on John W. Kingdon, <i>Agendas, Alternatives, and Public Policies</i> (1984). A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal.</p>
+    <p>Policy Window Monitor, a pilot for Latin America and the Caribbean.</p>
+  </div>
+</footer>
+
+<script src="data/chile-2026-11.js"></script>
+<script>
+(function () {
+  var D = window.PWM_DATA, el = document.getElementById("live");
+  if (!D || !D.topics || !el) return;
+  var open = D.topics.filter(function (t) { return t.status === "problem" || t.status === "political"; });
+  var week = (D.weeks || []).filter(function (w) { return w.id === D.meta.latestWeek; })[0];
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  el.innerHTML = '<span><span class="dot" aria-hidden="true"></span><b>Chile this week' + (week ? " (" + esc(week.label) + ")" : "") + ":</b> " +
+    (open.length ? open.length + " potential window" + (open.length === 1 ? "" : "s") + ": " + open.map(function (t) { return esc(t.short); }).join(", ") : "no potential window") +
+    '</span><a href="index.html">See the full week</a>';
+  el.hidden = false;
+})();
+</script>
+</body>
+</html>
