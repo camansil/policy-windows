@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monitor de Ventanas de Oportunidad — Chile</title>
+<meta name="description" content="Monitor semanal de las probables ventanas de oportunidad para las políticas públicas en América Latina y el Caribe, comenzando por Chile.">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=6b48e625">
+</head>
+<body>
+<div class="viz-root">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#overview">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-text">Policy Window Monitor</span>
+      </a>
+      <a class="header-link" href="landing-es.html">¿Qué es una ventana de oportunidad?</a>
+      <span class="lang-switch" role="group" aria-label="Idioma"><a href="index.html" hreflang="en" lang="en" title="English" data-lang-link>EN</a><span aria-hidden="true">|</span><span aria-current="page">ES</span></span>
+      <div class="country">
+        <label for="country-select" class="sr-only">País</label>
+        <select id="country-select" aria-label="País">
+          <option value="CL" selected>Chile</option>
+          <option value="CO">Colombia (piloto en preparación)</option>
+          <option disabled>México (próximamente)</option>
+          <option disabled>Brasil (próximamente)</option>
+        </select>
+      </div>
+    </div>
+    <nav class="wrap tabs" aria-label="Vistas">
+      <a href="#overview" data-view="overview">Panorama <span class="tab-sub">para quienes deciden</span></a>
+      <a href="#report" data-view="report">Reporte semanal <span class="tab-sub">qué cambió</span></a>
+      <a href="#topics" data-view="topics">Temas <span class="tab-sub">para quienes producen evidencia</span></a>
+      <a href="#method" data-view="method">Metodología</a>
+      <a href="#data" data-view="data">Datos</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <div class="run-banner" id="run-banner"></div>
+
+    <!-- PANORAMA -->
+    <section class="view" id="view-overview" aria-labelledby="h-overview">
+      <div class="hero">
+        <div class="hero-text">
+          <h1 id="h-overview" class="lead-title">Ventanas de oportunidad en <span data-country>Chile</span>, semana a semana</h1>
+          <p class="lead">Las políticas públicas tienden a cambiar cuando coinciden tres cosas: un problema que se percibe como urgente, condiciones políticas que permiten actuar y una solución lista para usar (las <i>corrientes múltiples</i> de Kingdon). Cada semana este monitor lee las noticias, los programas políticos, las encuestas, los indicadores y el Congreso de <span data-country>Chile</span>, y califica las dos primeras para cada tema de la agenda. Cuando ambas son fuertes al mismo tiempo, puede haber una <b>ventana de oportunidad</b> abierta: un breve período en que un cambio es más probable.</p>
+          <ol class="howto">
+            <li><span class="howto-k">Corriente del problema</span>¿Se percibe el tema como un problema? Hechos, datos, informes, atención pública. Se califica de 0 a 3.</li>
+            <li><span class="howto-k">Corriente política</span>¿Puede la política actuar al respecto? Planes del gobierno, votaciones, aprobación, presión organizada. Se califica de 0 a 3.</li>
+            <li><span class="howto-k">Ventana potencial</span>Ambas corrientes en 2 o 3 en la misma semana.</li>
+          </ol>
+        </div>
+        <aside class="hero-now" id="hero-now" aria-label="Esta semana de un vistazo"></aside>
+      </div>
+
+      <article class="panel" id="map-panel">
+        <div class="map-layout">
+          <div class="map-main">
+            <h2>Dónde están las ventanas</h2>
+            <div class="legend" id="map-legend"></div>
+            <div class="map-wrap">
+              <div class="map-y-title"><span>Corriente política →</span></div>
+              <div class="map" id="window-map" role="group" aria-label="Mapa de ventanas: temas según su nivel de problema y de política"></div>
+            </div>
+            <div class="map-x-title">Corriente del problema →</div>
+            <p class="map-swipe">Deslice hacia la izquierda para ver los temas con señales más débiles.</p>
+          </div>
+          <div class="map-explain">
+            <h3>Cómo leer el mapa</h3>
+            <p>Cada etiqueta es un tema, ubicado según sus dos niveles de esta semana.</p>
+            <p><b>Más a la derecha:</b> el tema se percibe con más claridad como un problema.<br><b>Más arriba:</b> la política está más dispuesta a actuar.</p>
+            <p>La <b>esquina superior derecha sombreada</b> reúne las ventanas potenciales. Los temas con una corriente fuerte quedan <b>en observación</b>: allí una ventana puede abrirse rápidamente si la otra corriente se mueve.</p>
+            <p>Haga clic en un tema para ver por qué está ahí.</p>
+          </div>
+        </div>
+      </article>
+
+      <section aria-labelledby="h-windows">
+        <h2 id="h-windows" class="section-title">Ventanas potenciales esta semana</h2>
+        <p class="section-sub" id="windows-sub"></p>
+        <div class="window-grid" id="window-cards"></div>
+      </section>
+
+      <article class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>Señales del problema y de la política, semana a semana</h2>
+            <p class="panel-sub">Cada celda muestra el nivel del problema (arriba) y de la política (abajo) en esa semana. Las celdas rayadas no se observaron.</p>
+          </div>
+          <div class="seg" role="group" aria-label="Ordenar temas">
+            <button type="button" class="seg-btn is-on" data-sort="status">Por estado</button>
+            <button type="button" class="seg-btn" data-sort="ministry">Por ministerio</button>
+          </div>
+        </div>
+        <div class="legend" id="level-legend"></div>
+        <div class="weekly-scroll"><table class="weekly" id="weekly"></table></div>
+      </article>
+
+      <article class="panel">
+        <h2>Puntos de decisión próximos: ¿cuándo podría aprovecharse o cerrarse una ventana?</h2>
+        <p class="panel-sub">Una ventana es breve. Los momentos programados, como votaciones, plazos, publicaciones de datos y aniversarios, son cuando un tema que es ventana potencial o está en observación puede decidirse o perder su oportunidad. La lista muestra las próximas cuatro semanas; la línea de tiempo, los meses que vienen. Haga clic en un tema para abrirlo.</p>
+        <ul class="next-list" id="next-list"></ul>
+        <details class="table-view"><summary>Mostrar la línea de tiempo</summary><div id="calendar" class="chart"></div></details>
+      </article>
+
+      <section class="explore" aria-labelledby="h-explore">
+        <h2 id="h-explore" class="section-title">Explorar los temas</h2>
+        <div class="explore-grid">
+          <a class="explore-card" href="#topics" data-mode="agenda"><span class="explore-k">En la agenda ahora</span><span class="explore-n" id="n-agenda"></span><span>Temas con una ventana potencial o con una corriente fuerte esta semana.</span></a>
+          <a class="explore-card" href="#topics" data-mode="all"><span class="explore-k">Todos los temas</span><span class="explore-n" id="n-all"></span><span>Todos los temas que sigue el monitor, abiertos o cerrados, y qué tan cerca de la agenda está cada uno.</span></a>
+          <a class="explore-card" href="#report"><span class="explore-k">Reporte semanal</span><span class="explore-n" id="n-week"></span><span>Qué cambió desde la semana pasada, tema por tema, con la evidencia detrás de cada nivel.</span></a>
+        </div>
+      </section>
+
+      <div class="two-col">
+        <article class="panel">
+          <h2>Aprobación del gobierno: bajo 30% en ambas encuestas</h2>
+          <p class="panel-sub">Aprobación (línea continua) y desaprobación (línea discontinua), en %, según la fecha de publicación de cada encuesta. Una aprobación baja debilita las ventanas que dependen del Ejecutivo.</p>
+          <div class="legend" id="approval-legend"></div>
+          <div id="approval" class="chart"></div>
+          <details class="table-view"><summary>Mostrar como tabla</summary><div id="approval-table"></div></details>
+        </article>
+        <article class="panel">
+          <h2>Contexto del país</h2>
+          <div id="context" class="context-grid one"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TEMAS -->
+    <section class="view" id="view-topics" aria-labelledby="h-topics" hidden>
+      <h1 id="h-topics" class="lead-title">Temas</h1>
+      <div class="seg big" role="group" aria-label="Qué temas" id="topic-mode">
+        <button type="button" class="seg-btn" data-mode="agenda">En la agenda ahora</button>
+        <button type="button" class="seg-btn" data-mode="all">Todos los temas</button>
+      </div>
+      <p class="lead" id="topics-lead"></p>
+
+      <div class="gaps" id="gaps"></div>
+
+      <div class="filters" role="group" aria-label="Filtrar temas">
+        <div class="chip-row" id="status-filter"></div>
+        <div class="filter-right">
+          <label class="sr-only" for="ministry-filter">Ministerio</label>
+          <select id="ministry-filter"></select>
+          <label class="sr-only" for="topic-search">Buscar temas</label>
+          <input id="topic-search" type="search" placeholder="Buscar temas, personas, ideas">
+        </div>
+      </div>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <!-- REPORTE SEMANAL -->
+    <section class="view" id="view-report" aria-labelledby="h-report" hidden>
+      <h1 id="h-report" class="lead-title">Qué cambió desde la semana pasada</h1>
+      <div id="report-body"></div>
+    </section>
+
+    <!-- COLOMBIA -->
+    <section class="view" id="view-colombia" aria-labelledby="h-colombia" hidden>
+      <h1 id="h-colombia" class="lead-title">Colombia: piloto en preparación</h1>
+      <article class="panel"><p>El monitor seguirá a Colombia con el mismo método que a Chile: una lista de fuentes del país (prensa, radio y televisión, programas políticos, encuestas, indicadores, Congreso y Ejecutivo), calificaciones semanales de la corriente del problema y de la corriente política para cada tema, y la revisión de una persona que conoce el país.</p>
+      <p>Ya existe un primer borrador de la lista de fuentes, que está revisando una persona en Colombia. Los resultados semanales aparecerán aquí una vez revisadas las primeras ejecuciones.</p>
+      <p><a href="#overview" id="back-chile">Volver a Chile</a></p></article>
+    </section>
+
+    <section class="view" id="view-method" aria-labelledby="h-method" hidden>
+      <h1 id="h-method" class="lead-title">Cómo funciona el monitor</h1>
+      <div id="method"></div>
+    </section>
+
+    <!-- DATOS -->
+    <section class="view" id="view-data" aria-labelledby="h-data" hidden>
+      <h1 id="h-data" class="lead-title">Datos de esta ejecución</h1>
+      <p class="lead">Todos los ítems validados y las calificaciones son abiertos. Los archivos están en la carpeta <code>data/</code> del repositorio. Los archivos y la tabla de ítems codificados están en inglés, el idioma de trabajo del monitor; las citas se mantienen en su idioma original.</p>
+      <ul class="downloads">
+        <li><a href="data/chile-2026-11.json">chile-2026-11.json</a> <span>Ejecución completa: temas, niveles semanales, ventanas, revisiones de políticas, calendario, encuestas, ítems codificados</span></li>
+        <li><a href="data/topics.csv">topics.csv</a> <span>Tabla resumen de temas</span></li>
+        <li><a href="data/coded-items.csv">coded-items.csv</a> <span>Todos los ítems codificados con sus fuentes, contexto y citas</span></li>
+      </ul>
+      <article class="panel">
+        <div class="panel-head">
+          <h2>Ítems codificados</h2>
+          <div class="filter-right">
+            <label class="sr-only" for="item-topic">Tema</label>
+            <select id="item-topic"></select>
+            <label class="sr-only" for="item-stream">Corriente</label>
+            <select id="item-stream">
+              <option value="">Todas las corrientes</option><option value="Problem">Problema</option><option value="Politics">Política</option><option value="Policy">Políticas</option>
+            </select>
+          </div>
+        </div>
+        <div class="items-scroll"><table class="items" id="items"></table></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap" id="footer"></div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="drawer" id="drawer" aria-modal="true" role="dialog" aria-labelledby="drawer-title" hidden>
+    <button type="button" class="drawer-close" id="drawer-close" aria-label="Cerrar">×</button>
+    <div id="drawer-body"></div>
+  </aside>
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+</div>
+<script src="data/chile-2026-11.js?v=09ae2980"></script>
+<script src="data/cl-es.js?v=4369f0d3"></script>
+<script src="assets/i18n-es.js?v=a0effc07"></script>
+<script src="assets/app.js?v=5362e41b"></script>
+</body>
+</html>

@@ -19,8 +19,12 @@ The reviewers' back end (source logs, leads, Signal Review page, runbook) is in 
 
 ```
 index.html                    the site (no build step)
+index-es.html                 the site in Spanish (same app.js, plus the two Spanish files below)
 assets/style.css              styles (light and dark)
 assets/app.js                 rendering and interaction
+assets/i18n-es.js             Spanish interface strings (window.PWM_I18N_ES)
+data/cl-es.js                 Spanish translation overlay for the data (window.PWM_DATA_ES); anything missing or changed since translation shows in English
+data/cl-pt.js                 Portuguese topic names for landing-pt.html (window.PWM_DATA_PT)
 data/chile-2026-11.js         data loaded by the site (window.PWM_DATA), without the back-end fields
 data/chile-2026-11.json       same data as JSON
 data/topics.csv               topic summary grid

@@ -49,6 +49,8 @@ p { margin: 0; max-width: var(--measure); }
 .topbar nav { display: flex; gap: 22px; }
 .topbar nav a { text-decoration: none; color: #c9d3db; }
 .topbar nav a:hover { color: #fff; }
+.topbar nav .lang { display: flex; gap: 10px; white-space: nowrap; }
+.topbar nav .lang [aria-current] { color: #fff; }
 .hero-copy { position: relative; z-index: 2; padding-top: clamp(24px, 5vh, 64px); padding-bottom: 8px; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px 56px; align-items: end; }
 .hero h1 { font-size: clamp(40px, 5.6vw, 82px); max-width: 13ch; }
 .hero .lede { color: #c3ccd4; max-width: 42ch; font-size: 20px; }
@@ -176,6 +178,7 @@ footer p + p { margin-top: 6px; }
   .streams .lbl { display: none; }
   .streams .win-lbl { font-size: 22px; }
   .legend-m { display: flex; }
+  .topbar nav { gap: 16px; }
 }
 </style>
 </head>
@@ -187,6 +190,7 @@ footer p + p { margin-top: 6px; }
     <nav aria-label="Page">
       <a href="#streams">The three streams</a>
       <a href="#timing">When to act</a>
+      <span class="lang" aria-label="Language"><span aria-current="page">EN</span> <span><a href="landing-es.html" hreflang="es" lang="es">ES</a></span> <span><a href="landing-pt.html" hreflang="pt" lang="pt">PT</a></span></span>
       <a href="index.html">Open the monitor</a>
     </nav>
   </div>

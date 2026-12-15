@@ -701,13 +701,16 @@ with open(os.path.join(OUT, "topics.csv"), "w", encoding="utf-8", newline="") as
 # Version stamps on index.html asset links, so browsers fetch new scripts after each push
 import hashlib, re
 _root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-_ix = os.path.join(_root, "index.html")
-_html = open(_ix, encoding="utf-8").read()
-for _a in ["assets/style.css", "assets/app.js", "data/chile-2026-11.js"]:
-    _f = os.path.join(_root, _a)
-    if os.path.exists(_f):
-        _v = hashlib.md5(open(_f, "rb").read()).hexdigest()[:8]
-        _html = re.sub(r'(["\'])' + re.escape(_a) + r'(\?v=[0-9a-f]+)?(["\'])', r"\g<1>" + _a + "?v=" + _v + r"\g<3>", _html)
-open(_ix, "w", encoding="utf-8").write(_html)
+for _page in ["index.html", "index-es.html"]:
+    _ix = os.path.join(_root, _page)
+    if not os.path.exists(_ix):
+        continue
+    _html = open(_ix, encoding="utf-8").read()
+    for _a in ["assets/style.css", "assets/app.js", "assets/i18n-es.js", "data/chile-2026-11.js", "data/cl-es.js"]:
+        _f = os.path.join(_root, _a)
+        if os.path.exists(_f):
+            _v = hashlib.md5(open(_f, "rb").read()).hexdigest()[:8]
+            _html = re.sub(r'(["\'])' + re.escape(_a) + r'(\?v=[0-9a-f]+)?(["\'])', r"\g<1>" + _a + "?v=" + _v + r"\g<3>", _html)
+    open(_ix, "w", encoding="utf-8").write(_html)
 
 print("ok", len(TOPICS), "topics", len(items), "items", len(weeks), "weeks", len(windows), "windows")

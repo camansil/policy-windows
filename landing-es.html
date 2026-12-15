@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ventanas de oportunidad: el momento justo para la evidencia</title>
+<meta name="description" content="Una ventana de oportunidad es el breve período en que un problema es reconocido, la política está dispuesta a actuar y existe una solución disponible. El Policy Window Monitor las identifica cada semana en América Latina.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0f1e2e;
+  --ink-2: #1b2f44;
+  --paper: #f3f5f2;
+  --paper-2: #e6ebe6;
+  --text: #16212c;
+  --text-2: #4a5563;
+  --problem: #e9a23b;
+  --politics: #4a7bea;
+  --policy: #26a37c;
+  --light: #fff1c4;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --measure: 66ch;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--text); font: 400 19px/1.62 var(--body); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--light); outline-offset: 3px; border-radius: 4px; }
+.paper :focus-visible { outline-color: var(--politics); }
+.wrap { width: min(1160px, 100% - 48px); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; margin: 0; }
+h2 { font-size: clamp(32px, 4.4vw, 52px); max-width: 18ch; }
+h3 { font-size: 24px; font-weight: 600; letter-spacing: -0.01em; }
+p { margin: 0; max-width: var(--measure); }
+.lede { font-size: 22px; line-height: 1.55; color: var(--text-2); }
+
+/* ---------- hero ---------- */
+.hero { background: var(--ink); color: #eef2f4; position: relative; overflow: hidden; isolation: isolate; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding-block: 22px; font: 600 16px/1 var(--display); position: relative; z-index: 2; }
+.brand { display: flex; gap: 10px; align-items: center; text-decoration: none; }
+.brand-mark { display: inline-grid; gap: 3px; }
+.brand-mark span { display: block; height: 3px; border-radius: 2px; }
+.brand-mark span:nth-child(1) { width: 22px; background: var(--problem); }
+.brand-mark span:nth-child(2) { width: 22px; background: var(--politics); }
+.brand-mark span:nth-child(3) { width: 22px; background: var(--policy); }
+.topbar nav { display: flex; gap: 22px; }
+.topbar nav a { text-decoration: none; color: #c9d3db; }
+.topbar nav a:hover { color: #fff; }
+.topbar nav .lang { display: flex; gap: 10px; white-space: nowrap; }
+.topbar nav .lang [aria-current] { color: #fff; }
+.hero-copy { position: relative; z-index: 2; padding-top: clamp(24px, 5vh, 64px); padding-bottom: 8px; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px 56px; align-items: end; }
+.hero h1 { font-size: clamp(40px, 5.6vw, 82px); max-width: 13ch; }
+.hero .lede { color: #c3ccd4; max-width: 42ch; font-size: 20px; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+.btn { font: 600 17px/1 var(--display); text-decoration: none; padding: 16px 22px; border-radius: 999px; display: inline-block; }
+.btn-light { background: var(--light); color: var(--ink); }
+.btn-light:hover { background: #fff; }
+.btn-ghost { color: #eef2f4; box-shadow: inset 0 0 0 1.5px rgba(238, 242, 244, .45); }
+.btn-ghost:hover { box-shadow: inset 0 0 0 1.5px #eef2f4; }
+.streams { display: block; width: 100%; height: auto; max-height: 46vh; margin-top: 0; position: relative; z-index: 1; }
+.streams .s { fill: none; stroke-width: 7; stroke-linecap: round; }
+.streams .s1 { stroke: var(--problem); } .streams .s2 { stroke: var(--politics); } .streams .s3 { stroke: var(--policy); }
+.streams .lbl { font: 600 15px var(--display); }
+.streams .win { fill: url(#glow); }
+.streams .win-edge { stroke: var(--light); stroke-width: 1.5; fill: none; opacity: .85; }
+.streams .win-lbl { font: 600 16px var(--display); fill: var(--light); }
+@media (prefers-reduced-motion: no-preference) {
+  .streams .s { stroke-dasharray: 1600; stroke-dashoffset: 1600; animation: draw 2.4s cubic-bezier(.6,.05,.3,1) forwards; }
+  .streams .s2 { animation-delay: .25s; } .streams .s3 { animation-delay: .5s; }
+  .streams .window { opacity: 0; animation: open 1.2s ease-out 2.1s forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes open { from { opacity: 0; transform: scaleY(.6); } to { opacity: 1; transform: scaleY(1); } }
+  .streams .window { transform-origin: 70% 50%; transform-box: fill-box; }
+}
+.legend-m { display: none; gap: 16px; font: 600 14px/1 var(--display); padding-top: 10px; position: relative; z-index: 2; }
+.legend-m span::before { content: ""; display: inline-block; width: 14px; height: 4px; border-radius: 2px; background: var(--c); margin-right: 6px; vertical-align: middle; }
+.live { position: relative; z-index: 2; border-top: 1px solid rgba(238, 242, 244, .14); padding-block: 18px 26px; font: 400 16px/1.5 var(--display); color: #c3ccd4; display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: baseline; }
+.live b { color: #fff; font-weight: 600; }
+.live a { color: var(--light); }
+.live .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--light); margin-right: 8px; box-shadow: 0 0 0 4px rgba(255, 241, 196, .18); }
+
+/* ---------- light sections ---------- */
+section.paper { padding-block: clamp(72px, 11vw, 132px); }
+section.paper + section.paper { padding-top: 0; }
+.split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 88px); align-items: start; }
+.split > div > p + p { margin-top: 18px; }
+.split h2 + p { margin-top: 24px; }
+
+/* time comparison */
+.timecmp { background: #fff; border-radius: 18px; padding: 30px 30px 26px; display: grid; gap: 26px; }
+.trow { display: grid; gap: 10px; }
+.tlabel { font: 600 17px/1.3 var(--display); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.tlabel span { font-weight: 400; color: var(--text-2); }
+.track { height: 34px; border-radius: 8px; background: var(--paper-2); position: relative; overflow: hidden; }
+.bar-study { position: absolute; inset: 0 0 0 0; background: repeating-linear-gradient(90deg, #c9d2cb 0 calc(100%/36 - 2px), transparent calc(100%/36 - 2px) calc(100%/36)); }
+.bar-window { position: absolute; top: 0; bottom: 0; left: 62%; width: max(6px, calc(100% * 8 / 1095)); background: var(--ink); }
+.bar-window::after { content: ""; position: absolute; inset: -4px -10px; border-radius: 6px; box-shadow: 0 0 0 2px var(--problem); }
+.tcap { font-size: 16px; color: var(--text-2); }
+.tcap b { color: var(--text); font-weight: 600; }
+
+/* the three streams */
+.streamlist { margin-top: 48px; display: grid; gap: 0; border-top: 1px solid var(--paper-2); }
+.stream { display: grid; grid-template-columns: 220px minmax(0, 1fr) minmax(0, 1fr); gap: 20px 40px; padding-block: 34px; border-bottom: 1px solid var(--paper-2); align-items: start; }
+.stream h3 { display: flex; align-items: center; gap: 14px; }
+.stream h3::before { content: ""; width: 34px; height: 7px; border-radius: 4px; background: var(--c); flex: none; }
+.stream .q { font: 600 22px/1.3 var(--display); letter-spacing: -0.01em; }
+.stream .what { font-size: 17px; color: var(--text-2); }
+.stream.you { background: linear-gradient(90deg, rgba(38, 163, 124, .09), transparent 70%); }
+.stream .you-tag { display: inline-block; margin-top: 10px; font: 600 14px/1 var(--display); color: #136b50; }
+
+/* levels and lifecycle */
+.dark { background: var(--ink); color: #eef2f4; padding-block: clamp(72px, 11vw, 132px); }
+.dark .lede { color: #c3ccd4; }
+.grid-levels { margin-top: 48px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; }
+.matrix { display: grid; grid-template-columns: 44px repeat(4, 1fr); grid-template-rows: repeat(4, 1fr) 40px; gap: 5px; aspect-ratio: 1.15; max-width: 480px; font: 600 14px var(--display); }
+.matrix .c { border-radius: 6px; background: var(--ink-2); }
+.matrix .c.w { background: var(--light); }
+.matrix .c.one { background: #2b4560; }
+.matrix .ax { display: grid; place-items: center; color: #9fb0bf; }
+.matrix .axy { writing-mode: vertical-rl; transform: rotate(180deg); }
+.axes-cap { font: 400 15px/1.5 var(--display); color: #9fb0bf; margin-top: 12px; max-width: 480px; }
+.axes-cap b { color: var(--light); font-weight: 600; }
+.lifecycle { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.lifecycle li { display: grid; grid-template-columns: 26px 1fr; gap: 16px; padding-bottom: 26px; position: relative; }
+.lifecycle li::before { content: ""; width: 14px; height: 14px; border-radius: 50%; margin-top: 7px; margin-left: 6px; background: var(--d, #4b6479); }
+.lifecycle li:not(:last-child)::after { content: ""; position: absolute; left: 12px; top: 28px; bottom: 2px; width: 2px; background: #2b4560; }
+.lifecycle b { font: 600 20px/1.3 var(--display); display: block; }
+.lifecycle span { color: #c3ccd4; font-size: 17px; display: block; margin-top: 4px; }
+
+/* audiences */
+.aud { margin-top: 48px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+.aud h3 { font-size: 22px; }
+.aud p { margin-top: 10px; font-size: 17px; color: var(--text-2); }
+.aud .k { font: 600 15px/1 var(--display); color: var(--text-2); margin-top: 14px; display: block; }
+
+/* weekly rhythm */
+.rhythm { margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; counter-reset: d; }
+.rhythm li { list-style: none; padding: 22px 24px 0 0; border-top: 3px solid var(--ink); }
+.rhythm li:last-child { border-top-color: var(--problem); }
+.rhythm .day { font: 800 30px/1 var(--display); letter-spacing: -0.02em; }
+.rhythm p { margin-top: 10px; font-size: 17px; color: var(--text-2); }
+
+
+/* countries */
+.countries { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 12px; }
+.country { font: 600 18px/1 var(--display); padding: 14px 18px; border-radius: 999px; background: #fff; display: flex; gap: 10px; align-items: center; }
+.country small { font: 400 15px/1 var(--display); color: var(--text-2); }
+.country.live-c { background: var(--ink); color: #fff; text-decoration: none; }
+.country.live-c small { color: var(--light); }
+
+/* closing */
+.closing { background: var(--ink); color: #eef2f4; padding-block: clamp(80px, 12vw, 140px); position: relative; overflow: hidden; }
+.closing::before { content: ""; position: absolute; top: 0; bottom: 0; left: 68%; width: 120px; background: linear-gradient(90deg, transparent, rgba(255, 241, 196, .16), transparent); }
+.closing h2 { max-width: 16ch; position: relative; }
+.closing .lede { margin-top: 22px; color: #c3ccd4; position: relative; }
+.closing .cta-row { position: relative; }
+footer { background: var(--ink); color: #9fb0bf; font: 400 15px/1.6 var(--display); padding-block: 26px 40px; border-top: 1px solid rgba(238, 242, 244, .12); }
+footer p { max-width: 90ch; }
+footer p + p { margin-top: 6px; }
+
+@media (max-width: 900px) {
+  .split, .grid-levels, .hero-copy { grid-template-columns: 1fr; }
+  .streams { max-height: none; }
+  .stream { grid-template-columns: 1fr; gap: 10px; }
+  .aud { grid-template-columns: 1fr; gap: 30px; }
+  .rhythm { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 26px; }
+  .topbar nav a:not(:last-child) { display: none; }
+}
+@media (max-width: 560px) {
+  body { font-size: 17.5px; }
+  .lede { font-size: 19px; }
+  .rhythm { grid-template-columns: 1fr; }
+  .timecmp { padding: 22px 18px; }
+  .streams { height: 230px; }
+  .streams .lbl { display: none; }
+  .streams .win-lbl { font-size: 22px; }
+  .legend-m { display: flex; }
+  .topbar nav { gap: 16px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap topbar">
+    <a class="brand" href="landing-es.html"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>Policy Window Monitor</a>
+    <nav aria-label="Página">
+      <a href="#streams">Las tres corrientes</a>
+      <a href="#timing">Cuándo actuar</a>
+      <span class="lang" aria-label="Idioma"><span><a href="landing.html" hreflang="en" lang="en">EN</a></span> <span aria-current="page">ES</span> <span><a href="landing-pt.html" hreflang="pt" lang="pt">PT</a></span></span>
+      <a href="index-es.html">Abrir el monitor</a>
+    </nav>
+  </div>
+
+  <div class="wrap hero-copy">
+    <h1>Las políticas cambian cuando confluyen tres corrientes. El momento no dura.</h1>
+    <div>
+    <p class="lede">Una ventana de oportunidad (policy window) es el breve período en que un problema es reconocido, la política está dispuesta a actuar y existe una solución disponible. Cada semana identificamos estas ventanas para que la evidencia llegue mientras todavía es posible tomar una decisión.</p>
+    <div class="cta-row">
+      <a class="btn btn-light" href="index-es.html">Ver esta semana en Chile</a>
+      <a class="btn btn-ghost" href="#streams">Cómo se abre una ventana</a>
+    </div>
+    </div>
+  </div>
+
+  <svg class="streams" viewBox="0 0 1440 360" role="img" aria-labelledby="streams-t streams-d" preserveAspectRatio="xMaxYMid slice">
+    <title id="streams-t">Tres corrientes que confluyen en una ventana de oportunidad</title>
+    <desc id="streams-d">La corriente del problema, la corriente política y la corriente de políticas (soluciones) avanzan por separado, se encuentran durante un breve tramo en que se abre una ventana y luego vuelven a separarse.</desc>
+    <defs>
+      <linearGradient id="glow" x1="0" x2="1">
+        <stop offset="0" stop-color="#fff1c4" stop-opacity="0"/>
+        <stop offset=".5" stop-color="#fff1c4" stop-opacity=".30"/>
+        <stop offset="1" stop-color="#fff1c4" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <g class="window">
+      <rect class="win" x="930" y="20" width="200" height="320"/>
+      <line class="win-edge" x1="970" y1="40" x2="970" y2="320"/>
+      <line class="win-edge" x1="1090" y1="40" x2="1090" y2="320"/>
+      <text class="win-lbl" x="1030" y="34" text-anchor="middle">la ventana</text>
+    </g>
+    <path class="s s1" d="M-20 70 C 200 40, 380 130, 560 100 S 870 130, 970 176 L 1090 176 C 1190 176, 1300 60, 1460 90"/>
+    <path class="s s2" d="M-20 190 C 180 230, 360 150, 560 200 S 880 176, 970 188 L 1090 188 C 1190 188, 1320 270, 1460 240"/>
+    <path class="s s3" d="M-20 300 C 220 330, 420 250, 600 290 S 880 214, 970 200 L 1090 200 C 1190 200, 1340 320, 1460 300"/>
+    <text class="lbl" x="40" y="52" fill="#e9a23b">Problemas</text>
+    <text class="lbl" x="40" y="172" fill="#4a7bea">Política</text>
+    <text class="lbl" x="40" y="282" fill="#26a37c">Políticas</text>
+  </svg>
+
+  <div class="wrap legend-m" aria-hidden="true"><span style="--c: var(--problem)">Problemas</span><span style="--c: var(--politics)">Política</span><span style="--c: var(--policy)">Políticas</span></div>
+  <div class="wrap live" id="live" hidden></div>
+</header>
+
+<main>
+  <section class="paper">
+    <div class="wrap split">
+      <div>
+        <h2>La evidencia toma años. Las ventanas duran semanas.</h2>
+        <p class="lede" style="margin-top:24px">Un estudio riguroso puede tomar de uno a tres años. La oportunidad de usarlo en una decisión puede abrirse y cerrarse en pocos días.</p>
+      </div>
+      <div>
+        <div class="timecmp" role="img" aria-label="Un estudio de tres años representado como una barra larga; una ventana de ocho días representada como una franja delgada de ella.">
+          <div class="trow">
+            <div class="tlabel">Una evaluación típica <span>hasta 36 meses</span></div>
+            <div class="track"><div class="bar-study"></div></div>
+          </div>
+          <div class="trow">
+            <div class="tlabel">Ventana de los combustibles en Chile <span>8 días</span></div>
+            <div class="track"><div class="bar-window"></div></div>
+          </div>
+          <p class="tcap">En noviembre de 2026, los camioneros de Chile bloquearon carreteras por el alza de los combustibles. <b>Ocho días después del primer paro, el Congreso ya había aprobado una ley sobre el precio de los combustibles.</b> Quien tuviera evidencia sobre subsidios a los combustibles disponía de una semana para ser escuchado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="paper" id="streams">
+    <div class="wrap">
+      <h2>Tres corrientes, normalmente separadas</h2>
+      <p class="lede" style="margin-top:24px">El Marco de Corrientes Múltiples de John Kingdon explica por qué algunos temas avanzan de repente mientras otros esperan durante décadas. La corriente del problema, la corriente política y la corriente de políticas (soluciones) siguen cada una su propio curso. El cambio se vuelve probable cuando confluyen.</p>
+      <div class="streamlist">
+        <div class="stream" style="--c: var(--problem)">
+          <h3>Problemas</h3>
+          <p class="q">¿Se percibe el tema como un problema que requiere acción?</p>
+          <p class="what">Un hecho impactante, un indicador que se dispara, una política que fracasa a la vista de todos, un tema que encabeza las encuestas.</p>
+        </div>
+        <div class="stream" style="--c: var(--politics)">
+          <h3>Política</h3>
+          <p class="q">¿Puede la política actuar al respecto ahora?</p>
+          <p class="what">El clima nacional, las prioridades del gobierno, los votos en el Congreso, un cambio de gabinete, la presión organizada de sindicatos, gremios o movimientos.</p>
+        </div>
+        <div class="stream you" style="--c: var(--policy)">
+          <h3>Políticas</h3>
+          <p class="q">¿Existe una solución lista para usar?</p>
+          <p class="what">Propuestas ya elaboradas, costeadas y probadas. En esta corriente es donde entran la investigación y la evidencia.<span class="you-tag">Aquí es donde entra usted.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark" id="timing">
+    <div class="wrap">
+      <h2>¿Cuándo es el momento?</h2>
+      <p class="lede" style="margin-top:24px">Cada semana calificamos la corriente del problema y la corriente política de cada tema, de 0 (sin señal) a 3 (señal fuerte). Cuando ambas alcanzan 2 o más en la misma semana, puede haber una ventana abierta.</p>
+      <div class="grid-levels">
+        <div>
+          <div class="matrix" aria-hidden="true">
+            <div class="ax axy" style="grid-row:1/5;grid-column:1">Política 0 a 3</div>
+            <div class="c one" style="grid-row:1;grid-column:2"></div><div class="c one" style="grid-row:1;grid-column:3"></div><div class="c w" style="grid-row:1;grid-column:4"></div><div class="c w" style="grid-row:1;grid-column:5"></div>
+            <div class="c one" style="grid-row:2;grid-column:2"></div><div class="c one" style="grid-row:2;grid-column:3"></div><div class="c w" style="grid-row:2;grid-column:4"></div><div class="c w" style="grid-row:2;grid-column:5"></div>
+            <div class="c" style="grid-row:3;grid-column:2"></div><div class="c" style="grid-row:3;grid-column:3"></div><div class="c one" style="grid-row:3;grid-column:4"></div><div class="c one" style="grid-row:3;grid-column:5"></div>
+            <div class="c" style="grid-row:4;grid-column:2"></div><div class="c" style="grid-row:4;grid-column:3"></div><div class="c one" style="grid-row:4;grid-column:4"></div><div class="c one" style="grid-row:4;grid-column:5"></div>
+            <div class="ax" style="grid-row:5;grid-column:2/6">Problema 0 a 3</div>
+          </div>
+          <p class="axes-cap"><b>Cuadros claros:</b> ambas corrientes en 2 o 3, una ventana potencial. Cuadros más oscuros: una corriente se está moviendo, por lo que conviene seguir el tema.</p>
+        </div>
+        <ol class="lifecycle">
+          <li style="--d: #4b6479"><div><b>En observación</b><span>Una corriente se está moviendo. Una huelga, una encuesta o un proyecto de ley pone el tema en el radar.</span></div></li>
+          <li style="--d: var(--problem)"><div><b>Ventana abriéndose</b><span>La segunda corriente empieza a moverse. Es el momento de preparar la evidencia.</span></div></li>
+          <li style="--d: var(--light)"><div><b>Ventana abierta</b><span>Tanto el problema como la política muestran señales fuertes. Se están redactando y votando decisiones.</span></div></li>
+          <li style="--d: #8a9aa8"><div><b>Cerrada</b><span>Se tomó una decisión, el intento fracasó o la atención se desplazó a otro tema. Algunas ventanas se reabren más adelante, por ejemplo cuando una nueva ley requiere su reglamento.</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="paper">
+    <div class="wrap">
+      <h2>Para quién es</h2>
+      <div class="aud">
+        <div>
+          <h3>Investigadores y productores de evidencia</h3>
+          <p>Sepa cuáles de sus hallazgos están por volverse relevantes, y para quién, antes de que termine el debate.</p>
+          <span class="k">Comience por la vista de Temas</span>
+        </div>
+        <div>
+          <h3>Tomadores de decisión y sus equipos</h3>
+          <p>Vea qué temas están confluyendo esta semana y qué evidencia existe sobre cada uno, en una lectura breve.</p>
+          <span class="k">Comience por el Resumen</span>
+        </div>
+        <div>
+          <h3>Financiadores e intermediarios de conocimiento</h3>
+          <p>Programe minutas, convocatorias y revisiones rápidas para las semanas en que pueden cambiar una decisión.</p>
+          <span class="k">Comience por el Informe semanal</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="paper">
+    <div class="wrap">
+      <h2>Cada semana, leído y revisado</h2>
+      <p class="lede" style="margin-top:24px">Una lectura asistida por IA de televisión, radio, pódcasts, diarios, encuestas y el Congreso, verificada por un segundo modelo y revisada por una persona antes de publicar cualquier cosa.</p>
+      <ol class="rhythm">
+        <li><span class="day">Jueves</span><p>Se leen y codifican los programas políticos y pódcasts de la semana.</p></li>
+        <li><span class="day">Viernes</span><p>Se agregan diarios, encuestas, datos oficiales y el Congreso, y se califican ambas corrientes para cada tema.</p></li>
+        <li><span class="day">Viernes en la tarde</span><p>Un revisor aprueba, modifica o rechaza cada calificación, con notas.</p></li>
+        <li><span class="day">Sábado</span><p>Se publica la semana, con lo que cambió y las próximas fechas.</p></li>
+      </ol>
+      <div class="countries">
+        <a class="country live-c" href="index-es.html">Chile <small>semanal desde septiembre de 2026</small></a>
+        <span class="country">Colombia <small>piloto en preparación</small></span>
+        <span class="country">Brasil <small>próximamente</small></span>
+        <span class="country">México <small>próximamente</small></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <h2>Lleve la evidencia mientras la ventana está abierta.</h2>
+      <p class="lede">Vea qué temas están confluyendo en Chile esta semana, qué cambió y qué viene.</p>
+      <div class="cta-row">
+        <a class="btn btn-light" href="index-es.html">Abrir el monitor</a>
+        <a class="btn btn-ghost" href="index-es.html#method">Leer la metodología</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Basado en John W. Kingdon, <i lang="en">Agendas, Alternatives, and Public Policies</i> (1984). Una ventana señalada es una apertura probable, no una certeza, ni un respaldo a ninguna propuesta.</p>
+    <p>Policy Window Monitor (Monitor de Ventanas de Oportunidad), un piloto para América Latina y el Caribe.</p>
+  </div>
+</footer>
+
+<script src="data/chile-2026-11.js"></script>
+<script src="data/cl-es.js"></script>
+<script>
+(function () {
+  var D = window.PWM_DATA, el = document.getElementById("live");
+  if (!D || !D.topics || !el) return;
+  var open = D.topics.filter(function (t) { return t.status === "problem" || t.status === "political"; });
+  var week = (D.weeks || []).filter(function (w) { return w.id === D.meta.latestWeek; })[0];
+  var mes = { Jan: "ene", Feb: "feb", Mar: "mar", Apr: "abr", May: "may", Jun: "jun", Jul: "jul", Aug: "ago", Sep: "sept", Oct: "oct", Nov: "nov", Dec: "dic" };
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  el.innerHTML = '<span><span class="dot" aria-hidden="true"></span><b>Chile esta semana' + (week ? " (" + esc(String(week.label).replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g, function (m) { return mes[m]; })) + ")" : "") + ":</b> " +
+    (open.length ? open.length + (open.length === 1 ? " ventana potencial" : " ventanas potenciales") + ": " + open.map(function (t) { var es = window.PWM_DATA_ES && window.PWM_DATA_ES.topics && window.PWM_DATA_ES.topics[t.id]; return esc((es && es.short) || t.short); }).join(", ") : "ninguna ventana potencial") +
+    '</span><a href="index-es.html">Ver la semana completa</a>';
+  el.hidden = false;
+})();
+</script>
+</body>
+</html>
