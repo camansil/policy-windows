@@ -3,11 +3,11 @@
   "country": "Chile",
   "iso": "CL",
   "run": "2026-11",
-  "generated": "2026-12-11",
-  "latestWeek": "W13",
+  "generated": "2026-12-16",
+  "latestWeek": "W14",
   "title": "Policy Window Monitor — Chile",
   "protocol": "v0.4",
-  "note": "Pilot run. Levels are reviewed by a person each week. A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."
+  "note": "Pilot run. The latest week's levels are proposed and await review. A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."
  },
  "weeks": [
   {
@@ -74,6 +74,11 @@
    "id": "W13",
    "label": "6–12 Dec",
    "start": "2026-12-06"
+  },
+  {
+   "id": "W14",
+   "label": "13–19 Dec",
+   "start": "2026-12-13"
   }
  ],
  "statusLabels": {
@@ -140,6 +145,10 @@
     [
      2,
      0
+    ],
+    [
+     2,
+     2
     ],
     [
      2,
@@ -223,6 +232,10 @@
     [
      1,
      1
+    ],
+    [
+     1,
+     1
     ]
    ],
    "openWeek": 4,
@@ -286,6 +299,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     1
     ],
     [
      1,
@@ -373,6 +390,10 @@
     [
      2,
      1
+    ],
+    [
+     2,
+     1
     ]
    ],
    "openWeek": 7,
@@ -433,6 +454,10 @@
     ],
     [
      1,
+     1
+    ],
+    [
+     0,
      1
     ],
     [
@@ -516,6 +541,10 @@
     ],
     [
      2,
+     2
+    ],
+    [
+     3,
      2
     ],
     [
@@ -610,6 +639,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     2
     ]
    ],
    "openWeek": 1,
@@ -681,6 +714,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     1
     ],
     [
      1,
@@ -761,6 +798,10 @@
     [
      0,
      2
+    ],
+    [
+     0,
+     2
     ]
    ],
    "openWeek": 4,
@@ -826,6 +867,10 @@
     [
      0,
      0
+    ],
+    [
+     0,
+     0
     ]
    ],
    "openWeek": null,
@@ -878,6 +923,10 @@
     [
      0,
      1
+    ],
+    [
+     0,
+     0
     ],
     [
      0,
@@ -952,6 +1001,10 @@
     [
      0,
      0
+    ],
+    [
+     0,
+     0
     ]
    ],
    "openWeek": null,
@@ -1013,6 +1066,10 @@
     [
      1,
      1
+    ],
+    [
+     1,
+     0
     ],
     [
      1,
@@ -1095,6 +1152,10 @@
     [
      1,
      1
+    ],
+    [
+     1,
+     1
     ]
    ],
    "openWeek": 4,
@@ -1146,6 +1207,10 @@
     ],
     [
      1,
+     1
+    ],
+    [
+     0,
      1
     ],
     [
@@ -1225,6 +1290,10 @@
     [
      0,
      1
+    ],
+    [
+     0,
+     1
     ]
    ],
    "openWeek": null,
@@ -1284,6 +1353,10 @@
     ],
     [
      1,
+     2
+    ],
+    [
+     0,
      2
     ],
     [
@@ -1362,6 +1435,10 @@
     [
      1,
      1
+    ],
+    [
+     1,
+     1
     ]
    ],
    "openWeek": null,
@@ -1425,6 +1502,10 @@
     [
      0,
      1
+    ],
+    [
+     0,
+     1
     ]
    ],
    "openWeek": null,
@@ -1462,6 +1543,10 @@
     null,
     null,
     null,
+    [
+     0,
+     0
+    ],
     [
      0,
      0
@@ -1574,6 +1659,10 @@
     [
      1,
      1
+    ],
+    [
+     1,
+     1
     ]
    ],
    "P": 1,
@@ -1616,6 +1705,10 @@
     ],
     [
      3,
+     1
+    ],
+    [
+     2,
      1
     ],
     [
@@ -1669,6 +1762,10 @@
     [
      0,
      0
+    ],
+    [
+     0,
+     0
     ]
    ],
    "changed": "Problem 1→0 under the carry rule.",
@@ -1710,6 +1807,10 @@
     null,
     null,
     null,
+    [
+     1,
+     2
+    ],
     [
      1,
      2
@@ -1778,6 +1879,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     2
     ]
    ],
    "P": 1,
@@ -1818,6 +1923,10 @@
     null,
     null,
     null,
+    [
+     2,
+     1
+    ],
     [
      2,
      1
@@ -1879,6 +1988,10 @@
     [
      1,
      3
+    ],
+    [
+     1,
+     3
     ]
    ],
    "P": 1,
@@ -1928,6 +2041,10 @@
     null,
     null,
     null,
+    [
+     2,
+     1
+    ],
     [
      2,
      1
@@ -1984,6 +2101,10 @@
     [
      1,
      2
+    ],
+    [
+     1,
+     2
     ]
    ],
    "P": 1,
@@ -2033,6 +2154,10 @@
     null,
     null,
     null,
+    [
+     0,
+     2
+    ],
     [
      0,
      2
@@ -2620,159 +2745,7 @@
    "Budget topics count in the problem stream only when there is an event: a cut that draws coverage, a line rejected or not approved, a failed vote or a deadlock. Routine budget debate is technical and is coded in the politics stream (from W10, reviewer's rule)."
   ]
  },
- "report": {
-  "intro": "INE put November CPI at 0.6% in the month and 4.8% over twelve months (Mon 7 Dec), above the 0.4% monthly rise the Central Bank's survey expected; the public-sector pay bill adds any excess over 4.6% to the September 2027 step. On Fri 4 Dec President Kast removed Housing Minister Iván Poduje after he disputed the Budget Office's execution figures, and on Wed 9 Dec he named Guillermo Rolando to Housing and promoted Gonzalo Arenas to Segegob minister and spokesperson, the third cabinet change in nine months. Cadem (6 Dec) had approval at 29% and disapproval at 68%, and Criteria 22% and 70%. On 9 Dec Security Minister Martín Arrau said the Senate Constitution Committee, chaired by Senator Vlado Mirosevic, had not moved seven bills under discusión inmediata; Mirosevic says the committee meets three times a week and has dispatched four bills, and Cadem found 56% say the executive's bills contribute little against 37% who blame parliamentary delays. Operación Alcatraz reached its formalisation hearing on 9 Dec with 50 detained, 33 of them Gendarmería officers, and the suspects in the Bellavista killing were detained in Argentina on 8 Dec, with their transfer to Chile set for 10 Dec. ANEF counted more than 2,000 non-renewals of contrata staff on 9 Dec, and the Chamber's Finance Committee votes the remaining provisions of the pay bill on Mon 14 Dec. Labour Minister Tomás Rau said on 6 Dec that about ten hiring measures would be filed 'next week' (Pauta) or this week or the one after (CNN Chile), and the Finance Minister rejected a PDG proposal to withdraw savings (10 Dec). Security (T01) stays flagged as a potential window at problem 2 and politics 2 as an umbrella topic this week; prisons and Gendarmería (T28), police use of force and protection (T29) and public-order offences (T30) are proposed as topics for the reviewer to approve, and the employment window (T06) stays open at problem 3 and politics 2.",
-  "topics": {
-   "T01": "Potential window, carried as the umbrella under the 10 Dec ruling. Problem stays 2: Cadem (6 Dec) finds 61% say crime increased and 73% that it is more violent, the Bellavista suspects were detained in Argentina on 8 Dec, with their transfer to Chile set for 10 Dec (charge: robbery with homicide), and Longton (RN) and Arrau cite falling homicides. Politics stays 2: the urgencies of 2 Dec remain; Arrau (9 Dec), Araya (PPD, 6 Dec) and Longton (RN, 6 Dec) say the Senate Constitution Committee is not moving the bills, Mirosevic denies obstructing, and Cadem finds 56% say the executive's bills contribute little. Next: the committee's sessions the week of 14 Dec and the President's 25 Dec target.",
-   "T28": "New topic, problem 2 and politics 1. Operación Alcatraz (3 Dec) reached its formalisation hearing on 9 Dec with 50 detained, 33 of them Gendarmería officers (29 active), for criminal association, drug trafficking, bribery, money laundering and 'apremios y torturas'; Emol counts 106 officers dismissed for corruption in 2025 and 42 in 2026, and Gajardo says the transfer of Gendarmería to the Security Ministry is slow. Arrau announced a 20% budget increase and an organic law to be filed 'in the coming weeks'. Next: the court result and the bill.",
-   "T29": "New topic, problem 1 (carried from the Lampa killing of 1 Dec) and politics 2. The bills extending privileged self-defence to off-duty police and military and raising penalties for attacks on police carry discusión inmediata since 2 Dec; Arrau lists the first among those the committee has not moved (17 weeks).",
-   "T30": "New topic, politics 2. Antiencapuchados (23 weeks waiting per Arrau) and Antibarricadas 2.0 carry discusión inmediata since 2 Dec and have not been moved by the committee.",
-   "T03": "Problem unchanged at 1; the reviewer set politics to 1, from 2. Arrau named the retención migratoria bill, which extends the five-day limit on detention before expulsion, among the seven bills pending in the Senate Constitution Committee.",
-   "T06": "Window open, problem 3 and politics 2, both carried. Rau said on 6 Dec that about ten measures (apprenticeship contract to 30, trial contract, multifunction clauses, a possible extension of hiring subsidies) would be filed 'next week' (Pauta) or within two weeks (CNN Chile); the PDG's proposal to withdraw savings was rejected by the Finance Minister (10 Dec). No new unemployment figure or event appeared; the next INE figure is expected about 30 Dec.",
-   "T22": "The reviewer set the problem stream to 2, from 3; politics stays 1. November CPI was 4.8% in twelve months, the highest since March 2025; economists at UC, UDP, Los Andes and Clapes UC discussed stagflation, three of the four leaning towards a hold at the Central Bank's meeting (Apablaza does not rule out a 25-point rise). Next: the 15 Dec meeting and the IPoM on 16 Dec.",
-   "T27": "Politics stays 3, problem stays 1. November CPI of 4.8% exceeds the 4.6% threshold in the pay bill, adding about 0.2 points to the September 2027 step; ANEF counted more than 2,000 contrata non-renewals (9 Dec). The Finance Committee votes the remaining provisions on Mon 14 Dec and the floor session follows at 17:00.",
-   "T08": "Topic closed; politics set to 1 after review. The Constitutional Court's plenary was scheduled to review three requerimientos on the 2027 Budget on 9–10 Dec (regional funds, the INDH allocation of $16,971 million, and about 20 glosas challenged by the executive). The reviewer did not count them under the Budget topic, since each concerns a separate subject; the outcome was not found.",
-   "T21": "Politics 2→1 under the carry rule (last politics item in W10); problem stays 1. The CCS estimates US$2,170 million of extra fuel spending since the March price rise.",
-   "T16": "Problem 1→0 under the carry rule (last problem item in W10); politics stays 1."
-  },
-  "comingUp": [
-   {
-    "date": "2026-12-13",
-    "when": "Sun 13 Dec",
-    "dateStatus": "expected",
-    "event": "Cadem Plaza Pública and Criteria weekly polls (Sunday pattern)",
-    "topic": "Cross-cutting",
-    "stream": "Politics",
-    "couldMove": "Approval at or above 30% would ease the approval constraint on T01 and T06 politics; a further fall in Criteria below 22% would confirm it."
-   },
-   {
-    "date": "2026-12-14",
-    "when": "Mon 14 Dec",
-    "dateStatus": "scheduled",
-    "event": "Chamber Finance Committee votes the remaining provisions of the public-sector pay bill (08:30), floor session at 17:00",
-    "topic": "T27",
-    "stream": "Politics",
-    "couldMove": "Passage on the floor keeps T27 politics at 3; a change to the Sala Cuna copayment cap or the dismissals review could add items under T07 or T27 problem."
-   },
-   {
-    "date": "2026-12-14",
-    "when": "Week of Mon 14 Dec",
-    "dateStatus": "expected",
-    "event": "Senate Constitution Committee sessions on the security bills (three a week per its chair; agenda not published)",
-    "topic": "T01",
-    "stream": "Politics",
-    "couldMove": "A committee vote on retención migratoria (T03), privileged self-defence (T29) or Antiencapuchados (T30) would raise that topic's politics level to 3; no vote before 25 Dec would lower T01 politics."
-   },
-   {
-    "date": "2026-12-15",
-    "when": "about Tue 15–Sun 20 Dec",
-    "dateStatus": "expected",
-    "event": "PNL constitutional accusation against judges (announced for about mid-December)",
-    "topic": "T04",
-    "stream": "Politics",
-    "couldMove": "A filed accusation would add a Coalition or vote item under T04; none keeps T04 politics at 1."
-   },
-   {
-    "date": "2026-12-15",
-    "when": "Tue 15 Dec",
-    "dateStatus": "scheduled",
-    "event": "Central Bank monetary policy meeting (TPM 4.5%)",
-    "topic": "T22",
-    "stream": "Politics",
-    "couldMove": "A 25-point rise would add a government-independent step to T22 politics; a hold keeps it at 1. Inflation at 4.8% keeps T22 problem at 3."
-   },
-   {
-    "date": "2026-12-16",
-    "when": "Wed 16 Dec",
-    "dateStatus": "scheduled",
-    "event": "Central Bank December Monetary Policy Report (IPoM): 2026 and 2027 growth and inflation projections",
-    "topic": "T22",
-    "stream": "Problem",
-    "couldMove": "A 2026 growth projection below zero would confirm T22 problem at 3; a rise in the 2027 projection would lower it."
-   },
-   {
-    "date": "2026-12-16",
-    "when": "Wed 16 Dec",
-    "dateStatus": "expected",
-    "event": "ENAP weekly fuel price report (Wednesday pattern)",
-    "topic": "T21",
-    "stream": "Problem",
-    "couldMove": "A rise of more than $20 a litre would give T21 new problem items; a fall keeps it at 1."
-   },
-   {
-    "date": "2026-12-21",
-    "when": "by about Mon 21 Dec",
-    "dateStatus": "expected",
-    "event": "Labour Ministry files its package of about ten measures ('next week or the one after', said 6 Dec)",
-    "topic": "T06",
-    "stream": "Politics",
-    "couldMove": "Filing with an urgency would raise T06 politics to 3; a delay past the holidays would hold it at 2."
-   },
-   {
-    "date": "2026-12-25",
-    "when": "Fri 25 Dec",
-    "dateStatus": "expected",
-    "event": "The President's target for the security agenda (stated); date set by Kast on 2 Dec",
-    "topic": "T01",
-    "stream": "Politics",
-    "couldMove": "Bills dispatched by this date would move the topics concerned toward a decision; none dispatched would lower T01, T29 and T30 politics by one."
-   },
-   {
-    "date": "2026-12-27",
-    "when": "late Dec",
-    "dateStatus": "expected",
-    "event": "Nueva Arquitectura del Estado commission ends its 120-day term; the Interior–Segegob merger waits for its report",
-    "topic": "Cross-cutting",
-    "stream": "Politics",
-    "couldMove": "A recommendation to merge ministries would add a government-intention item; none lowers the events-within-government evidence."
-   },
-   {
-    "date": "2026-12-30",
-    "when": "Wed 30 Dec",
-    "dateStatus": "expected",
-    "event": "INE unemployment for Sep–Nov (end-of-month pattern; may slip to January)",
-    "topic": "T06",
-    "stream": "Problem",
-    "couldMove": "A rate above 10.0% would keep T06 problem at 3; a fall of 0.5 points or more would lower it to 2."
-   },
-   {
-    "date": "2026-12-31",
-    "when": "Thu 31 Dec",
-    "dateStatus": "scheduled",
-    "event": "PNL deadline for the Health Minister on the gender-affirming programme (stated by Kaiser)",
-    "topic": "T25",
-    "stream": "Politics",
-    "couldMove": "A decision to end the programme would raise T25 politics to 3; none keeps it at 2."
-   },
-   {
-    "date": "2027-01-01",
-    "when": "Fri 1 Jan",
-    "dateStatus": "scheduled",
-    "event": "Budget Law 2027 comes into force; the Constitutional Court's ruling on the three requerimientos is pending (no date)",
-    "topic": "T08",
-    "stream": "Politics",
-    "couldMove": "A ruling striking the executive's 25 glosas would add a formal step to T08 politics; one upholding them lowers it."
-   },
-   {
-    "date": "2027-01-04",
-    "when": "Mon 4 Jan",
-    "dateStatus": "expected",
-    "event": "Imacec for November (1 Jan is a holiday)",
-    "topic": "T22",
-    "stream": "Problem",
-    "couldMove": "A fifth monthly fall would keep T22 problem at 3; a rise would lower it to 2."
-   },
-   {
-    "date": "2027-01-08",
-    "when": "Fri 8 Jan",
-    "dateStatus": "expected",
-    "event": "December CPI (INE pattern, about the 8th)",
-    "topic": "T22",
-    "stream": "Problem",
-    "couldMove": "Inflation above 5% would keep T22 problem at 3."
-   }
-  ]
- },
+ "report": {},
  "reviews": [
   {
    "week": "W9",
@@ -7357,6 +7330,15 @@
      "rationale": "Against: New: Why coalition or vote: the Antiencapuchados (23 weeks waiting) and Antibarricadas bills are listed by Arrau among the seven with discusión inmediata that the committee has not moved. One source; the W12 urgency check (3, filed under T01) is carried here."
     }
    ]
+  },
+  {
+   "week": "W14",
+   "label": "13–19 Dec",
+   "status": "proposed",
+   "reviewNote": "",
+   "note": "Partial week (Thursday run, part 1, shifted a day because the reviewer is off on Fri 18 Dec): the sources that need transcription, from Sun 13 Dec to Wed 16 Dec, in items D600–D611. Part 2 runs on Thu 17 Dec, the reviewer reviews on Thu evening and the release stays on Sat 19 Dec. Levels are carried from the reviewed W13 file unchanged; no new signals, concept checks or new topics (part 2 writes them, including the proposed repeat-offending topic). The W13 rulings were applied in coding: each security event names the policy it feeds, and the housing topic and the Termómetro político source (Descifra) are for part 2. The reviewer's W14 reflections guided coding: D601, D603, D604, D605 and D610. Programmes were again read through written coverage (no video, audio or transcripts); several pages needed a permission nobody could give in this unattended run. The pasted W13 links (three YouTube videos and two Spotify episodes) could not be opened or transcribed here. See coverage and requests.",
+   "signals": [],
+   "conceptSignals": []
   }
  ],
  "stories": [],
@@ -16987,6 +16969,198 @@
    "quote": "",
    "id": "D599",
    "week": "W13"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/noticia/mesa-central/ministro-arrau-apunta-puerta-giratoria-anuncia-cambios-para-enfrentar-reinciden-13-12-2026",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Security Minister Martín Arrau",
+   "strength": 2,
+   "note": "New in W14. Arrau announced a bill against multirreincidencia (repeat offending), changes to the adolescent criminal responsibility law, changes to the mechanisms that reduce sentences for serious crimes and higher penalties for adults who recruit minors. No dates were given. Direction: for (executive commitment, no bill filed yet). Candidate new topic 'repeat offending' (reviewer, 15 Dec); coded under the T01 umbrella until the Friday run proposes it.",
+   "context": "Mesa Central (T13, host Iván Valenzuela), Sun 13 Dec 2026, interview with Minister Arrau; read through the t13.cl article, video not seen",
+   "quote": "Tenemos un sistema ingenuo",
+   "id": "D600",
+   "week": "W14"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/noticia/mesa-central/ministro-arrau-apunta-puerta-giratoria-anuncia-cambios-para-enfrentar-reinciden-13-12-2026",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Frame consensus",
+   "actor": "Security Minister Martín Arrau",
+   "strength": 2,
+   "note": "Arrau frames insecurity as a 'revolving door' of repeat offenders and cites three cases: a habitual offender in Lota with 70 prior arrests, the killer of a carabinero with 14 arrests and seven prior prison terms, and the Bellavista killing of Maximiliano Rosas. The reviewer's reflection (14 Dec) hears the same frame, repeat offending, on Los Columnistas de Mesa Central and in a magazine story on a 2015 case; that episode was not read. 24 Horas reports that one Bellavista suspect had served about three years of a six-year sentence for a 2014 robbery-homicide committed at 16. The Bellavista event itself is D576 (W13, 6–10 Dec) and is not recoded. Direction: for. The frame ties several cases to one policy (sentencing and release), which supports a topic of its own.",
+   "context": "Mesa Central (T13), Sun 13 Dec 2026, Minister Arrau; 24horas.cl on the suspect's record (9–10 Dec); the reviewer's reflections W14-mxn8b19c and W14-mxncbxxb",
+   "quote": "",
+   "id": "D601",
+   "week": "W14"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/13/arrau-emplaza-a-mirosevic-por-retrasos-en-agenda-de-seguridad-y-acusa-que-no-se-respetan-las-urgencias.shtml",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "Agenda tool used (urgency)",
+   "actor": "Security Minister Martín Arrau; Sen. Vlado Mirosevic (PL)",
+   "strength": 2,
+   "note": "Arrau said the Senate does not respect the urgencies on security and migration bills, named Mirosevic (chair of the Constitution Committee) and the DNA-testing bill, stuck in Senate committees after passing the Chamber. He hoped some ACOT bills would be law before Christmas and said eight have advanced, most already law. He noted that committee chairs set the agenda and credited Sen. Araya (PPD) with dialogue when he chaired. Direction: against the timetable (urgencies exist, the committee does not schedule them). Follows D563 and D564 (W13).",
+   "context": "Mesa Central (T13), Sun 13 Dec 2026, Minister Arrau, read through BioBioChile and La Tercera write-ups; video not seen",
+   "quote": "Esa norma no se está respetando",
+   "id": "D602",
+   "week": "W14"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Estado Nacional",
+   "type": "Talk show",
+   "url": "https://www.24horas.cl/programas/estado-nacional/mirosevic-acusa-al-gobierno-de-kast-de-frenar-la-agenda-de-seguridad",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Vlado Mirosevic (PL), Constitution Committee chair; President Kast; Finance Minister Quiroz; spokesperson Arenas",
+   "strength": 2,
+   "note": "Mirosevic answered the President's call. He says the committee has met more than any other, accuses the government of backing a Carabineros bill and then adding a change that undercut it, and says it puts money into the economic agenda but not security (he names Quiroz). He says Kast 'faltó a la verdad' and that spokesperson Arenas will be more aggressive. He puts expulsions at about 2,300 against the 300,000 promised and says the opposition would back Kast on sovereignty with Argentina. Direction: against the government's reading of the blockage; the dispute now involves funding as well as scheduling. Shared evidence across T01, T03, T29 and T30.",
+   "context": "Estado Nacional (TVN), Sun 13 Dec 2026, interview with Sen. Mirosevic; read through 24horas.cl and Radio UChile write-ups; panel, other guests and closing not read",
+   "quote": "No están poniendo la plata",
+   "id": "D603",
+   "week": "W14"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Estado Nacional",
+   "type": "Talk show",
+   "url": "https://radio.uchile.cl/2026/12/13/vlado-mirosevic-acusa-al-presidente-kast-de-faltar-a-la-verdad-y-cuestiona-el-tono-del-ministro-gonzalo-arenas/",
+   "topic": "T03",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Vlado Mirosevic (PL)",
+   "strength": 2,
+   "note": "Mirosevic said his committee will discuss the bill extending the detention of irregular migrants under expulsion orders in the week of 21 Dec; he supports extending it but not as an urgent matter. Direction: mixed (support in principle, no urgency). It sets the committee's date for the retención migratoria bill, which went to T03 in W13. The reviewer's reflection (14 Dec) asks that Arrau's framing of expulsions on the same day be read with it.",
+   "context": "Estado Nacional (TVN), Sun 13 Dec 2026, Sen. Mirosevic; read through Radio UChile",
+   "quote": "",
+   "id": "D604",
+   "week": "W14"
+  },
+  {
+   "date": "2026-12-14",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.cnnchile.com/lodijeronencnn/si-es-sin-mirosevic-va-a-ser-sin-mirosevic-senadora-nunez-anuncia-sesion-especial-para-este-miercoles-por-reforma-migratoria/",
+   "topic": "T03",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Senate President Paulina Núñez (RN); Sen. Mirosevic; President Kast",
+   "strength": 2,
+   "note": "Núñez announced a special Senate session on Wed 16 Dec to vote the government's insistence on the bill extending detention of irregular migrants awaiting expulsion, 'with or without' Mirosevic, and argued the committee report is non-binding. Kast welcomed it ('Los chilenos no pueden seguir esperando'). Written coverage dated 15 Dec (La Tercera, not a Thursday source) says the vote was rescheduled to Mon 21 Dec after the committee was given until Thu 17 Dec to report on the quorum, and that Mirosevic then said he would vote in favour. The Chamber had rejected the constitutional reform on 22 Sep with 88 votes against 89 needed. Direction: for (moves the bill to the floor). Part of the same dispute as D603. The reviewer's reflection (16 Dec) flagged this interview.",
+   "context": "Tolerancia Cero (CNN Chile), Mon 14 Dec 2026, interview with Sen. Núñez; read through the CNN Chile and BioBioChile write-ups, video not seen",
+   "quote": "Si es sin Mirosevic, va a ser sin Mirosevic",
+   "id": "D605",
+   "week": "W14"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/13/arrau-emplaza-a-mirosevic-por-retrasos-en-agenda-de-seguridad-y-acusa-que-no-se-respetan-las-urgencias.shtml",
+   "topic": "T29",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Security Minister Martín Arrau",
+   "strength": 1,
+   "note": "Arrau said the government will advance Naín-Retamal 2.0 and the Rules on the Use of Force (RUF) to strengthen the police. No bill number, date or urgency was reported. Direction: for, announcement only.",
+   "context": "Mesa Central (T13), Sun 13 Dec 2026, Minister Arrau; read through the t13.cl article",
+   "quote": "",
+   "id": "D606",
+   "week": "W14"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/noticia/mesa-central/ministro-arrau-apunta-puerta-giratoria-anuncia-cambios-para-enfrentar-reinciden-13-12-2026",
+   "topic": "T28",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Security Minister Martín Arrau",
+   "strength": 1,
+   "note": "Arrau acknowledged the prison system's problems, which he blamed on historical neglect, and warned against prisons becoming places where crime is reproduced. No measure or date. Direction: for, rhetoric only; the Gendarmería organic law announced on 3 Dec is not mentioned in the material read.",
+   "context": "Mesa Central (T13), Sun 13 Dec 2026, Minister Arrau; read through the t13.cl article",
+   "quote": "",
+   "id": "D607",
+   "week": "W14"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/noticia/mesa-central/exministro-nicolas-grau-cuestiona-respuesta-del-gobierno-ante-desempleo-propone-13-12-2026",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Former Economy Minister Nicolás Grau",
+   "strength": 1,
+   "note": "Grau, from the opposition side, said unemployment is 10% with nearly one million people out of work, criticised the government for relying on its reforms and tax cuts, and proposed three measures: stronger hiring subsidies (including extending the Subsidio Único al Empleo to men aged 25–55 and reversing a 30% cut to it in 2027), faster public investment and more state-guaranteed credit (FOGAPE). He opposed new pension-fund withdrawals ('retiros') proposed by the PDG. Direction: against the PDG's withdrawals, for subsidies; a former minister, not a party leader, so held at 1.",
+   "context": "Mesa Central (T13), Sun 13 Dec 2026, interview with Nicolás Grau; read through the t13.cl article",
+   "quote": "Es inexplicable que la inversión pública esté cayendo un 20%",
+   "id": "D608",
+   "week": "W14"
+  },
+  {
+   "date": "2026-12-14",
+   "source": "Tele13 Radio",
+   "type": "Radio interview",
+   "url": "https://www.theclinic.cl/2026/12/14/asumo-la-responsabilidad-la-autocritica-del-ministro-rau-ante-la-grave-crisis-de-empleo-y-sus-diferencias-con-quiroz/",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Labour Minister Tomás Rau",
+   "strength": 2,
+   "note": "Rau said the package of about ten hiring and labour measures, expected the week before, was delayed by Finance's observations, that the draft articles are ready and that the measures should be presented this week (13–19 Dec). He took responsibility for not launching a broad labour reform at the start of the term. On Mon 14 Dec at the Chamber Finance Committee Quiroz said more measures would come 'this week and next' (Emol, The Clinic; not Thursday sources). Direction: for (a dated commitment, nothing filed yet). The reviewer's W13 note on 100 days and unemployment applies. Same ten measures as W13 (D586).",
+   "context": "Tele13 Radio (Mesa Central interview), Mon 14 Dec 2026, Minister Rau; read through The Clinic and Emol write-ups, audio not heard",
+   "quote": "Asumo la responsabilidad",
+   "id": "D609",
+   "week": "W14"
+  },
+  {
+   "date": "2026-12-14",
+   "source": "Tele13 Radio",
+   "type": "Radio interview",
+   "url": "https://www.theclinic.cl/2026/12/14/ministro-quiroz-cambia-de-parecer-y-anuncia-nuevas-medidas-para-enfrentar-el-desempleo-tras-haber-desmentido-al-presidente-de-la-udi/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Labour Minister Rau; Finance Minister Quiroz; UDI president Guillermo Ramírez",
+   "strength": 2,
+   "note": "Rau said he and Quiroz differ openly, calls them natural, and that rumours of his exit create uncertainty. The week's dispute: on 10 Dec Quiroz contradicted UDI president Ramírez, who had said new jobs measures would be announced; on 14 Dec Quiroz said more measures would come after all (Emol, The Clinic, El Desconcierto). The reviewer's reflection (14 Dec) links this to the coalition: the UDI is part of the government and the unemployment rate is the reason. Direction: against cohesion; a policy follows (jobs measures, T06). Quiroz's remark on getting up early (9–10 Dec, W13) was replayed on Mesa Central, per the reflection, and is not recoded.",
+   "context": "Tele13 Radio (Mesa Central interview with Rau), Mon 14 Dec; Los Columnistas de Mesa Central episode on Ramírez and Quiroz (not dated here); reflections W14-mxnwa99p and W14-mxmkj6i1",
+   "quote": "",
+   "id": "D610",
+   "week": "W14"
+  },
+  {
+   "date": "2026-12-16",
+   "source": "Tele13 Radio",
+   "type": "Radio interview",
+   "url": "https://mdstrm.com/feeds/13-radios/entrevista-de-mesa-central",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Karol Cariola (PC)",
+   "strength": 1,
+   "note": "Episode description only: Cariola discusses the proposed Emergency Family Income (IFE) for the unemployed, the Chile Despega plan and the government's management. Emol reports that the Chamber Finance Committee ruled the IFE amendment inadmissible on 14 Dec because it implies spending only the Executive can start (a Friday-run source, not coded here). Direction: for the proposal, blocked on admissibility.",
+   "context": "Tele13 Radio (Entrevista de Mesa Central feed), Wed 16 Dec 2026, interview with Iván Valenzuela; description only",
+   "quote": "",
+   "id": "D611",
+   "week": "W14"
   }
  ],
  "concepts": {

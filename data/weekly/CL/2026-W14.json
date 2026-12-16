@@ -1,0 +1,476 @@
+{
+ "week": {
+  "id": "W14",
+  "label": "13–19 Dec",
+  "start": "2026-12-13",
+  "end": "2026-12-19"
+ },
+ "generated": "2026-12-16",
+ "protocol": "v0.5",
+ "reviewStatus": "proposed",
+ "partial": true,
+ "coveredTo": "2026-12-16",
+ "note": "Partial week (Thursday run, part 1, shifted a day because the reviewer is off on Fri 18 Dec): the sources that need transcription, from Sun 13 Dec to Wed 16 Dec, in items D600–D611. Part 2 runs on Thu 17 Dec, the reviewer reviews on Thu evening and the release stays on Sat 19 Dec. Levels are carried from the reviewed W13 file unchanged; no new signals, concept checks or new topics (part 2 writes them, including the proposed repeat-offending topic). The W13 rulings were applied in coding: each security event names the policy it feeds, and the housing topic and the Termómetro político source (Descifra) are for part 2. The reviewer's W14 reflections guided coding: D601, D603, D604, D605 and D610. Programmes were again read through written coverage (no video, audio or transcripts); several pages needed a permission nobody could give in this unattended run. The pasted W13 links (three YouTube videos and two Spotify episodes) could not be opened or transcribed here. See coverage and requests.",
+ "levels": {
+  "T01": [
+   2,
+   2
+  ],
+  "T02": [
+   1,
+   1
+  ],
+  "T03": [
+   1,
+   1
+  ],
+  "T04": [
+   2,
+   1
+  ],
+  "T05": [
+   0,
+   1
+  ],
+  "T06": [
+   3,
+   2
+  ],
+  "T07": [
+   1,
+   2
+  ],
+  "T08": [
+   1,
+   1
+  ],
+  "T09": [
+   0,
+   2
+  ],
+  "T10": [
+   0,
+   0
+  ],
+  "T11": [
+   0,
+   0
+  ],
+  "T12": [
+   0,
+   0
+  ],
+  "T13": [
+   1,
+   0
+  ],
+  "T14": [
+   1,
+   1
+  ],
+  "T15": [
+   0,
+   1
+  ],
+  "T16": [
+   0,
+   1
+  ],
+  "T17": [
+   0,
+   2
+  ],
+  "T18": [
+   1,
+   1
+  ],
+  "T19": [
+   0,
+   1
+  ],
+  "T20": [
+   0,
+   0
+  ],
+  "T21": [
+   1,
+   1
+  ],
+  "T22": [
+   2,
+   1
+  ],
+  "T23": [
+   0,
+   0
+  ],
+  "T24": [
+   1,
+   2
+  ],
+  "T25": [
+   1,
+   2
+  ],
+  "T26": [
+   2,
+   1
+  ],
+  "T27": [
+   1,
+   3
+  ],
+  "T28": [
+   2,
+   1
+  ],
+  "T29": [
+   1,
+   2
+  ],
+  "T30": [
+   0,
+   2
+  ]
+ },
+ "items": [
+  {
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/noticia/mesa-central/ministro-arrau-apunta-puerta-giratoria-anuncia-cambios-para-enfrentar-reinciden-13-12-2026",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Security Minister Martín Arrau",
+   "strength": 2,
+   "note": "New in W14. Arrau announced a bill against multirreincidencia (repeat offending), changes to the adolescent criminal responsibility law, changes to the mechanisms that reduce sentences for serious crimes and higher penalties for adults who recruit minors. No dates were given. Direction: for (executive commitment, no bill filed yet). Candidate new topic 'repeat offending' (reviewer, 15 Dec); coded under the T01 umbrella until the Friday run proposes it.",
+   "context": "Mesa Central (T13, host Iván Valenzuela), Sun 13 Dec 2026, interview with Minister Arrau; read through the t13.cl article, video not seen",
+   "quote": "Tenemos un sistema ingenuo",
+   "id": "D600"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/noticia/mesa-central/ministro-arrau-apunta-puerta-giratoria-anuncia-cambios-para-enfrentar-reinciden-13-12-2026",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Frame consensus",
+   "actor": "Security Minister Martín Arrau",
+   "strength": 2,
+   "note": "Arrau frames insecurity as a 'revolving door' of repeat offenders and cites three cases: a habitual offender in Lota with 70 prior arrests, the killer of a carabinero with 14 arrests and seven prior prison terms, and the Bellavista killing of Maximiliano Rosas. The reviewer's reflection (14 Dec) hears the same frame, repeat offending, on Los Columnistas de Mesa Central and in a magazine story on a 2015 case; that episode was not read. 24 Horas reports that one Bellavista suspect had served about three years of a six-year sentence for a 2014 robbery-homicide committed at 16. The Bellavista event itself is D576 (W13, 6–10 Dec) and is not recoded. Direction: for. The frame ties several cases to one policy (sentencing and release), which supports a topic of its own.",
+   "context": "Mesa Central (T13), Sun 13 Dec 2026, Minister Arrau; 24horas.cl on the suspect's record (9–10 Dec); the reviewer's reflections W14-mxn8b19c and W14-mxncbxxb",
+   "quote": "",
+   "id": "D601"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/13/arrau-emplaza-a-mirosevic-por-retrasos-en-agenda-de-seguridad-y-acusa-que-no-se-respetan-las-urgencias.shtml",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "Agenda tool used (urgency)",
+   "actor": "Security Minister Martín Arrau; Sen. Vlado Mirosevic (PL)",
+   "strength": 2,
+   "note": "Arrau said the Senate does not respect the urgencies on security and migration bills, named Mirosevic (chair of the Constitution Committee) and the DNA-testing bill, stuck in Senate committees after passing the Chamber. He hoped some ACOT bills would be law before Christmas and said eight have advanced, most already law. He noted that committee chairs set the agenda and credited Sen. Araya (PPD) with dialogue when he chaired. Direction: against the timetable (urgencies exist, the committee does not schedule them). Follows D563 and D564 (W13).",
+   "context": "Mesa Central (T13), Sun 13 Dec 2026, Minister Arrau, read through BioBioChile and La Tercera write-ups; video not seen",
+   "quote": "Esa norma no se está respetando",
+   "id": "D602"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Estado Nacional",
+   "type": "Talk show",
+   "url": "https://www.24horas.cl/programas/estado-nacional/mirosevic-acusa-al-gobierno-de-kast-de-frenar-la-agenda-de-seguridad",
+   "topic": "T01",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Vlado Mirosevic (PL), Constitution Committee chair; President Kast; Finance Minister Quiroz; spokesperson Arenas",
+   "strength": 2,
+   "note": "Mirosevic answered the President's call. He says the committee has met more than any other, accuses the government of backing a Carabineros bill and then adding a change that undercut it, and says it puts money into the economic agenda but not security (he names Quiroz). He says Kast 'faltó a la verdad' and that spokesperson Arenas will be more aggressive. He puts expulsions at about 2,300 against the 300,000 promised and says the opposition would back Kast on sovereignty with Argentina. Direction: against the government's reading of the blockage; the dispute now involves funding as well as scheduling. Shared evidence across T01, T03, T29 and T30.",
+   "context": "Estado Nacional (TVN), Sun 13 Dec 2026, interview with Sen. Mirosevic; read through 24horas.cl and Radio UChile write-ups; panel, other guests and closing not read",
+   "quote": "No están poniendo la plata",
+   "id": "D603"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Estado Nacional",
+   "type": "Talk show",
+   "url": "https://radio.uchile.cl/2026/12/13/vlado-mirosevic-acusa-al-presidente-kast-de-faltar-a-la-verdad-y-cuestiona-el-tono-del-ministro-gonzalo-arenas/",
+   "topic": "T03",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Vlado Mirosevic (PL)",
+   "strength": 2,
+   "note": "Mirosevic said his committee will discuss the bill extending the detention of irregular migrants under expulsion orders in the week of 21 Dec; he supports extending it but not as an urgent matter. Direction: mixed (support in principle, no urgency). It sets the committee's date for the retención migratoria bill, which went to T03 in W13. The reviewer's reflection (14 Dec) asks that Arrau's framing of expulsions on the same day be read with it.",
+   "context": "Estado Nacional (TVN), Sun 13 Dec 2026, Sen. Mirosevic; read through Radio UChile",
+   "quote": "",
+   "id": "D604"
+  },
+  {
+   "date": "2026-12-14",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.cnnchile.com/lodijeronencnn/si-es-sin-mirosevic-va-a-ser-sin-mirosevic-senadora-nunez-anuncia-sesion-especial-para-este-miercoles-por-reforma-migratoria/",
+   "topic": "T03",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Senate President Paulina Núñez (RN); Sen. Mirosevic; President Kast",
+   "strength": 2,
+   "note": "Núñez announced a special Senate session on Wed 16 Dec to vote the government's insistence on the bill extending detention of irregular migrants awaiting expulsion, 'with or without' Mirosevic, and argued the committee report is non-binding. Kast welcomed it ('Los chilenos no pueden seguir esperando'). Written coverage dated 15 Dec (La Tercera, not a Thursday source) says the vote was rescheduled to Mon 21 Dec after the committee was given until Thu 17 Dec to report on the quorum, and that Mirosevic then said he would vote in favour. The Chamber had rejected the constitutional reform on 22 Sep with 88 votes against 89 needed. Direction: for (moves the bill to the floor). Part of the same dispute as D603. The reviewer's reflection (16 Dec) flagged this interview.",
+   "context": "Tolerancia Cero (CNN Chile), Mon 14 Dec 2026, interview with Sen. Núñez; read through the CNN Chile and BioBioChile write-ups, video not seen",
+   "quote": "Si es sin Mirosevic, va a ser sin Mirosevic",
+   "id": "D605"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/13/arrau-emplaza-a-mirosevic-por-retrasos-en-agenda-de-seguridad-y-acusa-que-no-se-respetan-las-urgencias.shtml",
+   "topic": "T29",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Security Minister Martín Arrau",
+   "strength": 1,
+   "note": "Arrau said the government will advance Naín-Retamal 2.0 and the Rules on the Use of Force (RUF) to strengthen the police. No bill number, date or urgency was reported. Direction: for, announcement only.",
+   "context": "Mesa Central (T13), Sun 13 Dec 2026, Minister Arrau; read through the t13.cl article",
+   "quote": "",
+   "id": "D606"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/noticia/mesa-central/ministro-arrau-apunta-puerta-giratoria-anuncia-cambios-para-enfrentar-reinciden-13-12-2026",
+   "topic": "T28",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Security Minister Martín Arrau",
+   "strength": 1,
+   "note": "Arrau acknowledged the prison system's problems, which he blamed on historical neglect, and warned against prisons becoming places where crime is reproduced. No measure or date. Direction: for, rhetoric only; the Gendarmería organic law announced on 3 Dec is not mentioned in the material read.",
+   "context": "Mesa Central (T13), Sun 13 Dec 2026, Minister Arrau; read through the t13.cl article",
+   "quote": "",
+   "id": "D607"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/noticia/mesa-central/exministro-nicolas-grau-cuestiona-respuesta-del-gobierno-ante-desempleo-propone-13-12-2026",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Former Economy Minister Nicolás Grau",
+   "strength": 1,
+   "note": "Grau, from the opposition side, said unemployment is 10% with nearly one million people out of work, criticised the government for relying on its reforms and tax cuts, and proposed three measures: stronger hiring subsidies (including extending the Subsidio Único al Empleo to men aged 25–55 and reversing a 30% cut to it in 2027), faster public investment and more state-guaranteed credit (FOGAPE). He opposed new pension-fund withdrawals ('retiros') proposed by the PDG. Direction: against the PDG's withdrawals, for subsidies; a former minister, not a party leader, so held at 1.",
+   "context": "Mesa Central (T13), Sun 13 Dec 2026, interview with Nicolás Grau; read through the t13.cl article",
+   "quote": "Es inexplicable que la inversión pública esté cayendo un 20%",
+   "id": "D608"
+  },
+  {
+   "date": "2026-12-14",
+   "source": "Tele13 Radio",
+   "type": "Radio interview",
+   "url": "https://www.theclinic.cl/2026/12/14/asumo-la-responsabilidad-la-autocritica-del-ministro-rau-ante-la-grave-crisis-de-empleo-y-sus-diferencias-con-quiroz/",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Labour Minister Tomás Rau",
+   "strength": 2,
+   "note": "Rau said the package of about ten hiring and labour measures, expected the week before, was delayed by Finance's observations, that the draft articles are ready and that the measures should be presented this week (13–19 Dec). He took responsibility for not launching a broad labour reform at the start of the term. On Mon 14 Dec at the Chamber Finance Committee Quiroz said more measures would come 'this week and next' (Emol, The Clinic; not Thursday sources). Direction: for (a dated commitment, nothing filed yet). The reviewer's W13 note on 100 days and unemployment applies. Same ten measures as W13 (D586).",
+   "context": "Tele13 Radio (Mesa Central interview), Mon 14 Dec 2026, Minister Rau; read through The Clinic and Emol write-ups, audio not heard",
+   "quote": "Asumo la responsabilidad",
+   "id": "D609"
+  },
+  {
+   "date": "2026-12-14",
+   "source": "Tele13 Radio",
+   "type": "Radio interview",
+   "url": "https://www.theclinic.cl/2026/12/14/ministro-quiroz-cambia-de-parecer-y-anuncia-nuevas-medidas-para-enfrentar-el-desempleo-tras-haber-desmentido-al-presidente-de-la-udi/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Labour Minister Rau; Finance Minister Quiroz; UDI president Guillermo Ramírez",
+   "strength": 2,
+   "note": "Rau said he and Quiroz differ openly, calls them natural, and that rumours of his exit create uncertainty. The week's dispute: on 10 Dec Quiroz contradicted UDI president Ramírez, who had said new jobs measures would be announced; on 14 Dec Quiroz said more measures would come after all (Emol, The Clinic, El Desconcierto). The reviewer's reflection (14 Dec) links this to the coalition: the UDI is part of the government and the unemployment rate is the reason. Direction: against cohesion; a policy follows (jobs measures, T06). Quiroz's remark on getting up early (9–10 Dec, W13) was replayed on Mesa Central, per the reflection, and is not recoded.",
+   "context": "Tele13 Radio (Mesa Central interview with Rau), Mon 14 Dec; Los Columnistas de Mesa Central episode on Ramírez and Quiroz (not dated here); reflections W14-mxnwa99p and W14-mxmkj6i1",
+   "quote": "",
+   "id": "D610"
+  },
+  {
+   "date": "2026-12-16",
+   "source": "Tele13 Radio",
+   "type": "Radio interview",
+   "url": "https://mdstrm.com/feeds/13-radios/entrevista-de-mesa-central",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Karol Cariola (PC)",
+   "strength": 1,
+   "note": "Episode description only: Cariola discusses the proposed Emergency Family Income (IFE) for the unemployed, the Chile Despega plan and the government's management. Emol reports that the Chamber Finance Committee ruled the IFE amendment inadmissible on 14 Dec because it implies spending only the Executive can start (a Friday-run source, not coded here). Direction: for the proposal, blocked on admissibility.",
+   "context": "Tele13 Radio (Entrevista de Mesa Central feed), Wed 16 Dec 2026, interview with Iván Valenzuela; description only",
+   "quote": "",
+   "id": "D611"
+  }
+ ],
+ "frame": [
+  {
+   "theme": "The security agenda: Kast and Arrau against Mirosevic, now over money as well as scheduling",
+   "sources": [
+    "Mesa Central 13 Dec (Arrau)",
+    "Estado Nacional 13 Dec (Mirosevic)",
+    "Tolerancia Cero 14 Dec (Núñez)"
+   ],
+   "said": "Arrau said the Senate does not respect the urgencies and hoped some ACOT bills would be law before Christmas; Mirosevic said the government funds the economic agenda but not security, named Quiroz and accused Kast of not telling the truth. Núñez, the Senate president, opened a second front by calling a floor session over the committee.",
+   "use": "Coded D602, D603 and D605 (T01, T03). The dispute now carries a funding claim, which the Friday run should check against the budget and the Carabineros bill."
+  },
+  {
+   "theme": "Repeat offending (reincidencia) as the lens on the Bellavista killing",
+   "sources": [
+    "Mesa Central 13 Dec (Arrau)",
+    "Los Columnistas de Mesa Central 14 Dec (reviewer's reflection; episode not read)"
+   ],
+   "said": "Arrau called the system 'ingenuo' and announced a multirreincidencia bill and changes to the adolescent responsibility law; the reviewer heard the same frame on Los Columnistas, with a magazine story on a 2015 case that ended in a second killing. 24 Horas reports a Bellavista suspect served about three years of a six-year sentence for a 2014 killing committed at 16.",
+   "use": "Coded D600 and D601 under the T01 umbrella. The reviewer's lead (15 Dec) asks for a topic of its own, linked to the security topics; the Friday run proposes it under newTopics and decides where D576 and D601 sit."
+  },
+  {
+   "theme": "The migration reform and the Senate: a floor session over the committee chair",
+   "sources": [
+    "Tolerancia Cero 14 Dec (Núñez)",
+    "Estado Nacional 13 Dec (Mirosevic)",
+    "Mesa Central 13 Dec (Arrau)"
+   ],
+   "said": "The bill extending detention of irregular migrants under expulsion orders was rejected in the Chamber on 22 Sep with 88 votes against 89 needed, and the government used the insistence route. Núñez called a special session for Wed 16 Dec; Mirosevic put his committee's debate in the week of 21 Dec. Later written coverage (15 Dec) moved the floor vote to Mon 21 Dec.",
+   "use": "Coded D604 and D605 under T03 politics; the vote date goes to the calendar on Friday."
+  },
+  {
+   "theme": "Unemployment at 10% and disagreement inside the government on what to do",
+   "sources": [
+    "Mesa Central 13 Dec (Grau)",
+    "Tele13 Radio 14 Dec (Rau)",
+    "Tele13 Radio 16 Dec (Cariola)",
+    "Animales Políticos 14 Dec (reviewer's reflection; episode not read)"
+   ],
+   "said": "Grau (opposition) proposed subsidies, public investment and credit and opposed new withdrawals; Rau admitted a delay of about ten measures because of Finance's observations; the UDI president and the Finance Minister contradicted each other on 10 Dec before Quiroz said measures would come; the PC proposes an IFE for the unemployed, which the Chamber committee ruled inadmissible on 14 Dec.",
+   "use": "Coded D608, D609, D610 and D611 (T06 politics; Cross-cutting events within government). The reviewer's reflection on the coalition angle is used in D610."
+  },
+  {
+   "theme": "Inflation as the week's key figure (reviewer's reflection)",
+   "sources": [
+    "Mesa Central 13 Dec (a panellist, per the reviewer's reflection; panel not read)"
+   ],
+   "said": "A Mesa Central panellist named the CPI (November 4.8% in twelve months, published 7 Dec) as the key figure of the past week; the reviewer asks that it count as an indicator change, not a focusing event.",
+   "use": "Not coded again: the release is D589 (W13, T22), dated 7 Dec. Friday checks the 15 Dec Central Bank meeting and any new indicator."
+  },
+  {
+   "theme": "Quiroz's remark about getting up early replayed as a cuña",
+   "sources": [
+    "Mesa Central 13 Dec (per the reviewer's reflection; not found in the written coverage read)"
+   ],
+   "said": "The remark (9–10 Dec) drew opposition criticism and was explained by Quiroz on 10 Dec; the reflection hears it again on Sunday as blaming citizens for the economy.",
+   "use": "Set aside as a new item: the event is W13 (9–10 Dec), and the programme's own treatment was not read. Mentioned in D610 as context; it may affect T06 politics if it recurs."
+  },
+  {
+   "theme": "Cabinet after Poduje: Rolando at Housing and a third change in Kast's cabinet",
+   "sources": [
+    "Los Columnistas de Mesa Central (episode titles of 8–11 Dec)"
+   ],
+   "said": "Episodes discussed Rolando's arrival at the Housing Ministry and the third cabinet change; none from 13–16 Dec could be listed.",
+   "use": "Set aside for this run: W13 events already coded under Cross-cutting. The reviewer's W13 note on a housing topic is for Friday."
+  }
+ ],
+ "coverage": {
+  "CL-T01": {
+   "scanned": 3,
+   "note": "Estado Nacional, Sun 13 Dec: the 24horas.cl programme page could not be fetched (permission not answered in this unattended run); read the Mirosevic interview through 24horas.cl and Radio UChile pages found by search. Panel, other guests, the review of the week and the closing were not read."
+  },
+  "CL-T02": {
+   "scanned": 2,
+   "note": "Tolerancia Cero, Mon 14 Dec: the CNN Chile 'lo dijeron en CNN' page could not be fetched; read the Núñez interview through the CNN Chile and BioBioChile write-ups. Opening review and every Minuto de confianza not found; video not seen."
+  },
+  "CL-T03": {
+   "scanned": 5,
+   "note": "Mesa Central, Sun 13 Dec: the t13.cl tag page (the Arrau and Grau articles dated 13 Dec; the newest episode listed there is 6 Dec) and the BioBioChile report on Arrau. Panel review and editorial closing not read; the Grau and Arrau articles read in full."
+  },
+  "CL-N11": {
+   "scanned": 10,
+   "note": "Tele13 Radio: the Entrevista de Mesa Central podcast feed (mdstrm.com), ten episodes listed, four dated 14–16 Dec (Rau, Loreto Cox, Estévez, Cariola). Read descriptions only; Rau's interview through The Clinic and Emol. This follows the 10 Dec ledger decision (RSS feed); the original podcasts list was not opened."
+  },
+  "CL-N13": {
+   "scanned": 0,
+   "note": "Radio Duna, Hablemos en Off: one search returned only old episodes; none dated 13–16 Dec."
+  },
+  "CL-N19": {
+   "scanned": 0,
+   "note": "Buenos Días a Todos (TVN): one search found no interview for 14–16 Dec."
+  },
+  "CL-N21": {
+   "scanned": 0,
+   "note": "Contigo en la Mañana (CHV): one search found no segment for 14–16 Dec; section page not opened."
+  },
+  "CL-T05": {
+   "scanned": 0,
+   "note": "De esto se habla: one search found no episode for 13–16 Dec."
+  },
+  "CL-P02": {
+   "scanned": 0,
+   "note": "Animales Políticos: the episode of 14 Dec (per the reviewer's reflection) was not found; poderato.com could not be fetched (permission not answered). Read only through the reflection."
+  },
+  "CL-P04": {
+   "scanned": 5,
+   "note": "Los Columnistas de Mesa Central: the Apple Podcasts page was a stored copy of 11 Dec (five episodes, titles read: Ramírez and Quiroz, Rolando at Housing, the third cabinet change, Poduje's exit, Poduje and Dipres). No episode of 14–16 Dec could be listed; the reflection on the 14 Dec episode is used."
+  },
+  "CL-P06": {
+   "scanned": 0,
+   "note": "Conversaciones sin Pauta: not found for 13–16 Dec."
+  },
+  "CL-E02": {
+   "scanned": 0,
+   "note": "ICARE events: ENADE 2026 was on 28 Oct; no ICARE event found for 13–16 Dec."
+  }
+ },
+ "requests": [
+  {
+   "source": "CL-P04",
+   "item": "Los Columnistas de Mesa Central, Mon 14 Dec 2026 episode (reincidencia, the magazine story on the 2015 case)",
+   "need": "Title and one or two lines on the main argument; the name of the magazine and the case."
+  },
+  {
+   "source": "CL-T02",
+   "item": "Tolerancia Cero, Mon 14 Dec 2026 (CNN Chile / YouTube)",
+   "need": "The opening review and each Minuto de confianza; notes on the Núñez interview beyond migration."
+  },
+  {
+   "source": "CL-T03",
+   "item": "Mesa Central, Sun 13 Dec 2026 (t13.cl)",
+   "need": "The panel's review of the week and the editorial closing: inflation, the Quiroz remark, the Rosas case."
+  },
+  {
+   "source": "CL-T01",
+   "item": "Estado Nacional, Sun 13 Dec 2026 (24horas.cl)",
+   "need": "Panel, other guests, the review of the week and the closing commentary."
+  },
+  {
+   "source": "CL-P02",
+   "item": "Animales Políticos, Mon 14 Dec 2026 (poderato.com)",
+   "need": "Notes on the segment on Ramírez, Quiroz and the UDI."
+  },
+  {
+   "source": "CL-N11",
+   "item": "Tele13 Radio, Rau interview of 14 Dec (audio) and Cariola of 16 Dec",
+   "need": "The minutes on the timing of the ten labour measures and on the IFE."
+  },
+  {
+   "source": "CL-N19/N21",
+   "item": "Matinales (TVN, Chilevisión, Mega, Canal 13), 14–16 Dec",
+   "need": "Names and dates of any ministerial or legislator interview; none found by search."
+  },
+  {
+   "source": "CL-N13/P06/T05",
+   "item": "Hablemos en Off, Conversaciones sin Pauta, De esto se habla, 13–16 Dec",
+   "need": "Episode titles and guests."
+  }
+ ]
+}
