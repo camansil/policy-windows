@@ -11,6 +11,8 @@ This repository holds the static website and the data for the **Chile pilot** (f
 - **Topics (evidence producers, policy entrepreneurs, journalists):** two entry points, *On the agenda now* (potential windows and topics with one strong stream) and *All topics*, with filters, a follow list and a detail panel per topic.
 - **Method:** how the monitor works, in general terms.
 - **Data:** downloads and a filterable table of coded items.
+- **Landing pages** (`landing.html`, `landing-es.html`, `landing-pt.html`): what a policy window is, and how the monitor works with the [map of researchers](https://camansil.github.io/country-researchers/landing-es.html): the monitor says *when*, the map says *who* has the evidence.
+- **Beta:** every page carries a Beta label while the pilot runs.
 - **Country menu:** Chile; Colombia shows a "pilot in preparation" page until its first reviewed runs.
 
 The reviewers' back end (source logs, leads, Signal Review page, runbook) is in [camansil/back-end](https://github.com/camansil/back-end). The map of researchers is in [camansil/country-researchers](https://github.com/camansil/country-researchers).

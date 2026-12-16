@@ -180,16 +180,49 @@ footer p + p { margin-top: 6px; }
   .legend-m { display: flex; }
   .topbar nav { gap: 16px; }
 }
+
+/* beta */
+.beta { font: 700 11px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--ink); background: var(--light); border-radius: 999px; padding: 5px 9px; }
+.betabar { background: var(--light); color: var(--ink); font: 400 15px/1.5 var(--display); }
+.betabar p { max-width: none; padding-block: 12px; }
+
+/* the link with the map of researchers */
+.flow { margin-top: 48px; display: grid; grid-template-columns: 1fr 40px 1fr 40px 1.15fr; align-items: stretch; }
+.fcard { border-radius: 18px; padding: 24px; background: #fff; display: grid; align-content: start; gap: 10px; }
+.fcard.join { background: var(--ink); color: #eef2f4; }
+.fcard .tag { font: 600 13px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--text-2); }
+.fcard.join .tag { color: var(--light); }
+.fcard h3 { font-size: 22px; }
+.fcard p { font-size: 17px; color: var(--text-2); }
+.fcard.join p { color: #c3ccd4; }
+.fcard a, .fcard .here { font: 600 16px/1.3 var(--display); margin-top: 4px; }
+.fcard .here { color: var(--text-2); }
+.mark { display: flex; gap: 4px; height: 6px; }
+.mark span { flex: 0 0 22px; border-radius: 3px; }
+.dots { display: flex; gap: 6px; height: 10px; align-items: center; }
+.dots span { width: 10px; height: 10px; border-radius: 50%; background: #1f6f5c; }
+.dots span:nth-child(2) { background: #c2562d; width: 7px; height: 7px; }
+.arrow { display: grid; place-items: center; color: var(--text-2); font: 400 26px/1 var(--display); }
+.callout { margin-top: 32px; border-left: 3px solid var(--policy); padding: 4px 0 4px 18px; font-size: 19px; max-width: 70ch; }
+@media (max-width: 560px) {
+  .topbar { flex-wrap: wrap; gap: 14px; }
+  .brand, .topbar nav a { white-space: nowrap; }
+}
+@media (max-width: 900px) {
+  .flow { grid-template-columns: 1fr; gap: 6px; }
+  .arrow { height: 34px; }
+}
 </style>
 </head>
 <body>
 
 <header class="hero">
   <div class="wrap topbar">
-    <a class="brand" href="landing-es.html"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>Policy Window Monitor</a>
+    <a class="brand" href="landing-es.html"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>Policy Window Monitor <span class="beta" title="Versión beta">Beta</span></a>
     <nav aria-label="Página">
       <a href="#streams">Las tres corrientes</a>
       <a href="#timing">Cuándo actuar</a>
+      <a href="https://camansil.github.io/country-researchers/landing-es.html">Mapa de investigadores</a>
       <span class="lang" aria-label="Idioma"><span><a href="landing.html" hreflang="en" lang="en">EN</a></span> <span aria-current="page">ES</span> <span><a href="landing-pt.html" hreflang="pt" lang="pt">PT</a></span></span>
       <a href="index-es.html">Abrir el monitor</a>
     </nav>
@@ -233,6 +266,7 @@ footer p + p { margin-top: 6px; }
   <div class="wrap legend-m" aria-hidden="true"><span style="--c: var(--problem)">Problemas</span><span style="--c: var(--politics)">Política</span><span style="--c: var(--policy)">Políticas</span></div>
   <div class="wrap live" id="live" hidden></div>
 </header>
+<div class="betabar"><div class="wrap"><p><b>Versión beta.</b> Un piloto: un revisor y aún sin doble codificación. Los niveles de la última semana son propuestas hasta que se revisan.</p></div></div>
 
 <main>
   <section class="paper">
@@ -330,6 +364,22 @@ footer p + p { margin-top: 6px; }
     </div>
   </section>
 
+  <section class="paper" id="researchers">
+    <div class="wrap">
+      <h2>Publicar no es la meta</h2>
+      <p class="lede" style="margin-top:24px">Si quiere que su investigación tenga impacto más allá del artículo, el momento importa tanto como la calidad. La mayor parte del tiempo la puerta está cerrada. Cuando se abre una ventana, la evidencia puede llegar a una decisión, pero solo si alguien sabe quién la tiene.</p>
+      <div class="flow">
+        <div class="fcard"><span class="mark" aria-hidden="true"><span style="background:var(--problem)"></span><span style="background:var(--politics)"></span><span style="background:var(--policy)"></span></span><span class="tag">Cuándo</span><h3>Policy Window Monitor</h3><p>Identifica cada semana los temas en que se está abriendo una ventana.</p><span class="here">Está aquí</span></div>
+        <div class="arrow" aria-hidden="true">+</div>
+        <div class="fcard"><span class="dots" aria-hidden="true"><span></span><span></span><span></span></span><span class="tag">Quién</span><h3>Mapa de investigadores</h3><p>Muestra quién en el país ha publicado estudios empíricos relevantes para las políticas sobre cada tema.</p><a href="https://camansil.github.io/country-researchers/index.html?lang=es">Abrir el mapa →</a></div>
+        <div class="arrow" aria-hidden="true">=</div>
+        <div class="fcard join"><span class="tag">Juntos</span><h3>Evidencia en el momento justo</h3><p>Cuando se abre una ventana sobre un tema, el mapa muestra quién tiene la evidencia. Luego una persona los conecta con quienes deciden, mientras la ventana sigue abierta.</p></div>
+      </div>
+      <p class="callout"><b>Si usted investiga:</b> búsquese en el mapa, siga su tema en el monitor y tenga su evidencia lista para las semanas en que puede cambiar una decisión.</p>
+      <div class="cta-row"><a class="btn" style="background:var(--ink);color:#fff" href="https://camansil.github.io/country-researchers/landing-es.html">Explorar el mapa de investigadores</a></div>
+    </div>
+  </section>
+
   <section class="paper">
     <div class="wrap">
       <h2>Cada semana, leído y revisado</h2>
@@ -363,6 +413,7 @@ footer p + p { margin-top: 6px; }
 
 <footer>
   <div class="wrap">
+    <p><b>Versión beta.</b> Un piloto: un revisor y aún sin doble codificación. Los niveles de la última semana son propuestas hasta que se revisan.</p>
     <p>Basado en John W. Kingdon, <i lang="en">Agendas, Alternatives, and Public Policies</i> (1984). Una ventana señalada es una apertura probable, no una certeza, ni un respaldo a ninguna propuesta.</p>
     <p>Policy Window Monitor (Monitor de Ventanas de Oportunidad), un piloto para América Latina y el Caribe.</p>
   </div>
