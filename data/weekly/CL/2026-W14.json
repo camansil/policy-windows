@@ -10,7 +10,7 @@
  "reviewStatus": "proposed",
  "partial": false,
  "coveredTo": "2026-12-17",
- "note": "Complete week (the Friday run was brought forward to Thu 17 Dec because the reviewer is off on Fri 18 Dec; the review is tonight and the release stays on Sat 19 Dec). Covers Sun 13 Dec to Thu 17 Dec: Thursday's items D600–D611 (programmes read through written coverage) plus D612–D634 from the Friday sources (polls, Central Bank, Chamber, Senate, cabinet, the press). Six items are dated 11–12 Dec (four from the Black & White survey, D614 and D616–D618; The Clinic column, D633; the Constitutional Court's hearing, D634) because W13 did not see them; the runbook allows it. Anything published after the morning of Thu 17 Dec, on Fri 18 Dec or on Sat 19 Dec is for the next Thursday run, including the 18 Dec cabinet swearing-in and the Senate Constitution Committee's quorum report of 17 Dec. Rulings of 10 and 13 Dec applied: security events name the policy they feed, the repeat-offending topic is proposed as T31, and the carry rule dropped 15 streams that had three weeks without items. Not reachable in this run: the Senate, Chamber and gob.cl pages (refused), El Mercurio and the weekend opinion pages, the newsletters (Unholster, Ex-Ante, La Tercera digest) and the video and audio of the programmes; see coverage and requests.",
+ "note": "Complete week (the Friday run was brought forward to Thu 17 Dec because the reviewer is off on Fri 18 Dec; the review is tonight and the release stays on Sat 19 Dec). Covers Sun 13 Dec to Thu 17 Dec: Thursday's items D600–D611 (programmes read through written coverage) plus D612–D634 from the Friday sources (polls, Central Bank, Chamber, Senate, cabinet, the press). Six items are dated 11–12 Dec (four from the Black & White survey, D614 and D616–D618; The Clinic column, D633; the Constitutional Court's hearing, D634) because W13 did not see them; the runbook allows it. Anything published after the morning of Thu 17 Dec, on Fri 18 Dec or on Sat 19 Dec is for the next Thursday run, including the 18 Dec cabinet swearing-in and the Senate Constitution Committee's quorum report of 17 Dec. Rulings of 10 and 13 Dec applied: security events name the policy they feed, the repeat-offending topic is proposed as T31, and the carry rule dropped 15 streams that had three weeks without items. Not reachable in this run: the Senate, Chamber and gob.cl pages (refused), El Mercurio and the weekend opinion pages, the newsletters (Unholster, Ex-Ante, La Tercera digest) and the video and audio of the programmes; see coverage and requests. Re-run on Thu 17 Dec evening: the reviewer pasted six items after the Friday run (Estado Nacional and Animales Políticos of 13–14 Dec, the Mesa Central transcript, a morning radio interview of Ramírez of 11 Dec, Cómo te lo explico of 16 Dec and the Cadem 708 PDF); they are coded as D642–D660 and as additions to earlier items. No level was changed: the reviewer's decisions on 49 checks and levels (made before this re-run) are kept and applied at the Saturday release.",
  "levels": {
   "T01": [
    2,
@@ -178,7 +178,7 @@
    "concept": "Agenda tool used (urgency)",
    "actor": "Security Minister Martín Arrau; Sen. Vlado Mirosevic (PL)",
    "strength": 2,
-   "note": "Arrau said the Senate does not respect the urgencies on security and migration bills, named Mirosevic (chair of the Constitution Committee) and the DNA-testing bill, stuck in Senate committees after passing the Chamber. He hoped some ACOT bills would be law before Christmas and said eight have advanced, most already law. He noted that committee chairs set the agenda and credited Sen. Araya (PPD) with dialogue when he chaired. Direction: for (urgencies exist) while the committee does not schedule them. Follows D563 and D564 (W13).",
+   "note": "Arrau said the Senate does not respect the urgencies on security and migration bills, named Mirosevic (chair of the Constitution Committee) and the DNA-testing bill, stuck in Senate committees after passing the Chamber. He hoped some ACOT bills would be law before Christmas and said eight have advanced, most already law. He noted that committee chairs set the agenda and credited Sen. Araya (PPD) with dialogue when he chaired. Direction: for (urgencies exist) while the committee does not schedule them. Follows D563 and D564 (W13). Re-run 17 Dec: on Estado Nacional Mirosevic denied the urgency claim, saying 8 of his 9 bills have government urgency, the government had urgencies on 12 bills when he arrived and the committee sits three times a week; the two accounts are both recorded.",
    "context": "Mesa Central (T13), Sun 13 Dec 2026, Minister Arrau, read through BioBioChile and La Tercera write-ups; video not seen",
    "quote": "Esa norma no se está respetando",
    "id": "D602"
@@ -193,7 +193,7 @@
    "concept": "Coalition or vote",
    "actor": "Sen. Vlado Mirosevic (PL), Constitution Committee chair; President Kast; Finance Minister Quiroz; spokesperson Arenas",
    "strength": 2,
-   "note": "Mirosevic answered the President's call. He says the committee has met more than any other, accuses the government of backing a Carabineros bill and then adding a change that undercut it, and says it puts money into the economic agenda but not security (he names Quiroz). He says Kast 'faltó a la verdad' and that spokesperson Arenas will be more aggressive. He puts expulsions at about 2,300 against the 300,000 promised and says the opposition would back Kast on sovereignty with Argentina. Direction: against the government's reading of the blockage; the dispute now involves funding as well as scheduling. Shared evidence across T01, T03, T29 and T30.",
+   "note": "Mirosevic answered the President's call. He says the committee has met more than any other, accuses the government of backing a Carabineros bill and then adding a change that undercut it, and says it puts money into the economic agenda but not security (he names Quiroz). He says Kast 'faltó a la verdad' and that spokesperson Arenas will be more aggressive. He puts expulsions at about 2,300 against the 300,000 promised and says the opposition would back Kast on sovereignty with Argentina. Direction: against the government's reading of the blockage; the dispute now involves funding as well as scheduling. Shared evidence across T01, T03, T29 and T30. Re-run 17 Dec (Estado Nacional transcript): Mirosevic said the Carabineros bill's indication 'mata el proyecto', that it is about funding ('no quieren poner la plata') and blamed Quiroz, and gave the committee's order: the minors-recruitment bill this week, then the Carabineros bill, then the migration insistence in the week of 21 Dec.",
    "context": "Estado Nacional (TVN), Sun 13 Dec 2026, interview with Sen. Mirosevic; read through 24horas.cl and Radio UChile write-ups; panel, other guests and closing not read",
    "quote": "No están poniendo la plata",
    "id": "D603"
@@ -208,7 +208,7 @@
    "concept": "Coalition or vote",
    "actor": "Sen. Vlado Mirosevic (PL)",
    "strength": 2,
-   "note": "Mirosevic said his committee will discuss the bill extending the detention of irregular migrants under expulsion orders in the week of 21 Dec; he supports extending it but not as an urgent matter. Direction: mixed (support in principle, no urgency). It sets the committee's date for the retención migratoria bill, which went to T03 in W13. The reviewer's reflection (14 Dec) asks that Arrau's framing of expulsions on the same day be read with it.",
+   "note": "Mirosevic said his committee will discuss the bill extending the detention of irregular migrants under expulsion orders in the week of 21 Dec; he supports extending it but not as an urgent matter. Direction: mixed (support in principle, no urgency). It sets the committee's date for the retención migratoria bill, which went to T03 in W13. The reviewer's reflection (14 Dec) asks that Arrau's framing of expulsions on the same day be read with it. Re-run 17 Dec (Estado Nacional transcript): Mirosevic cited the PDI's five days to hold migrants, with 94% expelled within that time (as he attributed it), said the bill was rejected in the Chamber by one vote and called the Senate president's proposal to go straight to the floor without the committee report 'antirreglamentario'; reversing the floor agreement needs unanimity.",
    "context": "Estado Nacional (TVN), Sun 13 Dec 2026, Sen. Mirosevic; read through Radio UChile",
    "quote": "",
    "id": "D604"
@@ -328,7 +328,7 @@
    "concept": "Government approval",
    "actor": "Cadem Plaza Pública 708",
    "strength": 2,
-   "note": "Cadem, published Sun 13 Dec (fieldwork Fri 11 Dec, online, 1,000 people): 22% approve of the President (down 7 points, the lowest since he took office) and 73% disapprove (up 5). Among Kast's second-round voters approval is 43% (down 13) and among right-leaning respondents 51% (down 10). Cabinet approval averages 34% (down 5; 44% the first-year average of this cabinet); Finance Minister Quiroz 23%, Labour Minister Rau 24% (down 12), Justice Minister Rabat 18%. 21% say the country is on the right path and 72% the wrong one. Direction: against (low approval narrows room for unpopular moves). Counted once as one poll, with its module on priorities coded separately as D615 and D617.",
+   "note": "Cadem, published Sun 13 Dec (fieldwork Fri 11 Dec, online, 1,000 people): 22% approve of the President (down 7 points, the lowest since he took office) and 73% disapprove (up 5). Among Kast's second-round voters approval is 43% (down 13) and among right-leaning respondents 51% (down 10). Cabinet approval averages 34% (down 5; 44% the first-year average of this cabinet); Finance Minister Quiroz 23%, Labour Minister Rau 24% (down 12), Justice Minister Rabat 18%. 21% say the country is on the right path and 72% the wrong one. Direction: against (low approval narrows room for unpopular moves). Counted once as one poll, with its module on priorities coded separately as D615 and D617. Re-run 17 Dec (full report pasted): confirmed on p. 4; the online quota sample covers 165 communes, no margin of error is stated and the report's cover calls it the lowest level. The open question on disapproval gives poor management or no progress 37%, economy 19%, promises not kept 17%, security and migration promises not kept 12% and the government team or Poduje's exit 5%. The per-minister numbers in the press write-ups are kept; the PDF's text layer cannot be paired reliably to ministers (pp. 15–16).",
    "context": "Cadem Plaza Pública, 13 Dec 2026; read through the CNN Chile and Emol write-ups, the PDF was not opened",
    "quote": "",
    "id": "D612"
@@ -343,7 +343,7 @@
    "concept": "Government approval",
    "actor": "Criteria",
    "strength": 2,
-   "note": "Criteria, published Sun 13 Dec: 19% approve of the President (down 3 points) and 72% disapprove (up 2); 65% disagree with the removal of Housing Minister Poduje and 26% agree; Poduje's favourability is 65%. Direction: against. A second independent pollster below 30%; fieldwork dates and sample were not in the write-up read.",
+   "note": "Criteria, published Sun 13 Dec: 19% approve of the President (down 3 points) and 72% disapprove (up 2); 65% disagree with the removal of Housing Minister Poduje and 26% agree; Poduje's favourability is 65%. Direction: against. A second independent pollster below 30%; fieldwork dates and sample were not in the write-up read. Re-run 17 Dec (Mesa Central transcript): Valdivieso presented Criteria's four weeks pooled (over 3,200 cases): average approval 22%, a weekly high of 26% and 19% in the latest week (women 18%, men 27%; under 29 years 12%, over 65 years 32%); 83% had heard of Poduje's removal, 72% of those identifying with the right disagreed, and 49% rated his management good or very good against 17% bad. Müller said Criteria and Cadem had 'decoupled' in the last three weeks.",
    "context": "Criteria weekly survey, 13 Dec 2026; read through the Emol write-up",
    "quote": "",
    "id": "D613"
@@ -478,7 +478,7 @@
    "concept": "Coalition or vote",
    "actor": "Chamber of Deputies (opposition, PDG and some governing-party deputies); reviewer reflection on the Chamber motion (Cómo te lo explico)",
    "strength": 3,
-   "note": "On 14 Dec the Chamber floor added to the pay bill an opposition indication creating an Emergency Family Income (IFE) for the unemployed: Sence would pay it for six months in 2027, $200,000 a month ($250,000 for people under 25, over 55 or with a disability), to people unemployed for at least six months, active on the Bolsa Nacional de Empleo and in regions with unemployment above 8%. The Clinic reports 81 votes for, 52 against and 5 abstentions, with about ten governing-party deputies (UDI independents, five from RN) in favour; Pauta reports 85, 40 and 10 (the counts differ). The Finance Committee had ruled the indication inadmissible on 14 Dec and the floor reinstated it. Direction: for (a vote that moved the proposal); the executive opposes it (D623). The reviewer's reflection of 17 Dec (Cómo te lo explico) describes the same Chamber motion as a rebellion tied to the pay bill; that episode was not read.",
+   "note": "On 14 Dec the Chamber floor added to the pay bill an opposition indication creating an Emergency Family Income (IFE) for the unemployed: Sence would pay it for six months in 2027, $200,000 a month ($250,000 for people under 25, over 55 or with a disability), to people unemployed for at least six months, active on the Bolsa Nacional de Empleo and in regions with unemployment above 8%. The Clinic reports 81 votes for, 52 against and 5 abstentions, with about ten governing-party deputies (UDI independents, five from RN) in favour; Pauta reports 85, 40 and 10 (the counts differ). The Finance Committee had ruled the indication inadmissible on 14 Dec and the floor reinstated it. Direction: for (a vote that moved the proposal); the executive opposes it (D623). The reviewer's reflection of 17 Dec (Cómo te lo explico) describes the same Chamber motion as a rebellion tied to the pay bill; that episode was not read. Re-run 17 Dec: Cómo te lo explico (D658) says 15 deputies of the governing coalition voted for the IFE amendments, including a UDI bench head, against about ten in The Clinic; the counts differ.",
    "context": "Chamber floor, 14 Dec 2026; The Clinic and Pauta; reviewer reflection W14-mxqypy6k",
    "quote": "",
    "id": "D622"
@@ -523,7 +523,7 @@
    "concept": "Events within government",
    "actor": "Labour Minister Tomás Rau; President Kast; spokesperson Gonzalo Arenas; Deputies Diego Schalper (RN) and Guillermo Ramírez (UDI)",
    "strength": 3,
-   "note": "On Thu 17 Dec spokesperson Arenas announced that Kast had accepted the resignation of Labour Minister Tomás Rau, who said he had submitted it weeks earlier and cited differences on economic and budget priorities that, he said, affected his portfolio and the economy; El Mostrador reads his remarks as an indirect reference to Finance Minister Quiroz, whom he did not name. Unemployment is 10%. La Tercera and BioBioChile report that Deputy Diego Schalper (RN) would take Labour and UDI president Guillermo Ramírez, a deputy, would enter the cabinet in a post not yet set, with Energy Minister Ximena Rincón reported to move to Economy; the swearing-in was moved from Thursday afternoon to Fri 18 Dec at 08:00 because Rincón was returning from Bolivia. Ramírez would have to leave the UDI presidency and Juan Antonio Coloma would take it on an interim basis. BioBioChile counts it as the fourth cabinet change since March (19 May, 14 Aug, 9 Dec, 17 Dec). The names and posts come from press reports until the ceremony. Direction: against cohesion; for the employment topic because the post is now to be filled by two Chile Vamos politicians.",
+   "note": "On Thu 17 Dec spokesperson Arenas announced that Kast had accepted the resignation of Labour Minister Tomás Rau, who said he had submitted it weeks earlier and cited differences on economic and budget priorities that, he said, affected his portfolio and the economy; El Mostrador reads his remarks as an indirect reference to Finance Minister Quiroz, whom he did not name. Unemployment is 10%. La Tercera and BioBioChile report that Deputy Diego Schalper (RN) would take Labour and UDI president Guillermo Ramírez, a deputy, would enter the cabinet in a post not yet set, with Energy Minister Ximena Rincón reported to move to Economy; the swearing-in was moved from Thursday afternoon to Fri 18 Dec at 08:00 because Rincón was returning from Bolivia. Ramírez would have to leave the UDI presidency and Juan Antonio Coloma would take it on an interim basis. BioBioChile counts it as the fourth cabinet change since March (19 May, 14 Aug, 9 Dec, 17 Dec). The names and posts come from press reports until the ceremony. Direction: against cohesion; for the employment topic because the post is now to be filled by two Chile Vamos politicians. Re-run 17 Dec: La Tercera's 'Cómo te lo explico' of 16 Dec said the government had decided to remove Rau, Rau had earlier said the 6.5% full-employment target was 'not my goal' and asked for more subsidy funds, and that Quiroz 'gana un gallito' after Poduje (D657).",
    "context": "La Moneda announcement, 17 Dec 2026; La Tercera, BioBioChile, CNN Chile, Cooperativa and El Mostrador",
    "quote": "diferencias de criterio respecto de decisiones y prioridades de política económica y presupuestaria",
    "id": "D625"
@@ -767,6 +767,291 @@
    "note": "On Sun 13 Dec the Energy Minister confirmed that electricity bills fall 4.4% on average from January 2027 under the CNE's final node-price report (13 of 16 regions down; Los Ríos, Los Lagos and Magallanes up), that the electricity subsidy will run in both semesters of 2027, and that further cuts are expected in 2028. Direction: for (the government acting on tariffs). Flagged by the reviewer on 17 Dec, who set T16 politics to 1.",
    "context": "24 Horas interview, Sun 13 Dec 2026, read through T13, Meganoticias and 13.cl",
    "quote": "A partir de enero del 2027 bajan las cuentas de la luz"
+  },
+  {
+   "id": "D642",
+   "date": "2026-12-13",
+   "source": "Estado Nacional",
+   "type": "TV interview",
+   "url": "https://www.24horas.cl/estadonacional",
+   "topic": "T05",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Vlado Mirosevic (Partido Liberal), chair of the Senate Constitution Committee",
+   "strength": 1,
+   "note": "Mirosevic said he put on his committee's table a bill creating a criminal offence of 'inversión temeraria' (reckless investment) for pension-fund (AFP) executives, citing a loss of about US$10,800 million, and that it is the only one of nine bills on the table without government urgency. A single mention by the chair; no vote or date. Direction: for (a bill on a committee table). Not counted in a check; the T05 level stays at 0.",
+   "context": "Estado Nacional (TVN/24 Horas), Sun 13 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": "inversión temeraria"
+  },
+  {
+   "id": "D643",
+   "date": "2026-12-13",
+   "source": "Estado Nacional",
+   "type": "TV interview",
+   "url": "https://www.24horas.cl/estadonacional",
+   "topic": "T04",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Vlado Mirosevic (Partido Liberal)",
+   "strength": 1,
+   "note": "Mirosevic said the bill creating sentence-execution courts (the response to the Rabat case) is paused because the government asked him to wait: 'todavía no tenemos resuelto el tema financiero'. He accepted the delay and rejected being blamed for it. Direction: against (a bill held for funding reasons).",
+   "context": "Estado Nacional (TVN/24 Horas), Sun 13 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": "todavía no tenemos resuelto el tema financiero"
+  },
+  {
+   "id": "D644",
+   "date": "2026-12-13",
+   "source": "Estado Nacional",
+   "type": "TV interview",
+   "url": "https://www.24horas.cl/estadonacional",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Organised forces",
+   "actor": "Delfino (PS secretary general, mayor of Quinta Normal)",
+   "strength": 1,
+   "note": "Delfino listed the opposition's proposals on unemployment (public investment, a jobs subsidy extended to adult men and the young, direct family support) and rejected the Partido de la Gente proposal of up to three pension-fund withdrawals, delaying the pension-contribution increase and revisiting the 40-hour week. She blamed the fuel-price pass-through and frozen public investment for the contraction. Direction: for (a party leader's proposals). Same line as D608 and D658; the figures she cited (10% unemployment, youth above 24%) have no source named.",
+   "context": "Estado Nacional (TVN/24 Horas), Sun 13 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D645",
+   "date": "2026-12-13",
+   "source": "Estado Nacional",
+   "type": "TV interview",
+   "url": "https://www.24horas.cl/estadonacional",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Energy Minister Ximena Rincón (former Labour minister)",
+   "strength": 1,
+   "note": "Rincón said reforms that raise hiring costs should be reviewed because they are 'un freno a la contratación', said Labour is not the lever for jobs and defended the approved Sala Cuna Universal. No bill, date or urgency. Direction: for the government's labour-flexibility line (see D626); does not raise the check.",
+   "context": "Estado Nacional (TVN/24 Horas), Sun 13 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": "un freno a la contratación"
+  },
+  {
+   "id": "D646",
+   "date": "2026-12-13",
+   "source": "Estado Nacional",
+   "type": "TV interview",
+   "url": "https://www.24horas.cl/estadonacional",
+   "topic": "T16",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Energy Minister Ximena Rincón",
+   "strength": 1,
+   "note": "Adds dates to D641: applications for the electricity subsidy are open and it covers both semesters of 2027; households must be up to date or have a payment plan agreed by 10 Jan 2027; the subsidy is about CLP 3,000–5,000 a month; larger falls are expected in 2028 as the generators' renegotiation debt winds down. Direction: for (the government acting on tariffs). Same event as D641, counted once.",
+   "context": "Estado Nacional (TVN/24 Horas), Sun 13 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D647",
+   "date": "2026-12-13",
+   "source": "Estado Nacional",
+   "type": "TV interview",
+   "url": "https://www.24horas.cl/estadonacional",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Panel (Julio Isamit, República; Gloria de la Fuente); Rincón; Arenas",
+   "strength": 1,
+   "note": "The programme's week-in-review package called the Housing change (Poduje out, Guillermo Rolando in, Arenas made minister-spokesperson) the third cabinet adjustment in nine months. Chile Vamos Deputy Schalper called it 'un ajuste puntual'; Arenas said the President 'no ha descartado nada todavía'; Isamit said Poduje left through an accumulation of 'yellow cards'; de la Fuente said partial changes are a symptom, not a fix. Direction: against (government cohesion). Context for D625; the earlier W14 coding of the cabinet change is not changed.",
+   "context": "Estado Nacional (TVN/24 Horas), Sun 13 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D648",
+   "date": "2026-12-11",
+   "source": "Radio morning show (programme not identified)",
+   "type": "Radio interview",
+   "url": "",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "UDI president Guillermo Ramírez (deputy)",
+   "strength": 2,
+   "note": "Ramírez said the President has said that a year is the time to assess his authorities, and read this as a cabinet change in early March together with delegates, provincial delegates and seremis; he said some inside the government want January and that no minister is performing badly. Aired Fri 11 Dec (after the W13 Friday run). Direction: against (the change is placed after the employment crisis). D637 (Núñez, 'as soon as possible') and the panel on Mesa Central (D649) differ from or support this horizon; D625 shows the Labour change came on 17 Dec, before March.",
+   "context": "Radio morning interview (name not given in the text), Fri 11 Dec 2026, about 8:12; transcript pasted by the reviewer on 17 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D649",
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/mesa-central",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Mesa Central panel (Valdivieso, Müller, Jara)",
+   "strength": 1,
+   "note": "The panel said ministers are constrained because some 'saben que se van en marzo' and that Alvarado no longer works as vice-minister; Jara said it was Hacienda, not Labour, that denied the employment plan, and reported the Chamber president Alessandri's call on Friday for something radical. Direction: against (cohesion). Same March horizon as D648.",
+   "context": "Mesa Central (Canal 13), Sun 13 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D650",
+   "date": "2026-12-11",
+   "source": "Radio morning show (programme not identified)",
+   "type": "Radio interview",
+   "url": "",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "UDI president Guillermo Ramírez (deputy)",
+   "strength": 2,
+   "note": "Ramírez said the UDI proposed measures complementary to the Chile Despega plan: a larger employment subsidy and a liquidity mechanism for banks, in the style of the post-pandemic Central Bank facility, conditional on credit for hiring by small firms; he said Hacienda is working on them, 'particularmente' the second, and that announcements may come 'la próxima semana, tal vez no'. This is the position that Quiroz contradicted on 10 Dec (D610). Direction: for (measures under study; no bill or date). Adds to D609, D624 and D636; the check stays at 2.",
+   "context": "Radio morning interview (name not given), Fri 11 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": "tenemos un millón de desempleados"
+  },
+  {
+   "id": "D651",
+   "date": "2026-12-11",
+   "source": "Radio morning show (programme not identified)",
+   "type": "Radio interview",
+   "url": "",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "UDI president Guillermo Ramírez (deputy)",
+   "strength": 1,
+   "note": "Ramírez defended Finance Minister Quiroz (a finance minister who says yes to everything 'termina quebrando un país'), defended the fuel-price pass-through as 'impopular, pero responsable', and said the right should go to the next elections together but that this is not urgent. Direction: for the government's coalition cohesion (the governing party's leader backs the minister it disputed on 10 Dec).",
+   "context": "Radio morning interview (name not given), Fri 11 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D652",
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/mesa-central",
+   "topic": "T06",
+   "stream": "Problem",
+   "concept": "Salience",
+   "actor": "Cristián Valdivieso (Criteria); Gonzalo Müller",
+   "strength": 1,
+   "note": "Valdivieso said that in the CEP survey security stays first but concern about employment has doubled; Müller said unemployment and the cost of living explain about 80% of the evaluation of the government. The CEP release is the one of 1 Dec (an earlier week), so it is not counted again in the check. Direction: for.",
+   "context": "Mesa Central (Canal 13), Sun 13 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D653",
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/mesa-central",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Grau (opposition economist)",
+   "strength": 1,
+   "note": "Grau said executed public investment fell 20% in January–October 2026 against 2025, total investment fell about 1.3% after growing 7% in 2025, the Central Bank's December 2025 projection of 2.5% growth for 2026 will not be met (he expects about 0.5% contraction) and unemployment was 8.3% in December–February against 10% now. His own figures, not an official release; the official releases are D619 and D620. Direction: for.",
+   "context": "Mesa Central (Canal 13), Sun 13 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D654",
+   "date": "2026-12-13",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/mesa-central",
+   "topic": "T06",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Grau (opposition economist)",
+   "strength": 1,
+   "note": "Grau said about 650,000 formal jobs were created in the Boric years and that about 150,000 formal jobs have been destroyed net since December–February; he said 800,000 would be needed for the government to match the previous total. His own figures with no official source; not counted in a check. Direction: for.",
+   "context": "Mesa Central (Canal 13), Sun 13 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D655",
+   "date": "2026-12-14",
+   "source": "Animales Políticos",
+   "type": "Podcast",
+   "url": "https://poderato.com/shows/animales-pol-ticos",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "National mood",
+   "actor": "Camilo Férez, executive director of Descifra (pollster), guest",
+   "strength": 1,
+   "note": "Férez said that in Descifra's surveys 54–55% had expected a good or very good government and 79% said in November that it has been worse than expected ('pasamos de un 55 a un 79'), and that approval in its last measurement was 23%, at one point 21%, and that a new reading due that week would be 'muy parecido' to the other polls. One Descifra release counted once, quoted by its director; no fieldwork dates or sample were given. Not added to the three-poll approval check (D612–D614) and not counted as a fourth source; the log does not yet carry Descifra. Direction: against.",
+   "context": "Animales Políticos (Lo Que Importa), Mon 14 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": "pasamos de un 55 a un 79"
+  },
+  {
+   "id": "D656",
+   "date": "2026-12-14",
+   "source": "Animales Políticos",
+   "type": "Podcast",
+   "url": "https://poderato.com/shows/animales-pol-ticos",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Hosts (Bellolio, Matamala); Chamber President Jorge Alessandri",
+   "strength": 1,
+   "note": "The hosts added to the Ramírez–Quiroz dispute (D610) that on the following day Chamber President Jorge Alessandri, also a candidate for the UDI presidency, said 'se acabó el tiempo' and that there are a million unemployed, and that Quiroz replied that the economy needs time to recover. Direction: against (cohesion). The statement is of 11 Dec; the item is dated by the programme.",
+   "context": "Animales Políticos (Lo Que Importa), Mon 14 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": "Se acabó el tiempo"
+  },
+  {
+   "id": "D657",
+   "date": "2026-12-16",
+   "source": "Cómo te lo explico",
+   "type": "Podcast",
+   "url": "https://www.latercera.com/etiqueta/como-te-lo-explico/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Hosts Mónica Rincón and Paula Catena; Economy Minister Mas",
+   "strength": 2,
+   "note": "The hosts reported that Economy Minister Mas posted a thread on X attributing the Modo Empleo plan (50,000 jobs) to himself, saying the economic committee had barely dealt with employment and that responsibility is shared, and that Rau, on Radio Duna on 16 Dec, also claimed the plan; they said Quiroz is seen as the limit on employment spending and wants to split Economy and Mining again. La Tercera first reported the removal of Rau. The thread itself was not read. Direction: against (cohesion). Context for D625 and D626.",
+   "context": "Cómo te lo explico (La Tercera), Wed 16 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D658",
+   "date": "2026-12-16",
+   "source": "Cómo te lo explico",
+   "type": "Podcast",
+   "url": "https://www.latercera.com/etiqueta/como-te-lo-explico/",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Paulina Vodanovic (PS president, Hacienda Committee)",
+   "strength": 2,
+   "note": "Vodanovic said she would vote for the IFE on the Senate floor, that 'la discusión no es jurídica, es política', that she and the committee asked Quiroz on 15 Dec to sponsor it, shorten it or offer an alternative, that a Constitutional Court challenge would be probable if it passes, and that PS caucus colleague Saavedra seeks a 'salida dialogada'. The hosts said the Senate would reject it and that 'no están los votos'; the result is not in the transcript. The hosts also said 15 government-coalition deputies voted for the IFE amendments, including a UDI bench head (D622 has about ten; the counts differ). Direction: for (a party president backing the motion); the check stays at 2.",
+   "context": "Cómo te lo explico (La Tercera), Wed 16 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": "la discusión no es jurídica, es política"
+  },
+  {
+   "id": "D659",
+   "date": "2026-12-16",
+   "source": "Cómo te lo explico",
+   "type": "Podcast",
+   "url": "https://www.latercera.com/etiqueta/como-te-lo-explico/",
+   "topic": "T27",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Hosts Mónica Rincón and Paula Catena (question to Sen. Vodanovic); Sen. Paulina Vodanovic (Tax Code clause)",
+   "strength": 1,
+   "note": "In a question to Vodanovic the hosts said public employees who lose their jobs have no unemployment insurance because they do not contribute, and that this has happened 'en varias instituciones' with no resources left; Vodanovic separately said she is worried about a pay-bill clause applying Tax Code collection procedures to all debts with the State. Direction: for (a programme leaving workers uncovered). Not counted in a check.",
+   "context": "Cómo te lo explico (La Tercera), Wed 16 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D660",
+   "date": "2026-12-13",
+   "source": "Cadem",
+   "type": "Poll",
+   "url": "https://cadem.cl/plaza-publica/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "National mood",
+   "actor": "Cadem Plaza Pública no. 708 (full report, p. 21)",
+   "strength": 1,
+   "note": "In the same Cadem poll (D612) 60% say ministers have the right to say publicly that they disagree with figures or policies and 32% that they should resolve differences inside the government (8% no answer). The 'down 5' average cabinet approval and the first-year average are confirmed on pp. 15–18. Direction: against (the public does not penalise open disagreement between ministers). Not added to the approval check; one poll counted once.",
+   "context": "Cadem Plaza Pública no. 708, Dec 2026 (32-page PDF pasted by the reviewer on 17 Dec; chart pages unreadable as text)",
+   "quote": ""
   }
  ],
  "frame": [
@@ -874,12 +1159,30 @@
    ],
    "said": "The Chamber added an Emergency Family Income for the unemployed to the pay bill; Quiroz called it unconstitutional and will ask the Senate to reject it.",
    "use": "Coded D621–D624 (T27, T06)."
+  },
+  {
+   "theme": "The opposition regroups (cónclave of 11 Dec with Boric and Bachelet) and the PS–PPD dispute after the caso Firmas",
+   "sources": [
+    "Estado Nacional 13 Dec (Delfino)",
+    "Mesa Central 13 Dec (panel, Grau)",
+    "Cómo te lo explico 16 Dec (Vodanovic)"
+   ],
+   "said": "Delfino said the cónclave focused on jobs, security and public investment; the Mesa Central panel called the joint appearance the opposition's best attempt of the year; Vodanovic described tension between PS and PPD and defended the IFE vote.",
+   "use": "Coded D644, D658 and the Cross-cutting coalition check (D635); the opposition's proposals count under T06 politics, not as a new topic."
+  },
+  {
+   "theme": "Argentina and the Campo de Hielo Sur exercises",
+   "sources": [
+    "Estado Nacional 13 Dec"
+   ],
+   "said": "The panel and Mirosevic asked for 'una sola voz' on the formal complaint over the Argentine–Italian exercises.",
+   "use": "Set aside as a topic: no policy in play beyond the diplomatic complaint; listed in the discovery net."
   }
  ],
  "coverage": {
   "CL-T01": {
    "scanned": 3,
-   "note": "Estado Nacional, Sun 13 Dec: the 24horas.cl programme page could not be fetched (permission not answered in this unattended run); read the Mirosevic interview through 24horas.cl and Radio UChile pages found by search. Panel, other guests, the review of the week and the closing were not read."
+   "note": "Estado Nacional, Sun 13 Dec: the 24horas.cl programme page could not be fetched (permission not answered in this unattended run); read the Mirosevic interview through 24horas.cl and Radio UChile pages found by search. Panel, other guests, the review of the week and the closing were not read. Re-run 17 Dec: the full transcript (hosts, panel, Mirosevic, Delfino and Rincón interviews) was pasted by the reviewer and read in full; there is no closing commentary in the programme. Coded D642–D647; Mirosevic's points also added to D602–D604."
   },
   "CL-T02": {
    "scanned": 2,
@@ -887,19 +1190,19 @@
   },
   "CL-T03": {
    "scanned": 5,
-   "note": "Mesa Central, Sun 13 Dec: the t13.cl tag page (the Arrau and Grau articles dated 13 Dec; the newest episode listed there is 6 Dec) and the BioBioChile report on Arrau. Panel review and editorial closing not read; the Grau and Arrau articles read in full. Update 17 Dec: the transcript of the Criteria panel, the Arrau interview and the Grau interview was pasted by the reviewer; its points were already coded (D600–D608, D613), so no new item."
+   "note": "Mesa Central, Sun 13 Dec: the t13.cl tag page (the Arrau and Grau articles dated 13 Dec; the newest episode listed there is 6 Dec) and the BioBioChile report on Arrau. Panel review and editorial closing not read; the Grau and Arrau articles read in full. Update 17 Dec: the transcript of the Criteria panel, the Arrau interview and the Grau interview was pasted by the reviewer; its points were already coded (D600–D608, D613), so no new item. Re-run 17 Dec: the full transcript was read (panel, Arrau and Grau; the paste ends in the Grau interview at 1:29:05 and has no closing panel). New: D649, D652–D654 and additions to D613."
   },
   "CL-N11": {
    "scanned": 10,
-   "note": "Tele13 Radio: the Entrevista de Mesa Central podcast feed (mdstrm.com), ten episodes listed, four dated 14–16 Dec (Rau, Loreto Cox, Estévez, Cariola). Read descriptions only; Rau's interview through The Clinic and Emol. This follows the 10 Dec ledger decision (RSS feed); the original podcasts list was not opened."
+   "note": "Tele13 Radio: the Entrevista de Mesa Central podcast feed (mdstrm.com), ten episodes listed, four dated 14–16 Dec (Rau, Loreto Cox, Estévez, Cariola). Read descriptions only; Rau's interview through The Clinic and Emol. This follows the 10 Dec ledger decision (RSS feed); the original podcasts list was not opened. Re-run 17 Dec: the reviewer marked the Tele13 Radio audio as not obtainable; the gap stays."
   },
   "CL-N13": {
    "scanned": 0,
    "note": "Radio Duna, Hablemos en Off: one search returned only old episodes; none dated 13–16 Dec."
   },
   "CL-N19": {
-   "scanned": 0,
-   "note": "Buenos Días a Todos (TVN): one search found no interview for 14–16 Dec."
+   "scanned": 1,
+   "note": "Buenos Días a Todos (TVN): none found for 14–16 Dec. The reviewer pasted a morning radio interview of Ramírez (Fri 11 Dec; programme not identified), coded D648, D650 and D651."
   },
   "CL-N21": {
    "scanned": 0,
@@ -910,8 +1213,8 @@
    "note": "De esto se habla: one search found no episode for 13–16 Dec."
   },
   "CL-P02": {
-   "scanned": 0,
-   "note": "Animales Políticos: the episode of 14 Dec (per the reviewer's reflection) was not found; poderato.com could not be fetched (permission not answered). Read only through the reflection."
+   "scanned": 1,
+   "note": "Animales Políticos, Mon 14 Dec: the full transcript was pasted by the reviewer on 17 Dec and read in full (hosts' review of the first year, Ramírez–Quiroz–Alessandri dispute, interview with Camilo Férez of Descifra). Coded D655 and D656. The 'Termómetro político' name is not spoken in it."
   },
   "CL-P04": {
    "scanned": 5,
@@ -1034,8 +1337,8 @@
    "note": "Lo Que Importa: no episode found by search."
   },
   "CL-P03": {
-   "scanned": 0,
-   "note": "Cómo te lo explico: not found by search; the reviewer's two reflections of 17 Dec (the Chamber motion for the IFE, a change in the Labour portfolio) were used instead. Episode in To fetch."
+   "scanned": 1,
+   "note": "Cómo te lo explico, Wed 16 Dec: the full transcript was pasted by the reviewer on 17 Dec and read in full (IFE motion, Rau, Vodanovic interview). Coded D657–D659 and additions to D622 and D625."
   },
   "CL-P05": {
    "scanned": 0,
@@ -1047,7 +1350,7 @@
   },
   "CL-S01": {
    "scanned": 2,
-   "note": "Cadem Plaza Pública no. 708 (13 Dec) read through the CNN Chile and Emol write-ups; the PDF with the issue modules (migration, employment, security) was not opened."
+   "note": "Cadem Plaza Pública no. 708 (13 Dec): read through the CNN Chile and Emol write-ups and, on 17 Dec, the full 32-page PDF pasted by the reviewer. Text pages read; chart pages (priority options other than economy and security, minister ratings, mood series) are unreadable as text. Coded D660 and additions to D612."
   },
   "CL-S02": {
    "scanned": 1,
@@ -1146,18 +1449,8 @@
   {
    "source": "CL-T03",
    "item": "Mesa Central, Sun 13 Dec 2026 (t13.cl)",
-   "need": "The panel's review of the week and the editorial closing: inflation, the Quiroz remark, the Rosas case.",
+   "need": "The last minutes of the 13 Dec programme after the Grau interview (the paste ended at 1:29:05) and any closing.",
    "status": "received 17 Dec (pasted by the reviewer)"
-  },
-  {
-   "source": "CL-T01",
-   "item": "Estado Nacional, Sun 13 Dec 2026 (24horas.cl)",
-   "need": "Panel, other guests, the review of the week and the closing commentary."
-  },
-  {
-   "source": "CL-P02",
-   "item": "Animales Políticos, Mon 14 Dec 2026 (poderato.com)",
-   "need": "Notes on the segment on Ramírez, Quiroz and the UDI."
   },
   {
    "source": "CL-N11",
@@ -1166,13 +1459,8 @@
   },
   {
    "source": "CL-N19/N21",
-   "item": "Matinales (TVN, Chilevisión, Mega, Canal 13), 14–16 Dec",
-   "need": "Names and dates of any ministerial or legislator interview; none found by search."
-  },
-  {
-   "source": "CL-N13/P06/T05",
-   "item": "Hablemos en Off, Conversaciones sin Pauta, De esto se habla, 13–16 Dec",
-   "need": "Episode titles and guests."
+   "item": "Matinales (TVN, Chilevisión, Mega, Canal 13), 14–16 Dec, and the name of the radio morning show of Ramírez's interview of 11 Dec",
+   "need": "Names and dates of any ministerial or legislator interview in 14–16 Dec; the programme name for D648, D650 and D651."
   },
   {
    "source": "CL-N02",
@@ -1180,14 +1468,9 @@
    "need": "Full text of the one or two stories that matter most (paste on the review page)."
   },
   {
-   "source": "CL-P03",
-   "item": "Cómo te lo explico, 16–17 Dec 2026 episodes",
-   "need": "Notes on the Chamber motion for the IFE tied to the pay bill and on the change in the Labour portfolio (your two reflections of 17 Dec)."
-  },
-  {
    "source": "CL-S01",
    "item": "Cadem Plaza Pública no. 708 (13 Dec), full report",
-   "need": "The pages on migration and expulsions, employment measures and the IFE, if the poll asked about them."
+   "need": "Chart pages 12 (priority options other than economy and security), 15–16 (minister approval by name) and 25–31 (mood series), as images or a typed list; they are unreadable in the text layer."
   },
   {
    "source": "CL-O01/O02",
@@ -1198,6 +1481,11 @@
    "source": "CL-C01",
    "item": "Senate Constitution Committee, Thu 17 Dec 2026 session",
    "need": "The legal report on the quorum for the migration reform vote (29 or 33 votes), which decides the 21 Dec vote."
+  },
+  {
+   "source": "CL-N13/P06/T05",
+   "item": "Hablemos en Off, Conversaciones sin Pauta, De esto se habla, 13–16 Dec 2026",
+   "need": "Episode titles and guests. The reviewer asked (W14-08) for a way to get all transcripts at once; see the access ledger."
   }
  ],
  "conceptSignals": [
@@ -1212,7 +1500,7 @@
     "D613",
     "D614"
    ],
-   "rationale": "Against: Changed 2 to 3: Why government approval: three independent pollsters published new approval figures below 30%: Cadem 22% (down 7, 73% disapprove), Criteria 19% (down 3, 72%) and Black & White 12% (down 9). CEP and Pulso Ciudadano had no new release (last 1 Dec and 29 Nov) and are not counted again. Three independent polls meet the W13 condition for 3; it would fall back to 2 if the next releases rise above 30%."
+   "rationale": "Against: Changed 2 to 3: Why government approval: three independent pollsters published new approval figures below 30%: Cadem 22% (down 7, 73% disapprove), Criteria 19% (down 3, 72%) and Black & White 12% (down 9). CEP and Pulso Ciudadano had no new release (last 1 Dec and 29 Nov) and are not counted again. Three independent polls meet the W13 condition for 3; it would fall back to 2 if the next releases rise above 30%. Re-run 17 Dec: the full Cadem report confirms D612 (165 communes, quota sample, no margin stated) and Criteria's pooled four weeks are added to D613; Descifra's undated 23% (D655) is quoted second-hand and is not counted as a fourth poll."
   },
   {
    "id": "W14-Cross-cutting-Politics-events-within-government",
@@ -1224,9 +1512,14 @@
     "D625",
     "D610",
     "D633",
-    "D637"
+    "D637",
+    "D647",
+    "D648",
+    "D649",
+    "D656",
+    "D657"
    ],
-   "rationale": "Against: Changed 3 to 3: Why events within government: the Labour Minister resigned on 17 Dec after saying he had asked to leave weeks earlier and citing differences with the economic team, the fourth cabinet change in nine months, and two Chile Vamos deputies (Schalper, RN, and Ramírez, UDI president) are reported to enter the cabinet on 18 Dec. It follows the UDI president–Finance Minister dispute of 10–14 Dec (D610) and a column on the government's message (D633). A cabinet decision reported by La Tercera, BioBioChile, CNN Chile, Cooperativa and El Mostrador, not a rumour; the names and posts are reported, not yet sworn in. Núñez's call for 'an injection of politics' in the cabinet (D637) adds to the case; still 3. Added on 17 Dec from the reviewer's pasted transcript (To fetch W14-02), after the Friday run."
+   "rationale": "Against: Changed 3 to 3: Why events within government: the Labour Minister resigned on 17 Dec after saying he had asked to leave weeks earlier and citing differences with the economic team, the fourth cabinet change in nine months, and two Chile Vamos deputies (Schalper, RN, and Ramírez, UDI president) are reported to enter the cabinet on 18 Dec. It follows the UDI president–Finance Minister dispute of 10–14 Dec (D610) and a column on the government's message (D633). A cabinet decision reported by La Tercera, BioBioChile, CNN Chile, Cooperativa and El Mostrador, not a rumour; the names and posts are reported, not yet sworn in. Núñez's call for 'an injection of politics' in the cabinet (D637) adds to the case; still 3. Added on 17 Dec from the reviewer's pasted transcript, after the Friday run. Re-run 17 Dec: five more items from the pasted transcripts (Estado Nacional, Mesa Central, Animales Políticos, Cómo te lo explico and the 11 Dec radio interview) show the same cabinet and Finance–Labour–Economy dispute from independent programmes; they carry the check at 3 and add the March-versus-January timing (D648, D649) that D637 and D625 differ from. The Descifra reading (D655) is context and is not counted."
   },
   {
    "id": "W14-Cross-cutting-Politics-coalition-or-vote",
@@ -1238,7 +1531,7 @@
     "D634",
     "D635"
    ],
-   "rationale": "Against: Changed 1 to 1: Why coalition or vote: the Constitutional Court admitted one challenge to the 2027 Budget and gave the Executive three days to clarify its own challenge to 25 provisions added by Congress. One secondary source for the Court's press release; the 13 Dec ruling keeps it away from T08. It would rise with the Court's ruling. Castro's resignation as head of the PS–PPD–PL committee (D635) adds to the opposition's disarray; still 1. Added on 17 Dec from the reviewer's pasted transcript (To fetch W14-02), after the Friday run."
+   "rationale": "Against: Changed 1 to 1: Why coalition or vote: the Constitutional Court admitted one challenge to the 2027 Budget and gave the Executive three days to clarify its own challenge to 25 provisions added by Congress. One secondary source for the Court's press release; the 13 Dec ruling keeps it away from T08. It would rise with the Court's ruling. Castro's resignation as head of the PS–PPD–PL committee (D635) adds to the opposition's disarray; still 1. Added on 17 Dec from the reviewer's pasted transcript, after the Friday run."
   },
   {
    "id": "W14-T01-Problem-salience",
@@ -1273,7 +1566,7 @@
     "D603",
     "D628"
    ],
-   "rationale": "Against: Changed 2 to 2: Why coalition or vote: the Constitution Committee chair says his committee has met more than any other and accuses the government of not funding security, then convenes a session on 24 Dec; the government answers that it will attend any day (two sources on each side, 13–15 Dec). The blockage is now over scheduling and money, and Mirosevic's later statement that he will vote for the migration reform (T03) softens it. It would fall if the committee votes the Carabineros or self-defence bills."
+   "rationale": "Against: Changed 2 to 2: Why coalition or vote: the Constitution Committee chair says his committee has met more than any other and accuses the government of not funding security, then convenes a session on 24 Dec; the government answers that it will attend any day (two sources on each side, 13–15 Dec). The blockage is now over scheduling and money, and Mirosevic's later statement that he will vote for the migration reform (T03) softens it. It would fall if the committee votes the Carabineros or self-defence bills. Re-run 17 Dec: Mirosevic's account of the committee order and of the Carabineros bill's funding dispute is added to D603; no new vote."
   },
   {
    "id": "W14-T03-Politics-coalition-or-vote",
@@ -1286,7 +1579,7 @@
     "D605",
     "D627"
    ],
-   "rationale": "For: Changed 1 to 2: Why coalition or vote: the Senate vote on the constitutional reform now has a date (Mon 21 Dec) after the President of the Senate called a special session, the chair of the committee said he will vote in favour and a PPD senator committed. The reform failed in the Chamber by one vote (88 of 89) and the Senate quorum (29 or 33) was still being settled on 17 Dec, so the check stays at 2 and not 3. It would rise to 3 with the vote and fall if the quorum is not reached."
+   "rationale": "For: Changed 1 to 2: Why coalition or vote: the Senate vote on the constitutional reform now has a date (Mon 21 Dec) after the President of the Senate called a special session, the chair of the committee said he will vote in favour and a PPD senator committed. The reform failed in the Chamber by one vote (88 of 89) and the Senate quorum (29 or 33) was still being settled on 17 Dec, so the check stays at 2 and not 3. It would rise to 3 with the vote and fall if the quorum is not reached. Re-run 17 Dec: the PDI figure, the one-vote defeat in the Chamber and the objection to skipping the committee report are added to D604 (all from Mirosevic); the check stays at 2."
   },
   {
    "id": "W14-T06-Problem-salience",
@@ -1309,9 +1602,11 @@
    "items": [
     "D609",
     "D624",
-    "D636"
+    "D636",
+    "D645",
+    "D650"
    ],
-   "rationale": "For: Changed 2 to 2: Why government intention: the Labour Minister said on 14 Dec that the package of about ten measures was ready but delayed by Finance's observations, and the Finance Minister and the President said new measures would be announced this week or the next (week of 21 Dec). A dated commitment from two executive voices, but nothing filed and no urgency; it rises to 3 with a bill and an urgency. See the Against check under events within government. Núñez's account of an employment target for every minister (D636) confirms the intention; still 2. Added on 17 Dec from the reviewer's pasted transcript (To fetch W14-02), after the Friday run."
+   "rationale": "For: Changed 2 to 2: Why government intention: the Labour Minister said on 14 Dec that the package of about ten measures was ready but delayed by Finance's observations, and the Finance Minister and the President said new measures would be announced this week or the next (week of 21 Dec). A dated commitment from two executive voices, but nothing filed and no urgency; it rises to 3 with a bill and an urgency. See the Against check under events within government. Núñez's account of an employment target for every minister (D636) confirms the intention; still 2. Added on 17 Dec from the reviewer's pasted transcript, after the Friday run. Re-run 17 Dec: the UDI president's list of measures under study at Hacienda (D650) and Rincón's call to review hiring costs (D645) add content but no date, bill or urgency; the check stays at 2."
   },
   {
    "id": "W14-T06-Politics-coalition-or-vote",
@@ -1323,9 +1618,10 @@
     "D622",
     "D623",
     "D608",
-    "D611"
+    "D611",
+    "D658"
    ],
-   "rationale": "For: Changed 1 to 2: Why coalition or vote: net of two opposing readings: the Chamber approved an IFE for the unemployed on 14 Dec with the opposition, the PDG and about ten governing-party deputies (For, 3, D622), while the Finance Minister called the amendments unconstitutional, entered a reserve and will ask the Senate to reject them (Against, 2, D623). Executive signals take precedence over congressional ones, so the check is held at 2. It would rise if the Senate keeps the IFE or the government adopts a similar benefit and fall if the Senate rejects it."
+   "rationale": "For: Changed 1 to 2: Why coalition or vote: net of two opposing readings: the Chamber approved an IFE for the unemployed on 14 Dec with the opposition, the PDG and about ten governing-party deputies (For, 3, D622), while the Finance Minister called the amendments unconstitutional, entered a reserve and will ask the Senate to reject them (Against, 2, D623). Executive signals take precedence over congressional ones, so the check is held at 2. It would rise if the Senate keeps the IFE or the government adopts a similar benefit and fall if the Senate rejects it. Re-run 17 Dec: the PS president (D658) adds opposition support for the IFE in the Senate; the hosts expect the Senate to reject it, so the check stays at 2."
   },
   {
    "id": "W14-T06-Politics-events-within-government",
@@ -1426,7 +1722,7 @@
     "D601",
     "D639"
    ],
-   "rationale": "For: New: Why frame consensus: Arrau frames the Bellavista killing and two other cases (a habitual offender in Lota with 70 prior arrests, a carabinero's killer with 14 arrests) as a 'revolving door'; the reviewer's reflections hear the same frame on Los Columnistas and in a magazine story on a 2015 case, and 24 Horas reports the suspect's earlier sentence. Only the minister's interview was read in full; the podcast and the story are in To fetch. Frame consensus and not salience because it names a policy cause (sentencing and release), not a rank in a poll. A Minuto de confianza proposal to end crediting house arrest against sentences (D639) repeats the frame; still 2. Added on 17 Dec from the reviewer's pasted transcript (To fetch W14-02), after the Friday run."
+   "rationale": "For: New: Why frame consensus: Arrau frames the Bellavista killing and two other cases (a habitual offender in Lota with 70 prior arrests, a carabinero's killer with 14 arrests) as a 'revolving door'; the reviewer's reflections hear the same frame on Los Columnistas and in a magazine story on a 2015 case, and 24 Horas reports the suspect's earlier sentence. Only the minister's interview was read in full; the podcast and the story are in To fetch. Frame consensus and not salience because it names a policy cause (sentencing and release), not a rank in a poll. A Minuto de confianza proposal to end crediting house arrest against sentences (D639) repeats the frame; still 2. Added on 17 Dec from the reviewer's pasted transcript, after the Friday run."
   },
   {
    "id": "W14-T31-Problem-focusing-event",
@@ -1514,8 +1810,10 @@
    "prev": 2,
    "proposed": 1,
    "concepts": [],
-   "items": [],
-   "rationale": "Changed 2→1: Dropped 2→1 under the carry rule: no new items for 3 weeks (last in W11); the W12 review had approved 2. History (W10–W13): 3, 3, 2, 2."
+   "items": [
+    "D643"
+   ],
+   "rationale": "Changed 2→1: Dropped 2→1 under the carry rule: no new items for 3 weeks (last in W11); the W12 review had approved 2. History (W10–W13): 3, 3, 2, 2. Re-run 17 Dec: Mirosevic's account that the sentence-execution courts bill is held for funding (D643) is politics-stream evidence; the problem level is not changed."
   },
   {
    "topic": "T05",
@@ -1523,8 +1821,10 @@
    "prev": 1,
    "proposed": 0,
    "concepts": [],
-   "items": [],
-   "rationale": "Changed 1→0: Dropped 1→0 under the carry rule: no new items for 3 weeks (last in W11)."
+   "items": [
+    "D642"
+   ],
+   "rationale": "Changed 1→0: Dropped 1→0 under the carry rule: no new items for 3 weeks (last in W11). Re-run 17 Dec: Mirosevic's one-line mention of the 'inversión temeraria' bill (D642) is a single mention and keeps the proposed level at 0."
   },
   {
    "topic": "T06",
@@ -1558,9 +1858,13 @@
     "D608",
     "D611",
     "D626",
-    "D636"
+    "D636",
+    "D644",
+    "D645",
+    "D650",
+    "D658"
    ],
-   "rationale": "Unchanged 2: Held at 2: a dated executive commitment (new measures the week of 21 Dec, For 2) and a Chamber vote for an IFE (For, net 2) are met by the executive's reserve of constitutionality and a Labour Minister who leaves saying the ten-measure bill was never filed (Against, 2). Two Chile Vamos deputies are reported to join the cabinet on 18 Dec, and Rau's approval fell 12 points (Cadem). It rises to 3 when a bill or urgency is filed or the Senate keeps the IFE. History (W10–W13): 1, 2, 2, 2."
+   "rationale": "Unchanged 2: Held at 2: a dated executive commitment (new measures the week of 21 Dec, For 2) and a Chamber vote for an IFE (For, net 2) are met by the executive's reserve of constitutionality and a Labour Minister who leaves saying the ten-measure bill was never filed (Against, 2). Two Chile Vamos deputies are reported to join the cabinet on 18 Dec, and Rau's approval fell 12 points (Cadem). It rises to 3 when a bill or urgency is filed or the Senate keeps the IFE. History (W10–W13): 1, 2, 2, 2. Re-run 17 Dec: the pasted transcripts add opposition and UDI positions and Rincón's labour-cost remark; none adds a dated step by the government, so the level stays at 2."
   },
   {
    "topic": "T08",
@@ -1614,9 +1918,10 @@
    "proposed": 0,
    "concepts": [],
    "items": [
-    "D641"
+    "D641",
+    "D646"
    ],
-   "rationale": "Changed 1→0: Dropped 1→0 under the carry rule: no new items for 3 weeks (last in W11). New item after the Friday run, flagged by the reviewer on 17 Dec: the Energy Minister confirmed on 13 Dec a 4.4% average cut in electricity bills from January 2027 and the subsidy in both semesters (D641, government intention, 1). With it the stream has a new item and does not drop under the carry rule."
+   "rationale": "Changed 1→0: Dropped 1→0 under the carry rule: no new items for 3 weeks (last in W11). New item after the Friday run, flagged by the reviewer on 17 Dec: the Energy Minister confirmed on 13 Dec a 4.4% average cut in electricity bills from January 2027 and the subsidy in both semesters (D641, government intention, 1). With it the stream has a new item and does not drop under the carry rule. Re-run 17 Dec: Rincón's dates (subsidy applications, 10 Jan deadline) are added to D641; the level and the reviewer's decision are unchanged."
   },
   {
    "topic": "T18",
@@ -1875,9 +2180,17 @@
     "D633",
     "D634",
     "D635",
-    "D637"
+    "D637",
+    "D647",
+    "D648",
+    "D649",
+    "D651",
+    "D655",
+    "D656",
+    "D657",
+    "D660"
    ],
-   "rationale": "Context, not a topic level: approval is below 30% in three new polls (Cadem 22%, Criteria 19%, Black & White 12%; Against, 3), the Labour Minister's resignation and the reported entry of two Chile Vamos deputies into the cabinet (Against, 3), and the Executive's challenge at the Constitutional Court to 25 budget provisions added by Congress (Against, 1). These constrain the politics stream of every topic; the executive's position on the IFE (T06) and the Senate quorum (T03) are where they bite this week."
+   "rationale": "Context, not a topic level: approval is below 30% in three new polls (Cadem 22%, Criteria 19%, Black & White 12%; Against, 3), the Labour Minister's resignation and the reported entry of two Chile Vamos deputies into the cabinet (Against, 3), and the Executive's challenge at the Constitutional Court to 25 budget provisions added by Congress (Against, 1). These constrain the politics stream of every topic; the executive's position on the IFE (T06) and the Senate quorum (T03) are where they bite this week. Re-run 17 Dec: eight more items from the pasted transcripts (D647–D649, D651, D655–D657, D660) support the checks above; no level is proposed for Cross-cutting."
   }
  ],
  "completeness": [
@@ -1977,6 +2290,11 @@
    "story": "Independent round-ups (Animales Políticos, Unholster, Ex-Ante, most-read lists)",
    "status": "set aside",
    "reason": "None reached in this run (podcast without transcript, newsletters email-only, most-read lists not opened); the ten stories above come from the news pages and polls read, so the check is weaker than the runbook asks."
+  },
+  {
+   "story": "Argentina–Chile complaint over exercises in Campo de Hielo Sur",
+   "status": "set aside",
+   "reason": "Raised by Estado Nacional's package and panel on 13 Dec; no policy in play, so no topic; listed in the discovery net."
   }
  ],
  "discovery": [
@@ -1984,7 +2302,13 @@
   "TVN capitalisation: the Chamber rejected it on 14 Dec when voting the pay bill (The Clinic headline only; not read). A possible topic if the Senate or the government revives it.",
   "Bill removing judges' power to order notifications through Carabineros: in the Senate Constitution Committee on 16 Dec (Arrau invited); coded in no topic; watch whether it moves with the police-protection bills (T29).",
   "Nueva Arquitectura del Estado commission (chair Bettina Horst): its 120-day term ends in late December (carried from W13); a possible topic if a bill follows.",
-  "UDI leadership: if Ramírez joins the cabinet, Juan Antonio Coloma would take the party presidency on an interim basis (La Tercera, 17 Dec); watch for effects on the UDI's position on the IFE and the security bills."
+  "UDI leadership: if Ramírez joins the cabinet, Juan Antonio Coloma would take the party presidency on an interim basis (La Tercera, 17 Dec); watch for effects on the UDI's position on the IFE and the security bills.",
+  "Vehicle fuel-efficiency standard, phase 2 (1 Jan 2027): the car importers' association ANAC seeks postponement; Rincón said no technical evidence has been received and a postponement would take a law (Estado Nacional, 13 Dec). A possible topic if a bill or decree to postpone is filed before 1 Jan.",
+  "Digital notification of TAG (toll) fines: the Chamber voted on it on Mon 14 Dec; mayors say postal notices cost about CLP 20,000 million in 40 communes (Estado Nacional, 13 Dec). Possible link to T16; the vote result was not read.",
+  "Argentina–Chile: a formal Chilean complaint over Argentine–Italian exercises in Campo de Hielo Sur and Ambassador Furí's departure (Estado Nacional, 13 Dec); cross-party calls for 'una sola voz'. No monitored topic; watch whether a bill or decision follows.",
+  "Pension-fund withdrawals: the Partido de la Gente proposal of up to three withdrawals was rejected by Grau and Delfino (Mesa Central and Estado Nacional, 13 Dec); no bill or vote found. Under the glossary, 'retiros' are withdrawals from the AFP funds; check T05 if a motion is filed.",
+  "Senate state of exception: Vodanovic said the Senate approved a state of exception on 16 Dec with PNL, Frente Amplio and PC voting against (Cómo te lo explico); region, extension and source not confirmed. Verify next Thursday.",
+  "Capital-markets bill: Vodanovic criticised the proposal of higher interest rates on credits of up to 1 million pesos (Cómo te lo explico, 16 Dec); a possible topic if it advances."
  ],
  "approval": [
   {
@@ -2250,6 +2574,15 @@
     "couldMove": "A Constitutional Court ruling on the challenged provisions before the law's start would add a formal step for the topics those provisions concern (T06 subsidy)."
    },
    {
+    "date": "2027-01-01",
+    "when": "Fri 1 Jan",
+    "dateStatus": "scheduled",
+    "event": "Electricity bills fall 4.4% on average (CNE node-price report) and phase 2 of the vehicle fuel-efficiency standard takes effect unless postponed",
+    "topic": "T16",
+    "stream": "Politics",
+    "couldMove": "A decree or bill to postpone the efficiency standard would be a new politics item outside the monitored topics; the tariff cut taking effect keeps T16 politics at 1 (the reviewer's proposed level), a new tariff decree or toll item would be needed for 2."
+   },
+   {
     "date": "2027-01-04",
     "when": "Mon 4 Jan",
     "dateStatus": "expected",
@@ -2266,6 +2599,15 @@
     "topic": "T22",
     "stream": "Problem",
     "couldMove": "A twelve-month rate above 5% would confirm the Central Bank's path; below 4.8% would lower the inflation strand."
+   },
+   {
+    "date": "2027-01-10",
+    "when": "Sun 10 Jan",
+    "dateStatus": "scheduled",
+    "event": "Deadline for households to be up to date or agree a payment plan to receive the electricity subsidy for 2027 (Rincón, 13 Dec)",
+    "topic": "T16",
+    "stream": "Politics",
+    "couldMove": "Application figures or an extension of the deadline would show whether the government keeps tariffs on the agenda; no change to T16 from the date alone."
    }
   ]
  },
@@ -2315,7 +2657,7 @@
    "changed": "Problem 1 and politics 1 unchanged; no new item this week."
   },
   "T16": {
-   "timing": "No dated event known",
+   "timing": "Electricity bills fall 4.4% on average from 1 Jan 2027 and the subsidy payment-plan deadline is 10 Jan 2027 (both scheduled)",
    "changed": "Politics dropped 1→0 under the carry rule (last item in W11)."
   },
   "T02": {
@@ -2384,7 +2726,8 @@
    "File note: six items are dated 11–12 Dec (counted correctly); D634 notes why it is coded in W14",
    "D602 direction made consistent with its 'For' check; frame uses updated for D600–D605 and the move of D600 and D601 to T31",
    "Week in brief: Rau's exit worded as the government's announcement of an accepted resignation (sources differ on 'removed' vs 'resigned')",
-   "Facts confirmed against sources: Cadem, Criteria and Black & White figures; Central Bank 4.75% (4–1) and IPoM figures; Chamber 138 votes and the IFE counts (The Clinic 81–52–5, Pauta 85–40–10); Senate vote on 21 Dec and the 88/89 result; Rau's statements; Mirosevic's 24 Dec session; Quiroz's 'this week and next'"
+   "Facts confirmed against sources: Cadem, Criteria and Black & White figures; Central Bank 4.75% (4–1) and IPoM figures; Chamber 138 votes and the IFE counts (The Clinic 81–52–5, Pauta 85–40–10); Senate vote on 21 Dec and the 88/89 result; Rau's statements; Mirosevic's 24 Dec session; Quiroz's 'this week and next'",
+   "Re-run 17 Dec, second check of D642–D660 against the pasted transcripts: D659 attributed to the hosts (their question) and Vodanovic only for the Tax Code clause; D644 removed from the T06 coalition-or-vote check (Delfino did not mention the IFE); D651 quotation corrected; D655 wording matched to the transcript; leftover 'To fetch' tags removed; Schalper spelling fixed. Figures, names, dates and quotes of the other items checked against the transcripts and found correct."
   ],
   "forReviewer": [
    "D576 (Bellavista, W13, coded T01) is cited under T31 as a focusing event and still counts under T01 problem: confirm the same event may feed both, or move it",
@@ -2397,7 +2740,11 @@
    "The 25 Dec entry in comingUp is a stated target, marked 'expected'",
    "D634 comes from a regional site not in the log (single source); D631 is coded T31 as the closest policy",
    "Streams held at 1 after the reviewer's 13 Dec lowering (T14 politics, T18 problem, T19 politics, T07 problem, T21 politics) are treated as already dropped; the next drop is assumed two weeks later. Method question for the Tuesday review",
-   "Not confirmed by the auditor: the 08:00 swearing-in time (BioBioChile and El Mostrador give it), Quiroz's January–February warning (24 Horas), the TVN rejection, the dates of the four cabinet changes"
+   "Not confirmed by the auditor: the 08:00 swearing-in time (BioBioChile and El Mostrador give it), Quiroz's January–February warning (24 Horas), the TVN rejection, the dates of the four cabinet changes",
+   "The cabinet and Finance–Labour–Economy dispute is carried by D610, D637, D648, D649, D656 and D657 from different programmes but one news episode; the events-within-government check is kept at 3, and 2 is a defensible reading.",
+   "Speaker labels are missing in the auto-captioned transcripts: the attributions in D647 (Isamit, de la Fuente), D649 (Jara), D652 (Valdivieso) and D653 (Grau, given in the caption as 'Nicolás') are inferred from context.",
+   "D648, D650 and D651 (11 Dec) and D656 (statement of 11 Dec) are dated before the week or by programme, as with D614 and D634, because the W13 Friday run could not see them.",
+   "Descifra (D655) is not in the source log: the reviewer's reflection of 15 Dec suggested adding its Termómetro político; the log is a methods-team change and was not edited."
   ]
  }
 }
