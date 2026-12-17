@@ -7593,7 +7593,8 @@
       "D623",
       "D608",
       "D611",
-      "D626"
+      "D626",
+      "D636"
      ],
      "rationale": "Unchanged 2: Held at 2: a dated executive commitment (new measures the week of 21 Dec, For 2) and a Chamber vote for an IFE (For, net 2) are met by the executive's reserve of constitutionality and a Labour Minister who leaves saying the ten-measure bill was never filed (Against, 2). Two Chile Vamos deputies are reported to join the cabinet on 18 Dec, and Rau's approval fell 12 points (Cadem). It rises to 3 when a bill or urgency is filed or the Senate keeps the IFE. History (W10–W13): 1, 2, 2, 2."
     },
@@ -7648,8 +7649,10 @@
      "prev": 1,
      "proposed": 0,
      "concepts": [],
-     "items": [],
-     "rationale": "Changed 1→0: Dropped 1→0 under the carry rule: no new items for 3 weeks (last in W11)."
+     "items": [
+      "D641"
+     ],
+     "rationale": "Changed 1→0: Dropped 1→0 under the carry rule: no new items for 3 weeks (last in W11). New item after the Friday run, flagged by the reviewer on 17 Dec: the Energy Minister confirmed on 13 Dec a 4.4% average cut in electricity bills from January 2027 and the subsidy in both semesters (D641, government intention, 1). With it the stream has a new item and does not drop under the carry rule."
     },
     {
      "topic": "T18",
@@ -7869,7 +7872,8 @@
      ],
      "items": [
       "D601",
-      "D576"
+      "D576",
+      "D639"
      ],
      "rationale": "New: New: the repeat-offending topic proposed by the reviewer on 15 Dec. A frame (D601: Arrau's 'revolving door', the reviewer's reflections on Los Columnistas, the suspect's earlier sentence) and the Bellavista killing as focusing event (D576, W13) make a signal. Only the minister's interview was read in full; the Columnistas episode and the magazine story are in To fetch."
     },
@@ -7905,7 +7909,9 @@
       "D614",
       "D625",
       "D633",
-      "D634"
+      "D634",
+      "D635",
+      "D637"
      ],
      "rationale": "Context, not a topic level: approval is below 30% in three new polls (Cadem 22%, Criteria 19%, Black & White 12%; Against, 3), the Labour Minister's resignation and the reported entry of two Chile Vamos deputies into the cabinet (Against, 3), and the Executive's challenge at the Constitutional Court to 25 budget provisions added by Congress (Against, 1). These constrain the politics stream of every topic; the executive's position on the IFE (T06) and the Senate quorum (T03) are where they bite this week."
     }
@@ -7933,9 +7939,10 @@
      "items": [
       "D625",
       "D610",
-      "D633"
+      "D633",
+      "D637"
      ],
-     "rationale": "Against: Changed 3 to 3: Why events within government: the Labour Minister resigned on 17 Dec after saying he had asked to leave weeks earlier and citing differences with the economic team, the fourth cabinet change in nine months, and two Chile Vamos deputies (Schalper, RN, and Ramírez, UDI president) are reported to enter the cabinet on 18 Dec. It follows the UDI president–Finance Minister dispute of 10–14 Dec (D610) and a column on the government's message (D633). A cabinet decision reported by La Tercera, BioBioChile, CNN Chile, Cooperativa and El Mostrador, not a rumour; the names and posts are reported, not yet sworn in."
+     "rationale": "Against: Changed 3 to 3: Why events within government: the Labour Minister resigned on 17 Dec after saying he had asked to leave weeks earlier and citing differences with the economic team, the fourth cabinet change in nine months, and two Chile Vamos deputies (Schalper, RN, and Ramírez, UDI president) are reported to enter the cabinet on 18 Dec. It follows the UDI president–Finance Minister dispute of 10–14 Dec (D610) and a column on the government's message (D633). A cabinet decision reported by La Tercera, BioBioChile, CNN Chile, Cooperativa and El Mostrador, not a rumour; the names and posts are reported, not yet sworn in. Núñez's call for 'an injection of politics' in the cabinet (D637) adds to the case; still 3. Added on 17 Dec from the reviewer's pasted transcript (To fetch W14-02), after the Friday run."
     },
     {
      "id": "W14-Cross-cutting-Politics-coalition-or-vote",
@@ -7944,9 +7951,10 @@
      "concept": "Coalition or vote",
      "strength": 1,
      "items": [
-      "D634"
+      "D634",
+      "D635"
      ],
-     "rationale": "Against: Changed 1 to 1: Why coalition or vote: the Constitutional Court admitted one challenge to the 2027 Budget and gave the Executive three days to clarify its own challenge to 25 provisions added by Congress. One secondary source for the Court's press release; the 13 Dec ruling keeps it away from T08. It would rise with the Court's ruling."
+     "rationale": "Against: Changed 1 to 1: Why coalition or vote: the Constitutional Court admitted one challenge to the 2027 Budget and gave the Executive three days to clarify its own challenge to 25 provisions added by Congress. One secondary source for the Court's press release; the 13 Dec ruling keeps it away from T08. It would rise with the Court's ruling. Castro's resignation as head of the PS–PPD–PL committee (D635) adds to the opposition's disarray; still 1. Added on 17 Dec from the reviewer's pasted transcript (To fetch W14-02), after the Friday run."
     },
     {
      "id": "W14-T01-Problem-salience",
@@ -8016,9 +8024,10 @@
      "strength": 2,
      "items": [
       "D609",
-      "D624"
+      "D624",
+      "D636"
      ],
-     "rationale": "For: Changed 2 to 2: Why government intention: the Labour Minister said on 14 Dec that the package of about ten measures was ready but delayed by Finance's observations, and the Finance Minister and the President said new measures would be announced this week or the next (week of 21 Dec). A dated commitment from two executive voices, but nothing filed and no urgency; it rises to 3 with a bill and an urgency. See the Against check under events within government."
+     "rationale": "For: Changed 2 to 2: Why government intention: the Labour Minister said on 14 Dec that the package of about ten measures was ready but delayed by Finance's observations, and the Finance Minister and the President said new measures would be announced this week or the next (week of 21 Dec). A dated commitment from two executive voices, but nothing filed and no urgency; it rises to 3 with a bill and an urgency. See the Against check under events within government. Núñez's account of an employment target for every minister (D636) confirms the intention; still 2. Added on 17 Dec from the reviewer's pasted transcript (To fetch W14-02), after the Friday run."
     },
     {
      "id": "W14-T06-Politics-coalition-or-vote",
@@ -8130,9 +8139,10 @@
      "concept": "Frame consensus",
      "strength": 2,
      "items": [
-      "D601"
+      "D601",
+      "D639"
      ],
-     "rationale": "For: New: Why frame consensus: Arrau frames the Bellavista killing and two other cases (a habitual offender in Lota with 70 prior arrests, a carabinero's killer with 14 arrests) as a 'revolving door'; the reviewer's reflections hear the same frame on Los Columnistas and in a magazine story on a 2015 case, and 24 Horas reports the suspect's earlier sentence. Only the minister's interview was read in full; the podcast and the story are in To fetch. Frame consensus and not salience because it names a policy cause (sentencing and release), not a rank in a poll."
+     "rationale": "For: New: Why frame consensus: Arrau frames the Bellavista killing and two other cases (a habitual offender in Lota with 70 prior arrests, a carabinero's killer with 14 arrests) as a 'revolving door'; the reviewer's reflections hear the same frame on Los Columnistas and in a magazine story on a 2015 case, and 24 Horas reports the suspect's earlier sentence. Only the minister's interview was read in full; the podcast and the story are in To fetch. Frame consensus and not salience because it names a policy cause (sentencing and release), not a rank in a poll. A Minuto de confianza proposal to end crediting house arrest against sentences (D639) repeats the frame; still 2. Added on 17 Dec from the reviewer's pasted transcript (To fetch W14-02), after the Friday run."
     },
     {
      "id": "W14-T31-Problem-focusing-event",
@@ -18357,6 +18367,118 @@
    "context": "Constitutional Court, 10 Dec 2026, read through g5noticias (11 Dec)",
    "quote": "",
    "id": "D634",
+   "week": "W14"
+  },
+  {
+   "id": "D635",
+   "date": "2026-12-14",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.youtube.com/@CNNChile",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Juan Luis Castro (PS); Carlos Montes (PS); Senate President Paulina Núñez (RN)",
+   "strength": 1,
+   "note": "During the programme a La Tercera alert reported that Castro resigned as head of the PS–PPD–PL senators' committee after the caso Firmas (withdrawal of two senators' permits to change the quorum). Former minister Montes called the withdrawal 'inaceptable' and said the resignation came late; Núñez said it helps rebuild trust and that the Senate governance agreement should stand. Direction: against (opposition disarray, no vote on a bill).",
+   "context": "Tolerancia Cero (CNN Chile), Mon 14 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": "Era lo que correspondía",
+   "week": "W14"
+  },
+  {
+   "id": "D636",
+   "date": "2026-12-14",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.youtube.com/@CNNChile",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Senate President Paulina Núñez (RN); President Kast",
+   "strength": 2,
+   "note": "Núñez, back from the Cerro Castillo meeting with the President, said Kast acknowledged citizens' disappointment a year after his election, announced concrete short-term employment measures for the first time, and set an employment target for every minister, not only the economic ones. Direction: for. Same intention as D609 and D624 (measures announced for this week or next); does not raise the check.",
+   "context": "Tolerancia Cero (CNN Chile), Mon 14 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": "cada ministro va a tener una meta en materia de empleo",
+   "week": "W14"
+  },
+  {
+   "id": "D637",
+   "date": "2026-12-14",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.youtube.com/@CNNChile",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Senate President Paulina Núñez (RN); panel (Mansuy, Joignant)",
+   "strength": 1,
+   "note": "Núñez said the cabinet needs 'an injection of politics' and party members, and that the change should come as soon as possible; the panel argued that announcing a diagnosis while delaying the change until March paralyses ministers. Direction: against (government cohesion). Context for the Labour Minister's resignation on 17 Dec (D625).",
+   "context": "Tolerancia Cero (CNN Chile), Mon 14 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": "una inyección de política en el gabinete",
+   "week": "W14"
+  },
+  {
+   "id": "D638",
+   "date": "2026-12-14",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.youtube.com/@CNNChile",
+   "topic": "T03",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Senate President Paulina Núñez (RN)",
+   "strength": 1,
+   "note": "Núñez cited 2,400 expulsions carried out and 93% fewer clandestine entries as the government's results on migration, while arguing for the detention bill. Figures given by a government-aligned senator, not an official release read this week; Arrau gave 85% fewer irregular entries on Mesa Central (13 Dec). Direction: against (the problem indicator improving). Not counted in a check this week; for the W15 runs to confirm against official data.",
+   "context": "Tolerancia Cero (CNN Chile), Mon 14 Dec 2026; transcript pasted by the reviewer on 17 Dec",
+   "quote": "2,400 expulsiones materializadas",
+   "week": "W14"
+  },
+  {
+   "id": "D639",
+   "date": "2026-12-14",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.youtube.com/@CNNChile",
+   "topic": "T31",
+   "stream": "Problem",
+   "concept": "Frame consensus",
+   "actor": "Tolerancia Cero panel (first Minuto de confianza)",
+   "strength": 1,
+   "note": "A panellist proposed ending the rule that credits time under house arrest against a later prison sentence, calling it a perverse incentive that rewards delaying trials, and citing penal lawyers who agree. Same repeat-offending and 'revolving door' frame as D601. Direction: for.",
+   "context": "Tolerancia Cero (CNN Chile), Mon 14 Dec 2026, Minutos de confianza; transcript pasted by the reviewer on 17 Dec",
+   "quote": "es un incentivo perverso",
+   "week": "W14"
+  },
+  {
+   "id": "D640",
+   "date": "2026-12-14",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.youtube.com/@CNNChile",
+   "topic": "T15",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Contraloría; Daniel Mansuy (Minuto de confianza)",
+   "strength": 1,
+   "note": "Mansuy cited a Contraloría report on free university tuition (gratuidad): of nearly one million beneficiaries, about 100,000 had problems (about 50,000 with data discrepancies and 50,000 with data changed after the State's assessment), a few from families earning over $6 million a month; about $1 billion pesos involved. Direction: for (a programme failing on targeting). The Contraloría report itself was not read; not counted in a check this week. Gratuidad sits closest to T15 (higher-education financing); the W15 runs should read the report and say whether it belongs there.",
+   "context": "Tolerancia Cero (CNN Chile), Mon 14 Dec 2026, Minutos de confianza; transcript pasted by the reviewer on 17 Dec",
+   "quote": "cuando eso no ocurre es toda la política social la que pierde prestigio",
+   "week": "W14"
+  },
+  {
+   "id": "D641",
+   "date": "2026-12-13",
+   "source": "24 Horas (TVN)",
+   "type": "TV interview",
+   "url": "https://www.t13.cl/noticia/politica/cuentas-luz-tendran-una-rebaja-desde-enero-ministra-confirma-disminucion-promed-13-12-2026",
+   "topic": "T16",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Energy Minister Ximena Rincón",
+   "strength": 1,
+   "note": "On Sun 13 Dec the Energy Minister confirmed that electricity bills fall 4.4% on average from January 2027 under the CNE's final node-price report (13 of 16 regions down; Los Ríos, Los Lagos and Magallanes up), that the electricity subsidy will run in both semesters of 2027, and that further cuts are expected in 2028. Direction: for (the government acting on tariffs). Flagged by the reviewer on 17 Dec, who set T16 politics to 1.",
+   "context": "24 Horas interview, Sun 13 Dec 2026, read through T13, Meganoticias and 13.cl",
+   "quote": "A partir de enero del 2027 bajan las cuentas de la luz",
    "week": "W14"
   }
  ],
