@@ -1,0 +1,434 @@
+{
+ "week": {
+  "id": "W15",
+  "label": "20–26 Dec",
+  "start": "2026-12-20",
+  "end": "2026-12-26"
+ },
+ "generated": "2026-12-24",
+ "protocol": "v0.5",
+ "reviewStatus": "proposed",
+ "partial": true,
+ "coveredTo": "2026-12-24",
+ "note": "Partial week (Thursday run, part 1, Thu 24 Dec): the sources that need transcription, from Sun 20 Dec to Wed 23 Dec, in items D661–D669. It also covers what the Friday run of 17 Dec could not see (from the morning of Thu 17 Dec: the 18 Dec cabinet swearing-in and what followed); no Thursday source of Fri 18 or Sat 19 Dec was found, so those events come in through the 20–21 Dec programmes only. Part 2 runs on Fri 25 Dec (the reviewer reviews on Friday, the release is on Sat 26 Dec). Levels are carried from the W14 file (partly reviewed, released 19 Dec) unchanged; no new signals, concept checks or new topics (part 2 writes them, including whether the Los Bronces emergency and housing need a topic of their own). No W15 reflections, week notes, source notes or pasted items were on the review page, and every W14 item was already used. The access ledger was followed: the Tele13 Radio feed was not re-read; the Estado Nacional and Mesa Central pages loaded through search links. Programmes were read through written coverage only (no video, audio or transcripts); poderato.com and the 24horas Castro page needed permissions nobody could give in this unattended run. See coverage and requests.",
+ "levels": {
+  "T01": [
+   2,
+   2
+  ],
+  "T02": [
+   0,
+   0
+  ],
+  "T03": [
+   1,
+   2
+  ],
+  "T04": [
+   1,
+   1
+  ],
+  "T05": [
+   0,
+   0
+  ],
+  "T06": [
+   3,
+   2
+  ],
+  "T07": [
+   1,
+   2
+  ],
+  "T08": [
+   1,
+   1
+  ],
+  "T09": [
+   0,
+   1
+  ],
+  "T10": [
+   0,
+   0
+  ],
+  "T11": [
+   0,
+   0
+  ],
+  "T12": [
+   0,
+   0
+  ],
+  "T13": [
+   0,
+   0
+  ],
+  "T14": [
+   0,
+   1
+  ],
+  "T15": [
+   0,
+   0
+  ],
+  "T16": [
+   0,
+   1
+  ],
+  "T17": [
+   0,
+   2
+  ],
+  "T18": [
+   1,
+   0
+  ],
+  "T19": [
+   0,
+   1
+  ],
+  "T20": [
+   0,
+   0
+  ],
+  "T21": [
+   1,
+   1
+  ],
+  "T22": [
+   2,
+   2
+  ],
+  "T23": [
+   0,
+   0
+  ],
+  "T24": [
+   1,
+   1
+  ],
+  "T25": [
+   0,
+   1
+  ],
+  "T26": [
+   1,
+   0
+  ],
+  "T27": [
+   1,
+   2
+  ],
+  "T28": [
+   1,
+   1
+  ],
+  "T29": [
+   1,
+   2
+  ],
+  "T30": [
+   0,
+   2
+  ],
+  "T31": [
+   2,
+   1
+  ]
+ },
+ "items": [
+  {
+   "id": "D661",
+   "date": "2026-12-20",
+   "source": "Estado Nacional",
+   "type": "Talk show",
+   "url": "https://www.24horas.cl/programas/estado-nacional/guillermo-ramirez-ministerio-energia",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Energy Minister Guillermo Ramírez (UDI, until the 18 Dec cabinet change the party's president)",
+   "strength": 2,
+   "note": "New in W15. In his first Sunday interview as Energy Minister, two days after the 18 Dec swearing-in, Ramírez denied a power struggle inside the cabinet, said his role includes political work as well as technical work, and called on the right to run together in the next municipal and regional elections. He did not take on the Finance Minister. Direction: for the government's case that the cabinet change is a rearrangement and not a rift; the rift between Quiroz and the former Labour minister Rau is reported by La Tercera (20 Dec, a written source for Friday). The call for a joint right-wing list is set aside as a separate theme (no policy in play).",
+   "context": "Estado Nacional (TVN), Sun 20 Dec 2026, interview with the Energy Minister; read through the 24horas.cl write-up; the video, the panel and the closing not seen",
+   "quote": "No hay lucha hegemónica"
+  },
+  {
+   "id": "D662",
+   "date": "2026-12-20",
+   "source": "Estado Nacional",
+   "type": "Talk show",
+   "url": "https://www.24horas.cl/programas/estado-nacional/guillermo-ramirez-ministerio-energia",
+   "topic": "Cross-cutting",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Anglo American Sur (Los Bronces); Mining Minister Daniel Mas; Energy Minister Ramírez",
+   "strength": 3,
+   "note": "New in W15, candidate new topic for Friday (the environmental emergency at Los Bronces and the Mapocho; permits and oversight of mining). Ramírez called it 'una situación de contaminación grave' and said there is no danger to people's health; he added that the government accepts the economic cost of the halt. The event itself, from written coverage (BioBioChile, Emol, La Tercera, El Mostrador, 20–22 Dec; none is a Thursday source): an electrical failure on 25 Nov released acid solutions into a stream that feeds the Mapocho, with at least 13 leaks in eight days by 16 Dec; on 17 Dec the SMA filed three charges (one 'very serious', a fine of up to 16,000 UTM and possible suspension of the permit); around 18 Dec the river turned green, the government declared a health alert in the Metropolitan Region and the Segundo Tribunal Ambiental authorised a 10-day halt; a new spill on 19 Dec was blamed on a mechanical failure made worse by snowmelt. On Sun 20 Dec Mas called the situation 'gravísima' and said the company had missed its promised stop times; Sernageomin set six measures (five due 22 Dec). On Mon 21 Dec Kast chaired an emergency committee with seven ministries and announced nine measures (an expert task force, a request that Anglo's top executives travel to Chile, the Consejo de Defensa del Estado to evaluate action, Mas in charge of the response); Anglo's global CEO arrived on 22 Dec and apologised. Four Thursday programmes took it up in the week (D662, D666, D667, D669). Direction: for (it draws attention to oversight of mining and to the permit rules the government wants to cut). Whether it is a policy in play (a permit reform, an oversight bill, Anglo's integrated project) is for Friday.",
+   "context": "Estado Nacional (TVN), Sun 20 Dec 2026, interview with the Energy Minister; the event itself is described from the written sources named, up to 22 Dec",
+   "quote": "Es una situación de contaminación grave"
+  },
+  {
+   "id": "D663",
+   "date": "2026-12-20",
+   "source": "Estado Nacional",
+   "type": "Talk show",
+   "url": "https://www.24horas.cl/programas/estado-nacional/guillermo-ramirez-ministerio-energia",
+   "topic": "T16",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Energy Minister Guillermo Ramírez",
+   "strength": 1,
+   "note": "New in W15. Ramírez said the planned investments in the electricity grid must not raise household bills, and pointed to a grid bill due in Congress in March. This follows the 4.4% average cut in bills from January and the subsidy confirmed on 13 Dec (D641). No decree date or subsidy dates were given in the write-up. Direction: for (the executive keeps electricity costs on its agenda), weak: a statement with no instrument.",
+   "context": "Estado Nacional (TVN), Sun 20 Dec 2026, interview with the Energy Minister; read through the 24horas.cl write-up",
+   "quote": "eso no puede implicar mayores costos en las cuentas de la luz"
+  },
+  {
+   "id": "D664",
+   "date": "2026-12-20",
+   "source": "Estado Nacional",
+   "type": "Talk show",
+   "url": "https://www.pauta.cl/actualidad/2026/12/20/caso-firmas-senador-castro-asegura-que-la-suspension-de-permisos-no-afecto-en-nada-ninguna-votacion.html",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Sen. Juan Luis Castro (PS)",
+   "strength": 1,
+   "note": "New in W15. Castro, interviewed on Estado Nacional on the Caso Firmas (his request to annul the constitutional leave of Sens. Órdenes and Espinoza during the Budget debate while they travelled with Kast), said the step 'no afectó en nada ninguna votación', that committee members sign blank papers on trust, and that more dialogue was possible. He has left the leadership of the PS–PPD–PL senators' committee, and the episode caused friction inside Socialismo Democrático. The 24horas.cl page says the head of the Valparaíso anticorruption unit confirmed Castro is a suspect (imputado); Pauta's write-up says only that the prosecutor's office is investigating. Direction: against opposition unity, a second week of the PS–PPD dispute after D644 and D658 (W14); no policy in play.",
+   "context": "Estado Nacional (TVN), Sun 20 Dec 2026, interview with Sen. Castro; read through the Pauta write-up and the programme page; the video not seen",
+   "quote": "Tengo la conciencia limpia, no he cometido ningún delito"
+  },
+  {
+   "id": "D665",
+   "date": "2026-12-20",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/noticia/mesa-central/ministro-schalper-plantea-revisar-ley-40-horas-modernicemos-conversacion-20-12-2026",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Labour Minister Diego Schalper (RN)",
+   "strength": 2,
+   "note": "New in W15. In his first interview as Labour Minister (took office Fri 18 Dec after Rau's resignation) Schalper said he is not closed 'a priori' to changing the 40-hour law, whose last stage is planned for 2028, either by moving its calendar or by changing the reduction. He called the situation an employment emergency and an income emergency, said firms see contract rigidity and the cost of labour litigation as barriers to hiring, and said he has met two coalition caucuses and will meet other political and social groups to build a roadmap on working hours, litigation over dismissals and terminations. Written coverage dated 21 Dec (La Tercera and Emol, not Thursday sources) says that on Monday he told the press he 'no va a cambiar ni una coma' of the 40-hour calendar, after the PPD handed him a 17-measure proposal ('Chile Vuelve a Trabajar', with a declining hiring subsidy through Sence, a zero-interest credit of up to $700,000 and 10,000–25,000 apprenticeship places) and the PS asked for a meeting; the PPD president said not a step back on labour rights. Direction: mixed. The first statement opens a flexibility line that the opposition rejects (against on votes); the second removes it (Friday reads the reversal in the written sources).",
+   "context": "Mesa Central (Tele13 Radio / Canal 13), Sun 20 Dec 2026, interview with the Labour Minister; read through the t13.cl article and Pauta; the panel and any closing not read",
+   "quote": "Yo no estoy cerrado a priori a nada"
+  },
+  {
+   "id": "D666",
+   "date": "2026-12-20",
+   "source": "Mesa Central",
+   "type": "Talk show",
+   "url": "https://www.t13.cl/etiqueta/mesa-central",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Labour Minister Diego Schalper (RN)",
+   "strength": 1,
+   "note": "New in W15. A t13.cl article of 20 Dec on the Mesa Central page carries Schalper defending that investment and environmental protection are compatible after the Anglo American crisis; only the headline and one quote were readable and the body was not, so it is not clear that it is the same interview as D665. It shows the government answering the Los Bronces crisis with a 'both economy and environment' line, while La Tercera (22 Dec, not a Thursday source) recalls that the government is also pushing to shorten permit procedures. Direction: for the permit-cutting agenda, as a defence; weak.",
+   "context": "Mesa Central (Tele13 Radio / Canal 13), Sun 20 Dec 2026, t13.cl article listed on the programme page; headline and quote only",
+   "quote": "No es economía o medio ambiente"
+  },
+  {
+   "id": "D667",
+   "date": "2026-12-21",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.cnnchile.com/lodijeronencnn/diputado-romero-rep-reconoce-momento-dificil-del-gobierno-y-llama-a-la-unidad-un-republicano-no-puede-restar/",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Dep. Agustín Romero (Republicano)",
+   "strength": 2,
+   "note": "New in W15. Interviewed on Tolerancia Cero, Romero acknowledged a 'momento difícil' for the government (jobs emergency, the Mapocho crisis, weak polls) and called for unity: Republicanos should stay in the government and push their priorities, and a coalition needs shared purpose, clear rules to settle differences and sanctions for those who break ranks. He praised the Chile Vamos appointees (Schalper, Ramírez, Rincón) as technically competent and rejected the idea that they are a counterweight to Quiroz; The Clinic (21 Dec, not a Thursday source) reports that he made peace with Schalper on Fri 18 Dec, partly because the Labour bills will go through the Hacienda committee, which he chairs. On 26 Nov he had ruled out a Republicano–Chile Vamos coalition (Cómo te lo explico). Direction: for the government's votes (a Republican leader backs the new cabinet), after a month of open coalition quarrels.",
+   "context": "Tolerancia Cero (CNN Chile), Mon 21 Dec 2026, interview with Dep. Romero; read through the CNN Chile 'lo dijeron en CNN' write-up; video not seen",
+   "quote": "Un republicano no puede restar"
+  },
+  {
+   "id": "D668",
+   "date": "2026-12-21",
+   "source": "Tolerancia Cero",
+   "type": "Talk show",
+   "url": "https://www.cnnchile.com/lodijeronencnn/diputado-romero-rep-reconoce-momento-dificil-del-gobierno-y-llama-a-la-unidad-un-republicano-no-puede-restar/",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Dep. Agustín Romero (Republicano); the executive's employment plan",
+   "strength": 1,
+   "note": "New in W15. In the same interview Romero defended the executive's employment plan (the write-up gives about US$1.35 billion) and blamed the previous administration's economic management and rising fuel costs for rising unemployment. La Tercera (20 Dec, not a Thursday source) puts the new job subsidies at about US$540 million on top of the US$1.3 billion Plan Chile Despega, plus a one-off bonus of up to $100,000 per child. Counted once: a deputy's defence of a plan already announced. Direction: for (executive intention) but not new.",
+   "context": "Tolerancia Cero (CNN Chile), Mon 21 Dec 2026, interview with Dep. Romero; read through the CNN Chile write-up",
+   "quote": ""
+  },
+  {
+   "id": "D669",
+   "date": "2026-12-21",
+   "source": "Tele13 Radio",
+   "type": "Radio interview",
+   "url": "https://www.emol.com/noticias/Economia/2026/12/21/1220542/ministra-rincon-impacto-e-los.html",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Economy Minister Ximena Rincón",
+   "strength": 1,
+   "note": "New in W15. Rincón, interviewed on Tele13 Radio, called the effect of the Los Bronces halt on the economy 'alto': ten days of closure cost about US$80 million and will likely show in GDP data; she had no figures on agriculture and would assess compensation later, and she put responsibility on Anglo American, with health and the environment ahead of economic activity. La Tercera (22 Dec, not a Thursday source) adds that Finance Minister Quiroz put the hit at 0.2 to 0.3 points of GDP; Romero (D667) defended Quiroz's warning that it will affect the March Imacec. These are forecasts by the government, not a release: the strength stays at 1. Direction: for the economic slowdown (T22) problem; the Central Bank minutes (23 Dec) and Q3 regional GDP are Friday's.",
+   "context": "Tele13 Radio, Mon 21 Dec 2026, interview with the Economy Minister; read through the Emol write-up; audio not heard",
+   "quote": ""
+  }
+ ],
+ "frame": [
+  {
+   "theme": "The Los Bronces spill into the Mapocho and the government's response",
+   "sources": [
+    "Estado Nacional 20 Dec (Ramírez)",
+    "Mesa Central 20 Dec (Schalper, headline)",
+    "Tolerancia Cero 21 Dec (Romero)",
+    "Tele13 Radio 21 Dec (Rincón)"
+   ],
+   "said": "Ramírez called it a serious contamination without danger to health and said the government accepts the cost of the halt; Schalper said it is not economy or environment; Romero defended the executive's caution and Quiroz's warning on the March Imacec; Rincón put ten days of closure at about US$80 million. Written coverage adds Mas's 'gravísima', Kast's committee of 21 Dec with nine measures, and criticism of the President's schedule from mayors and the opposition.",
+   "use": "Coded D662 (Cross-cutting focusing event, candidate new topic), D666, D669 and the cost in D667. Friday decides whether it is a topic and which policy is in play."
+  },
+  {
+   "theme": "The 18 Dec cabinet change and the economic team",
+   "sources": [
+    "Estado Nacional 20 Dec (Ramírez)",
+    "Tolerancia Cero 21 Dec (Romero)"
+   ],
+   "said": "Ramírez denied a 'lucha hegemónica' and said political work is part of his role; Romero rejected the idea that the Chile Vamos appointees are a counterweight to Quiroz and called for unity. La Tercera (20 Dec) reports a rift between Quiroz and the former Labour minister Rau and more changes expected before March.",
+   "use": "Coded D661 and D667 under Cross-cutting. The rift itself is for Friday's written sources."
+  },
+  {
+   "theme": "Jobs: the 40-hour law and the new Labour minister's first week",
+   "sources": [
+    "Mesa Central 20 Dec (Schalper)",
+    "Tolerancia Cero 21 Dec (Romero)"
+   ],
+   "said": "Schalper did not rule out revising the calendar or the reduction of the 40-hour law and spoke of an employment and an income emergency; a day later, per written coverage, he said the calendar will not change in a comma, after the PPD gave him a 17-measure proposal. Romero defended the executive's plan.",
+   "use": "Coded D665 and D668 (T06 politics). The PPD proposal and the reversal are for Friday's written sources."
+  },
+  {
+   "theme": "Caso Firmas: Castro and the PS–PPD dispute",
+   "sources": [
+    "Estado Nacional 20 Dec (Castro)"
+   ],
+   "said": "Castro said the annulment of two senators' leave affected no vote, left the leadership of the senators' committee and acknowledged that more dialogue was possible; the episode causes friction inside Socialismo Democrático.",
+   "use": "Coded D664 (Cross-cutting, coalition or vote, 1)."
+  },
+  {
+   "theme": "Republicanos and Chile Vamos: unity after the reshuffle",
+   "sources": [
+    "Tolerancia Cero 21 Dec (Romero)"
+   ],
+   "said": "Romero said a coalition needs shared purpose, clear rules and sanctions for those who break ranks, and that Republicanos should stay in government; The Clinic reports his reconciliation with Schalper.",
+   "use": "Coded D667."
+  },
+  {
+   "theme": "Electricity bills",
+   "sources": [
+    "Estado Nacional 20 Dec (Ramírez)"
+   ],
+   "said": "Grid investment must not raise household bills; a grid bill is due in March.",
+   "use": "Coded D663 (T16 politics, 1)."
+  },
+  {
+   "theme": "Not read: the opening reviews and closings of the three week-frame programmes and every Minuto de confianza",
+   "sources": [
+    "Estado Nacional 20 Dec",
+    "Mesa Central 20 Dec",
+    "Tolerancia Cero 21 Dec"
+   ],
+   "said": "Only interviews could be read through written coverage; the panels' review of the week, the closing commentaries and the Minutos de confianza of 21 Dec were not found.",
+   "use": "Listed in requests and on the To fetch tab; the frame above is therefore a frame of interviews, not of panels."
+  }
+ ],
+ "coverage": {
+  "CL-T01": {
+   "scanned": 3,
+   "note": "Estado Nacional, Sun 20 Dec: the programme page (24horas.cl/programas/estado-nacional) loaded as a result of search and listed the episode (hosts Del Río and Reyes) and the Castro interview; the Ramírez page and the Pauta write-up on Castro were read in full. The panel, the review of the week and any closing were not read; the podcast feed (mdstrm.com) stops at 28 Dec 2025. Coded D661–D664."
+  },
+  "CL-T02": {
+   "scanned": 1,
+   "note": "Tolerancia Cero, Mon 21 Dec: the CNN Chile search page listed one item dated 21 Dec (Romero) and no Minuto de confianza; the Romero interview was read in full through the lodijeronencnn write-up. The opening review, the other guests and every Minuto de confianza not found; video not seen. Coded D667–D668. (A Delfino write-up on the page is from the Rabat accusation of 30 Nov and was not used.)"
+  },
+  "CL-T03": {
+   "scanned": 2,
+   "note": "Mesa Central, Sun 20 Dec: the t13.cl tag page listed the episode ('Capítulo 20 de diciembre de 2026', no description) and two articles; the Schalper article was read in full, the second (investment and environment) by headline and quote only. The panel and any closing not read. Coded D665–D666."
+  },
+  "CL-N11": {
+   "scanned": 1,
+   "note": "Tele13 Radio: the original podcasts page not opened; the Entrevista de Mesa Central feed was not re-read; Rincón's interview of 21 Dec was read through the Emol write-up (audio not heard). No other Tele13 Radio interview of 21–23 Dec was found by one search. Coded D669."
+  },
+  "CL-N13": {
+   "scanned": 0,
+   "note": "Radio Duna, Hablemos en Off: one search returned only old episodes (2025 cable controversy); none dated 20–23 Dec; poderato.com could not be fetched (permission not answered)."
+  },
+  "CL-N19": {
+   "scanned": 0,
+   "note": "Buenos Días a Todos (TVN): one search for minister interviews on 21–23 Dec returned only written press coverage of Los Bronces; no segment found."
+  },
+  "CL-N21": {
+   "scanned": 0,
+   "note": "Contigo en la Mañana (CHV): same search, no segment found; section page not opened."
+  },
+  "CL-T05": {
+   "scanned": 0,
+   "note": "De esto se habla: no episode dated 20–23 Dec found by search."
+  },
+  "CL-P02": {
+   "scanned": 0,
+   "note": "Animales Políticos: the episode of Mon 21 Dec was not found; poderato.com could not be fetched (permission not answered). No reflection or pasted episode for W15."
+  },
+  "CL-P04": {
+   "scanned": 0,
+   "note": "Los Columnistas de Mesa Central: no episode of 21–23 Dec could be listed (poderato.com not fetched; search returned press articles only)."
+  },
+  "CL-P06": {
+   "scanned": 8,
+   "note": "Conversaciones sin Pauta: the pauta.cl category page is a stored copy of 4 Dec; the newest episode is 27 Nov. None for the week."
+  },
+  "CL-E02": {
+   "scanned": 0,
+   "note": "ICARE events: ENADE 2026 was on 28 Oct; no ICARE event found for 20–23 Dec. Sofofa's seminar with Quiroz and Rosanna Costa on Mon 21 Dec is mentioned by El Mostrador; it is not an ICARE event."
+  }
+ },
+ "requests": [
+  {
+   "source": "CL-T02",
+   "item": "Tolerancia Cero, Mon 21 Dec 2026 (CNN Chile / YouTube)",
+   "need": "The opening review of the week and each Minuto de confianza; the rest of the Romero interview."
+  },
+  {
+   "source": "CL-T01",
+   "item": "Estado Nacional, Sun 20 Dec 2026 (24horas.cl)",
+   "need": "The panel's review of the week and any closing; the Ramírez segment on Los Bronces and the cabinet."
+  },
+  {
+   "source": "CL-T03",
+   "item": "Mesa Central, Sun 20 Dec 2026 (t13.cl)",
+   "need": "The panel's review of the week and the closing; minutes of the Schalper interview on the 40-hour law and employment measures."
+  },
+  {
+   "source": "CL-N11",
+   "item": "Tele13 Radio, Rincón interview of Mon 21 Dec (Los Bronces and the economy)",
+   "need": "The segment on the cost of the halt and what she expects for the Imacec and GDP."
+  },
+  {
+   "source": "CL-P02",
+   "item": "Animales Políticos, Mon 21 Dec 2026 episode",
+   "need": "The first 15 minutes (the hosts' review of the week: Los Bronces, the cabinet, Schalper)."
+  },
+  {
+   "source": "CL-P04",
+   "item": "Los Columnistas de Mesa Central, 21–23 Dec episodes",
+   "need": "Titles and one or two lines on the main argument of each."
+  },
+  {
+   "source": "CL-N19/N21",
+   "item": "Matinales (TVN, Chilevisión), 21–23 Dec",
+   "need": "Any interview with a minister or legislator on Los Bronces."
+  },
+  {
+   "source": "CL-N13/T05",
+   "item": "Hablemos en Off and De esto se habla, 21–23 Dec",
+   "need": "Episode titles, guests and one or two lines each."
+  }
+ ]
+}
