@@ -5,12 +5,12 @@
   "start": "2026-12-20",
   "end": "2026-12-26"
  },
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "protocol": "v0.5",
  "reviewStatus": "proposed",
- "partial": true,
- "coveredTo": "2026-12-24",
- "note": "Partial week (Thursday run, part 1, Thu 24 Dec): the sources that need transcription, from Sun 20 Dec to Wed 23 Dec, in items D661–D669. It also covers what the Friday run of 17 Dec could not see (from the morning of Thu 17 Dec: the 18 Dec cabinet swearing-in and what followed); no Thursday source of Fri 18 or Sat 19 Dec was found, so those events come in through the 20–21 Dec programmes only. Part 2 runs on Fri 25 Dec (the reviewer reviews on Friday, the release is on Sat 26 Dec). Levels are carried from the W14 file (partly reviewed, released 19 Dec) unchanged; no new signals, concept checks or new topics (part 2 writes them, including whether the Los Bronces emergency and housing need a topic of their own). No W15 reflections, week notes, source notes or pasted items were on the review page, and every W14 item was already used. The access ledger was followed: the Tele13 Radio feed was not re-read; the Estado Nacional and Mesa Central pages loaded through search links. Programmes were read through written coverage only (no video, audio or transcripts); poderato.com and the 24horas Castro page needed permissions nobody could give in this unattended run. See coverage and requests.",
+ "partial": false,
+ "coveredTo": "2026-12-25",
+ "note": "Complete week (Friday run, part 2, Fri 25 Dec 2026): covers Sun 20 to Fri 25 Dec; anything published later on Friday or on Saturday is for the next Thursday run. Thursday's items D661–D669 are kept (D662 and D666 moved from Cross-cutting to the new topic T32). The Friday items are D670–D692, read through written coverage found by site-restricted searches and the articles that matched a topic: section pages of most outlets, every video and audio programme, the El Mercurio and La Tercera opinion pages and the data newsletters were not read (see coverage and requests). No W15 reflections, week notes, source notes or pasted items were on the review page, and the W14 decisions (49, all dated 17 Dec) were already applied at the W14 release, so nothing was added to W14. Levels are proposed under Protocol v0.5; the carry rule was applied to streams whose last item was in W12 or earlier, and the streams the reviewer set on 17 Dec were held and listed for review.",
  "levels": {
   "T01": [
    2,
@@ -22,10 +22,10 @@
   ],
   "T03": [
    1,
-   2
+   3
   ],
   "T04": [
-   1,
+   0,
    1
   ],
   "T05": [
@@ -37,8 +37,8 @@
    2
   ],
   "T07": [
-   1,
-   2
+   0,
+   1
   ],
   "T08": [
    1,
@@ -46,7 +46,7 @@
   ],
   "T09": [
    0,
-   1
+   0
   ],
   "T10": [
    0,
@@ -66,7 +66,7 @@
   ],
   "T14": [
    0,
-   1
+   0
   ],
   "T15": [
    0,
@@ -78,15 +78,15 @@
   ],
   "T17": [
    0,
-   2
+   1
   ],
   "T18": [
-   1,
+   0,
    0
   ],
   "T19": [
    0,
-   1
+   0
   ],
   "T20": [
    0,
@@ -94,7 +94,7 @@
   ],
   "T21": [
    1,
-   1
+   0
   ],
   "T22": [
    2,
@@ -113,19 +113,19 @@
    1
   ],
   "T26": [
-   1,
+   0,
    0
   ],
   "T27": [
    1,
-   2
+   3
   ],
   "T28": [
    1,
    1
   ],
   "T29": [
-   1,
+   0,
    2
   ],
   "T30": [
@@ -134,6 +134,14 @@
   ],
   "T31": [
    2,
+   1
+  ],
+  "T32": [
+   2,
+   1
+  ],
+  "T33": [
+   0,
    1
   ]
  },
@@ -159,12 +167,12 @@
    "source": "Estado Nacional",
    "type": "Talk show",
    "url": "https://www.24horas.cl/programas/estado-nacional/guillermo-ramirez-ministerio-energia",
-   "topic": "Cross-cutting",
+   "topic": "T32",
    "stream": "Problem",
    "concept": "Focusing event",
    "actor": "Anglo American Sur (Los Bronces); Mining Minister Daniel Mas; Energy Minister Ramírez",
    "strength": 3,
-   "note": "New in W15, candidate new topic for Friday (the environmental emergency at Los Bronces and the Mapocho; permits and oversight of mining). Ramírez called it 'una situación de contaminación grave' and said there is no danger to people's health; he added that the government accepts the economic cost of the halt. The event itself, from written coverage (BioBioChile, Emol, La Tercera, El Mostrador, 20–22 Dec; none is a Thursday source): an electrical failure on 25 Nov released acid solutions into a stream that feeds the Mapocho, with at least 13 leaks in eight days by 16 Dec; on 17 Dec the SMA filed three charges (one 'very serious', a fine of up to 16,000 UTM and possible suspension of the permit); around 18 Dec the river turned green, the government declared a health alert in the Metropolitan Region and the Segundo Tribunal Ambiental authorised a 10-day halt; a new spill on 19 Dec was blamed on a mechanical failure made worse by snowmelt. On Sun 20 Dec Mas called the situation 'gravísima' and said the company had missed its promised stop times; Sernageomin set six measures (five due 22 Dec). On Mon 21 Dec Kast chaired an emergency committee with seven ministries and announced nine measures (an expert task force, a request that Anglo's top executives travel to Chile, the Consejo de Defensa del Estado to evaluate action, Mas in charge of the response); Anglo's global CEO arrived on 22 Dec and apologised. Four Thursday programmes took it up in the week (D662, D666, D667, D669). Direction: for (it draws attention to oversight of mining and to the permit rules the government wants to cut). Whether it is a policy in play (a permit reform, an oversight bill, Anglo's integrated project) is for Friday.",
+   "note": "New in W15, moved to the new topic T32 on Friday (the environmental emergency at Los Bronces and the Mapocho; permits and oversight of mining). Ramírez called it 'una situación de contaminación grave' and said there is no danger to people's health; he added that the government accepts the economic cost of the halt. The event itself, from written coverage (BioBioChile, Emol, La Tercera, El Mostrador, 20–22 Dec; none is a Thursday source): an electrical failure in late November released acid solutions into a stream that feeds the Mapocho, with at least 13 leaks in eight days by 16 Dec; on 17 Dec the SMA filed three charges (one 'very serious', a fine of up to 16,000 UTM and possible suspension of the permit); around 18 Dec the river turned green, the government declared a health alert in the Metropolitan Region and the Segundo Tribunal Ambiental authorised a 10-day halt; a new spill on 19 Dec was blamed on a mechanical failure made worse by snowmelt. On Sun 20 Dec Mas called the situation 'gravísima' and said the company had missed its promised stop times; Sernageomin set six measures (five due 22 Dec). On Mon 21 Dec Kast chaired an emergency committee with seven ministries and announced nine measures (an expert task force, a request that Anglo's top executives travel to Chile, the Consejo de Defensa del Estado to evaluate action, Mas in charge of the response); Anglo's global CEO arrived on 22 Dec and apologised. Four Thursday programmes took it up in the week (D662, D666, D667, D669). Direction: for (it draws attention to oversight of mining and to the permit rules the government wants to cut). Whether it is a policy in play (a permit reform, an oversight bill, Anglo's integrated project) is for Friday.",
    "context": "Estado Nacional (TVN), Sun 20 Dec 2026, interview with the Energy Minister; the event itself is described from the written sources named, up to 22 Dec",
    "quote": "Es una situación de contaminación grave"
   },
@@ -272,6 +280,351 @@
    "note": "New in W15. Rincón, interviewed on Tele13 Radio, called the effect of the Los Bronces halt on the economy 'alto': ten days of closure cost about US$80 million and will likely show in GDP data; she had no figures on agriculture and would assess compensation later, and she put responsibility on Anglo American, with health and the environment ahead of economic activity. La Tercera (22 Dec, not a Thursday source) adds that Finance Minister Quiroz put the hit at 0.2 to 0.3 points of GDP; Romero (D667) defended Quiroz's warning that it will affect the March Imacec. These are forecasts by the government, not a release: the strength stays at 1. Direction: for the economic slowdown (T22) problem; the Central Bank minutes (23 Dec) and Q3 regional GDP are Friday's.",
    "context": "Tele13 Radio, Mon 21 Dec 2026, interview with the Economy Minister; read through the Emol write-up; audio not heard",
    "quote": ""
+  },
+  {
+   "id": "D670",
+   "date": "2026-12-20",
+   "source": "Cadem Plaza Pública",
+   "type": "Poll",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/20/1220529/cadem-cambio-gabinete-nuevo-ciclo.html",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "actor": "Cadem",
+   "strength": 2,
+   "note": "New in W15. Cadem, published Sun 20 Dec (read through Emol): 21% approve of the President's management (down 1) and 75% disapprove (up 2). 24% think the cabinet change opens a new phase and 73% a minor adjustment; 70% disagree that the changes will improve economic management; 67% say Poduje's exit was negative. Ministries: Defence 29%, Foreign Affairs 28% and Energy 27% rate best; Economy and Employment 15%, Justice 14% and Communications 12% worst. Emol's text does not give the right-path question or the top problems; the PDF was not opened.",
+   "context": "Weekly poll write-up in Emol (Sun 20 Dec)",
+   "quote": ""
+  },
+  {
+   "id": "D671",
+   "date": "2026-12-20",
+   "source": "Criteria",
+   "type": "Poll",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/20/1220501/criteria-kast-desempleo-encuesta.html",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "actor": "Criteria",
+   "strength": 2,
+   "note": "New in W15. Criteria, published Sun 20 Dec (read through Emol): 19% approve (unchanged) and 72% disapprove, 9% do not know. Fieldwork dates and sample were not in the write-up; the PDF was not opened. Counted with Cadem as two independent polls; Black & White had no new release.",
+   "context": "Weekly poll write-up in Emol (Sun 20 Dec)",
+   "quote": ""
+  },
+  {
+   "id": "D672",
+   "date": "2026-12-20",
+   "source": "Criteria",
+   "type": "Poll",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/20/1220501/criteria-kast-desempleo-encuesta.html",
+   "topic": "T06",
+   "stream": "Problem",
+   "concept": "Salience",
+   "actor": "Criteria",
+   "strength": 1,
+   "note": "New in W15. In the same Criteria poll 56% name lack of employment as a main problem of the country (first of five mentions) and 36% name work or employment as their wish for 2027, the first spontaneous answer. One poll this week; Cadem's problem ranking was not in the text read.",
+   "context": "Criteria, problems and wishes for 2027 (Emol, 20 Dec)",
+   "quote": ""
+  },
+  {
+   "id": "D673",
+   "date": "2026-12-20",
+   "source": "Criteria",
+   "type": "Poll",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/20/1220501/criteria-kast-desempleo-encuesta.html",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Salience",
+   "actor": "Criteria",
+   "strength": 1,
+   "note": "New in W15. Criteria: 41% name crime and 26% drug trafficking and organised crime among the main problems (third and fifth of the list). Counted once for security under the 10 Dec shared-evidence ruling; it bears on violent and organised crime (T01).",
+   "context": "Criteria, problems of the country (Emol, 20 Dec)",
+   "quote": ""
+  },
+  {
+   "id": "D674",
+   "date": "2026-12-20",
+   "source": "Criteria",
+   "type": "Poll",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/20/1220501/criteria-kast-desempleo-encuesta.html",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Salience",
+   "actor": "Criteria",
+   "strength": 1,
+   "note": "New in W15. Criteria: 34% name economic stagnation among the main problems, behind lack of employment (56%) and cost of living (49%). Counted once for the slowdown topic; the employment figure is coded under T06 (D672).",
+   "context": "Criteria, problems of the country (Emol, 20 Dec)",
+   "quote": ""
+  },
+  {
+   "id": "D675",
+   "date": "2026-12-21",
+   "source": "La Tercera",
+   "type": "Newspaper",
+   "url": "https://www.latercera.com/nacional/noticia/gobierno-pide-presencia-del-ceo-mundial-de-anglo-american-ante-crisis-en-los-bronces-y-advierte-nuevos-incumplimientos/",
+   "topic": "T32",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Mining Minister Daniel Mas; President Kast",
+   "strength": 2,
+   "note": "New in W15. After visiting Los Bronces on Sun 20 Dec, Mining Minister Mas said the President asked for maximum priority and for Anglo American's global CEO to come to Chile, that the company is suspended for 10 days and could face harsher penalties, and that six technical measures were due Tue 22 Dec (he expected five to be missed). A technical body with Codelco, Antofagasta Minerals, Collahuasi and two universities was called for Monday. He said the environmental permit is not the minister's decision. No bill or rule change was announced: the government acts with existing powers.",
+   "context": "La Tercera, news report, 21 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D676",
+   "date": "2026-12-22",
+   "source": "Diario Financiero",
+   "type": "Newspaper",
+   "url": "https://www.df.cl/empresas/medio-ambiente/arriesgan-10-anos-de-carcel-cde-se-querella-contra-ceo-de-los-bronces-y",
+   "topic": "T32",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Consejo de Defensa del Estado",
+   "strength": 2,
+   "note": "New in W15. The State Defence Council (CDE) filed a criminal complaint on Tue 22 Dec at the Fourth Garantía Court of Santiago against Los Bronces general manager Felipe Rau Parot and environmental manager Kattherin Ferrada, for serious environmental damage and for allegedly giving the environmental regulator (SMA) incomplete information; the main allegation is that the 27 Nov clarifier rupture was not reported. Penalty up to ten years. The CDE does not rule out acting against other executives or the company.",
+   "context": "DF, news report, 22 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D677",
+   "date": "2026-12-22",
+   "source": "La Tercera",
+   "type": "Newspaper",
+   "url": "https://latercera.com/nacional/noticia/corte-de-san-miguel-declara-admisible-recurso-contra-anglo-american-y-decidira-eventual-cierre-de-faenas-mineras-de-los-bronces",
+   "topic": "T32",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "actor": "Municipality of Talagante; Court of Appeals of San Miguel",
+   "strength": 1,
+   "note": "New in W15. The San Miguel Court of Appeals declared admissible (Mon 21 Dec) a protection action filed on 20 Dec by the Talagante municipality against Anglo American, which asks for the closure of Los Bronces and independent monitoring; Anglo American's lawyer called the request baseless. No hearing date was given.",
+   "context": "La Tercera, news report, 22 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D678",
+   "date": "2026-12-23",
+   "source": "La Tercera",
+   "type": "Newspaper",
+   "url": "https://www.latercera.com/pulso/noticia/sernageomin-ordena-clausura-de-los-bronces-hasta-que-cumplan-exigencias-solicitadas/",
+   "topic": "T32",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "actor": "Sernageomin; Mining Minister Mas",
+   "strength": 3,
+   "note": "New in W15. On Wed 23 Dec Sernageomin ordered the provisional closure of Los Bronces until its requirements are met: four of five mandates were due on 22 Dec and none was fully met (discharges to the Pérez-Caldera tailings dam stopped but the accumulated material was not pumped out; the dam is at about 97%); the fifth, a definitive project to relocate a rich-solution pool, is due 18 Jan.",
+   "context": "La Tercera Pulso, news report, 23 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D679",
+   "date": "2026-12-23",
+   "source": "El Desconcierto",
+   "type": "Online news",
+   "url": "https://eldesconcierto.cl/actualidad/los-bronces-se-cierra-nuevo-aviso-ministro-mas-confirma-la-medida-incumplimientos-anglo-american-n5465193",
+   "topic": "T32",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Mining Minister Daniel Mas",
+   "strength": 2,
+   "note": "New in W15. Second source for the closure: Mas confirmed it 'hasta nuevo aviso', said the State will enforce the rules, that the Health and Agriculture ministries would decide on the irrigation intakes after certified analyses, and that Codelco was sending equipment and a first pump. No reopening date was given.",
+   "context": "El Desconcierto, news report, 23 Dec",
+   "quote": "El Estado de Chile va a imponer con toda su fuerza el orden"
+  },
+  {
+   "id": "D680",
+   "date": "2026-12-23",
+   "source": "Diario Financiero",
+   "type": "Newspaper",
+   "url": "https://www.df.cl/empresas/medio-ambiente/ahora-ministro-mas-se-reune-esta-noche-con-el-ceo-global-de-anglo-american",
+   "topic": "T32",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Mining Minister Daniel Mas; Anglo American CEO Duncan Wanblad",
+   "strength": 1,
+   "note": "New in W15. Mas met Anglo American's global CEO on the night of Tue 22 Dec; he said the company accepts responsibility, will compensate farmers if irrigation is not restored (about 30,000 hectares) and that they would meet again at Los Bronces on Wed 23 Dec. No mechanism was announced. Related headlines mention a government complaint under the State Security Law and a possible SMA extension of the halt; they were not read.",
+   "context": "DF, news report, 23 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D681",
+   "date": "2026-12-23",
+   "source": "La Tercera",
+   "type": "Newspaper",
+   "url": "https://www.latercera.com/nacional/noticia/contraloria-inicia-procedimiento-disciplinario-por-participacion-de-presidente-de-enap-en-defensa-de-anglo-american/",
+   "topic": "T32",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "President Kast; Cristián Muga",
+   "strength": 1,
+   "note": "New in W15. President Kast asked the chair of the state oil company ENAP, Cristián Muga, to resign on 23 Dec after he joined Anglo American's criminal defence team and accompanied its CEO to the prosecutor's office; Mas called it an 'unacceptable lack of judgement', and the Comptroller opened a disciplinary procedure. The government says it learned of it from the press.",
+   "context": "La Tercera, news report, 23 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D682",
+   "date": "2026-12-21",
+   "source": "Pauta",
+   "type": "Radio and online news",
+   "url": "https://www.pauta.cl/actualidad/2026/12/21/quiroz-anticipa-impacto-de-hasta-03-puntos-en-imacen-de-enero-paralizacion-de-los-bronces.html",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Finance Minister Jorge Quiroz",
+   "strength": 1,
+   "note": "New in W15. At a Sofofa seminar on Mon 21 Dec Quiroz said the Los Bronces halt could subtract 0.2 to 0.3 points from GDP and that mining output would fall in December and January; Pauta's headline refers to the January Imacec and the body to GDP, so the base is not clear. A ministerial estimate, not a published indicator, so strength 1; Thursday's D669 (Rincón, about US$80 million for ten days) is the same strand.",
+   "context": "Pauta, news report, 21 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D683",
+   "date": "2026-12-23",
+   "source": "Diario Financiero",
+   "type": "Newspaper",
+   "url": "https://www.df.cl/economia-y-politica/macro/banco-central-considero-mantener-la-tasa-en-su-reunion-de-diciembre-y",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "actor": "Central Bank Board",
+   "strength": 2,
+   "note": "New in W15. The minutes of the 15 Dec meeting, published Wed 23 Dec: the 25-point rise to 4.75% was the first non-unanimous decision since October 2024 (Vice-president Naudón wanted 50); several councillors considered holding the rate, one citing weak domestic demand; all saw significant inflation pressures, convergence to 3% pushed to the end of the horizon (mid-2028) and weakness that may prove more persistent than expected. The exact vote split was not in the write-up.",
+   "context": "DF, report on the minutes, 23 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D684",
+   "date": "2026-12-22",
+   "source": "Diario Financiero",
+   "type": "Newspaper",
+   "url": "https://df.cl/economia-y-politica/laboral-personas/schalper-posterga-anuncio-de-medidas-laborales-y-sale-a-ratificar",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Labour Minister Diego Schalper",
+   "strength": 2,
+   "note": "New in W15. The labour-measures package that President Kast had said would be announced on Mon 21 Dec was left pending: the executive announced social measures instead and Schalper said he wants to hear labour actors and parties first; no new date. After his 20 Dec remarks that the 40-hour law should be reviewed, he called 'revisar' a misreading and his own error and said the schedule stays (42 hours this year, 40 in April 2028), while backing flexibility mechanisms in a bill in the Chamber. He denied a call from the President.",
+   "context": "DF, news report, 22 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D685",
+   "date": "2026-12-22",
+   "source": "Emol",
+   "type": "Newspaper",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/22/1220740/despliegue-schalper-congreso-agenda-laboral.html",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Labour Minister Diego Schalper; UDI, PS, DC; Senate President Núñez",
+   "strength": 2,
+   "note": "New in W15. On Tue 22 Dec Schalper met Senate President Paulina Núñez, UDI deputies (who gave him 20 measures), PS senators, DC deputies and the Chamber's Labour Committee, after meeting the CUT, the CPC and small-business groups on Mon 21 Dec. He spoke of a jobs emergency and an income emergency, of a plan drafted with the President and the Finance Minister, and of a national employment agreement with cross-party support.",
+   "context": "Emol, news report, 22 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D686",
+   "date": "2026-12-21",
+   "source": "La Tercera",
+   "type": "Newspaper",
+   "url": "https://www.latercera.com/politica/noticia/ppd-entrega-propuesta-de-empleo-a-schalper-y-ministro-afirma-que-mantendra-cronograma-de-ley-de-40-horas/",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "PPD",
+   "strength": 2,
+   "note": "New in W15. The PPD gave Schalper 'Chile Vuelve a Trabajar: Acuerdo Nacional por el Empleo', 17 measures (a declining marginal hiring subsidy through Sence, a social monotax, an interest-free credit of up to $700,000, a single online portal for 80 support programmes, 10,000 to 25,000 apprenticeship places); Schalper said the 40-hour schedule will not change 'in a comma'. No dates for further steps.",
+   "context": "La Tercera, news report, 21 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D687",
+   "date": "2026-12-22",
+   "source": "The Clinic",
+   "type": "Online news",
+   "url": "https://www.theclinic.cl/2026/12/22/congreso-despacha-a-ley-reajuste-del-sector-publico-tras-acuerdo-que-incorpora-aporte-a-tvn-y-bono-de-hasta-100-mil-por-hijo/",
+   "topic": "T27",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Congress; Finance Minister Quiroz",
+   "strength": 3,
+   "note": "New in W15. On Tue 22 Dec Congress dispatched the public-sector pay bill after a mixed committee: the Chamber approved the report 133 to 1 and the Senate 37 to 0. The adjustment is 4.6% (2.3% from 1 Dec 2026 and 2.3% from 1 Sep 2027); the unemployment IFE of up to $250,000 was dropped and replaced by a one-off child bonus of $50,000 (to age 16, 80% most vulnerable), $100,000 if the beneficiary was unemployed between June and October; TVN capitalisation up to US$12 million in 2027 with conditions. Quiroz said the government will not go to the Constitutional Court. The law still has to be published.",
+   "context": "The Clinic, news report, 22 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D688",
+   "date": "2026-12-21",
+   "source": "Cooperativa",
+   "type": "Radio and online news",
+   "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/senado-rehabilita-reforma-que-amplia-hasta-180-dias-la-detencion-para-la/2026-12-21/145348.html",
+   "topic": "T03",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Senate",
+   "strength": 3,
+   "note": "New in W15. On Mon 21 Dec the Senate approved reviving the constitutional reform that extends detention for the administrative expulsion of irregular migrants to up to 180 days (current limit five days), 40 votes to 6 with 3 abstentions, after a debate on whether the quorum was four-sevenths or three-fifths. The bill returns to the Chamber, which rejected it by one vote on 22 Sep; Cooperativa says the Chamber needs only one-third to confirm the Senate's decision, a point to check.",
+   "context": "Cooperativa, news report, 21 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D689",
+   "date": "2026-12-23",
+   "source": "Cooperativa",
+   "type": "Radio and online news",
+   "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/senador-mirosevic-prometio-despachar-proyecto-de-seguridad-este-24-de/2026-12-23/143328.html",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "actor": "Senate Constitution Committee; Sen. Mirosevic; Security Minister Arrau",
+   "strength": 1,
+   "note": "New in W15. Cooperativa notes that the President's goal of having all the security bills enacted before Christmas was not met and that seven government security bills had been dispatched. The 24 Dec session of the Senate Constitution Committee was to deal with the bill that ends notifications by Carabineros (a bill of 2023 that the government replaced with a substitute: single digital address; it would free more than 300 officers, BioBioChile); it is not one of the monitored security policies (see discovery), so it is coded as cross-cutting coalition evidence, not under T01. The result of the 24 Dec session was not found.",
+   "context": "Cooperativa, news report, 23 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D690",
+   "date": "2026-12-20",
+   "source": "Ex-Ante (via T13)",
+   "type": "Online news",
+   "url": "https://t13.cl/noticia/ex-ante/politica/kast-prepara-segunda-ronda-del-cambio-gabinete-saldria-lincolao-mop-tendra-mini-20-12-2026",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Ex-Ante; President Kast",
+   "strength": 1,
+   "note": "New in W15. Ex-Ante reports (20 Dec) that Kast is preparing a second round of cabinet changes, which government sources place in January 2027 with La Moneda saying the calendar is not fixed: Public Works would get its own minister (Undersecretary Nicolás Balmaceda the favourite), Justice Minister Rabat is expected to leave after the 'Nunca Más' law, and Republicanos expects compensation. Reported plans, not events: strength 1.",
+   "context": "Ex-Ante, republished by T13, 20 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D691",
+   "date": "2026-12-20",
+   "source": "Ex-Ante (via T13)",
+   "type": "Online news",
+   "url": "https://t13.cl/noticia/ex-ante/politica/kast-prepara-segunda-ronda-del-cambio-gabinete-saldria-lincolao-mop-tendra-mini-20-12-2026",
+   "topic": "T24",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "actor": "Science Minister Ximena Lincolao",
+   "strength": 1,
+   "note": "New in W15. The same Ex-Ante report names Science Minister Ximena Lincolao as the most advanced case of a departure (internal conflicts, two undersecretaries lost in under nine months); no successor named. A reported plan, not an event.",
+   "context": "Ex-Ante, republished by T13, 20 Dec",
+   "quote": ""
+  },
+  {
+   "id": "D692",
+   "date": "2026-12-23",
+   "source": "Minvu (gob.cl)",
+   "type": "Government release",
+   "url": "https://www.minvu.gob.cl/noticia/ministro-rolando-visita-el-olivar-y-compromete-ajustes-para-acelerar-la-reconstruccion-en-vina-del-mar-y-quilpue/",
+   "topic": "T33",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "actor": "Housing Minister Guillermo Rolando",
+   "strength": 1,
+   "note": "New in W15. Housing Minister Rolando toured El Olivar in Viña del Mar and Quilpué on 23 Dec and committed to adjust the work plan to speed up reconstruction for families still waiting after the 2024 megafire; no figures or deadlines. It belongs to the housing line announced on 16 Dec under the plan 'Chile Despega' (accelerate housing and urban projects, move works up to Q1 2027), which falls in W14 and is not coded here.",
+   "context": "Ministry of Housing release, 23 Dec",
+   "quote": ""
   }
  ],
  "frame": [
@@ -284,7 +637,7 @@
     "Tele13 Radio 21 Dec (Rincón)"
    ],
    "said": "Ramírez called it a serious contamination without danger to health and said the government accepts the cost of the halt; Schalper said it is not economy or environment; Romero defended the executive's caution and Quiroz's warning on the March Imacec; Rincón put ten days of closure at about US$80 million. Written coverage adds Mas's 'gravísima', Kast's committee of 21 Dec with nine measures, and criticism of the President's schedule from mayors and the opposition.",
-   "use": "Coded D662 (Cross-cutting focusing event, candidate new topic), D666, D669 and the cost in D667. Friday decides whether it is a topic and which policy is in play."
+   "use": "Coded D662 (focusing event), D666 under the new topic T32; D669, D682 and D683 under T22; the cost in D667. See the Friday items D675–D681."
   },
   {
    "theme": "The 18 Dec cabinet change and the economic team",
@@ -302,7 +655,7 @@
     "Tolerancia Cero 21 Dec (Romero)"
    ],
    "said": "Schalper did not rule out revising the calendar or the reduction of the 40-hour law and spoke of an employment and an income emergency; a day later, per written coverage, he said the calendar will not change in a comma, after the PPD gave him a 17-measure proposal. Romero defended the executive's plan.",
-   "use": "Coded D665 and D668 (T06 politics). The PPD proposal and the reversal are for Friday's written sources."
+   "use": "Coded D665 and D668 (T06 politics) and the Friday items D684–D686: the package announced for Mon 21 Dec was postponed and Schalper ratified the 40-hour schedule."
   },
   {
    "theme": "Caso Firmas: Castro and the PS–PPD dispute",
@@ -337,6 +690,57 @@
    ],
    "said": "Only interviews could be read through written coverage; the panels' review of the week, the closing commentaries and the Minutos de confianza of 21 Dec were not found.",
    "use": "Listed in requests and on the To fetch tab; the frame above is therefore a frame of interviews, not of panels."
+  },
+  {
+   "theme": "The public-sector pay bill becomes law and the IFE for the unemployed is dropped",
+   "sources": [
+    "The Clinic 22 Dec",
+    "Emol 22 Dec (Schalper)"
+   ],
+   "said": "Congress dispatched the 4.6% adjustment (Chamber 133–1, Senate 37–0) after a mixed committee; the unemployment IFE was replaced by a child bonus with a higher amount for those unemployed.",
+   "use": "Coded D687 (T27)."
+  },
+  {
+   "theme": "Central Bank minutes and the cost of the Los Bronces halt for growth",
+   "sources": [
+    "DF 23 Dec",
+    "Pauta 21 Dec (Quiroz)"
+   ],
+   "said": "The minutes describe a non-unanimous 25-point rise and weakness that may be more persistent; Quiroz put the halt at 0.2 to 0.3 points of GDP.",
+   "use": "Coded D682 and D683 (T22 problem)."
+  },
+  {
+   "theme": "The ENAP chair and Anglo American's defence",
+   "sources": [
+    "La Tercera 23 Dec",
+    "El Desconcierto 23 Dec"
+   ],
+   "said": "Kast asked ENAP's chair to resign after he joined Anglo American's defence; the Comptroller opened a procedure.",
+   "use": "Coded D681 (T32 politics, events within government)."
+  },
+  {
+   "theme": "Migration: the Senate revives the 180-day detention reform",
+   "sources": [
+    "Cooperativa 21 Dec"
+   ],
+   "said": "40–6–3 in the Senate on 21 Dec; back to the Chamber.",
+   "use": "Coded D688 (T03)."
+  },
+  {
+   "theme": "Security bills before Christmas",
+   "sources": [
+    "Cooperativa 23 Dec"
+   ],
+   "said": "The President's goal of enacting all security bills before Christmas was not met; seven had been dispatched.",
+   "use": "Coded D689 (T01 politics, Against)."
+  },
+  {
+   "theme": "Not read this week (limits of this run)",
+   "sources": [
+    "All video and audio programmes"
+   ],
+   "said": "Friday's sweep was done through site-restricted searches and the articles that matched, not by opening section pages; the weekly review podcasts (Animales Políticos, Los Columnistas), the Sunday newsletters and the weekend opinion pages were not read.",
+   "use": "Listed in coverage and requests; the week's frame is a frame of interviews and written coverage."
   }
  ],
  "coverage": {
@@ -387,6 +791,210 @@
   "CL-E02": {
    "scanned": 0,
    "note": "ICARE events: ENADE 2026 was on 28 Oct; no ICARE event found for 20–23 Dec. Sofofa's seminar with Quiroz and Rosanna Costa on Mon 21 Dec is mentioned by El Mostrador; it is not an ICARE event."
+  },
+  "CL-N01": {
+   "scanned": 6,
+   "note": "La Tercera: six articles read in full (Los Bronces ×3, the PPD proposal, the Muga procedure, the San Miguel court); the front page, the newsletter and the Sunday edition were not opened; paywall not hit on these. The opinion pages (CL-O02) were not read."
+  },
+  "CL-N02": {
+   "scanned": 0,
+   "note": "El Mercurio: paywalled; headlines not reached; no request this week beyond To fetch."
+  },
+  "CL-N03": {
+   "scanned": 3,
+   "note": "Emol: three articles read in full from article links found by search (Cadem, Criteria, Schalper in Congress); the /movil/nacional section page was not opened."
+  },
+  "CL-N04": {
+   "scanned": 1,
+   "note": "The Clinic: the pay-law article read in full; the section page was not opened."
+  },
+  "CL-N05": {
+   "scanned": 0,
+   "note": "BioBioChile: two articles appeared in search results (Schalper, Carabineros notifications); the Carabineros article was read in full; no section page opened."
+  },
+  "CL-N06": {
+   "scanned": 4,
+   "note": "Diario Financiero: four articles read (minutes, CDE complaint, Mas–Wanblad meeting, Schalper postponement); no paywall on these."
+  },
+  "CL-N09": {
+   "scanned": 0,
+   "note": "CNN Chile: appeared in search results (Cadem, Schalper, Muga); no article opened."
+  },
+  "CL-N12": {
+   "scanned": 1,
+   "note": "Radio Pauta: the Quiroz–Imacec article read."
+  },
+  "CL-N16": {
+   "scanned": 1,
+   "note": "El Desconcierto: the Los Bronces closure article read."
+  },
+  "CL-N17": {
+   "scanned": 1,
+   "note": "Ex-Ante: read through its republication on T13 (second cabinet round); ex-ante.cl and its newsletters not opened."
+  },
+  "CL-N25": {
+   "scanned": 2,
+   "note": "Cooperativa: two articles read (Senate migration vote; Mirosevic and the 24 Dec session)."
+  },
+  "CL-S01": {
+   "scanned": 1,
+   "note": "Cadem: read through Emol's write-up of 20 Dec; the PDF (right path, top problems) was not opened."
+  },
+  "CL-S02": {
+   "scanned": 1,
+   "note": "Criteria: read through Emol's write-up of 20 Dec; fieldwork and PDF not opened."
+  },
+  "CL-I01": {
+   "scanned": 1,
+   "note": "Central Bank: the minutes were read through DF's report (23 Dec); the bank's own pages were not opened, and no Imacec was published in the week."
+  },
+  "CL-E01": {
+   "scanned": 3,
+   "note": "Executive releases: three Minvu pages (16 Dec for context, 23 Dec coded); gob.cl and Segpres urgencies not opened."
+  },
+  "CL-C01": {
+   "scanned": 0,
+   "note": "Senate and Chamber open data not opened; votes read through press (Cooperativa, The Clinic); the result of the 24 Dec Constitution Committee session was not found."
+  },
+  "CL-N07": {
+   "scanned": 0,
+   "note": "Not opened this run."
+  },
+  "CL-N08": {
+   "scanned": 0,
+   "note": "24 Horas: appeared in search results; no article opened."
+  },
+  "CL-N10": {
+   "scanned": 1,
+   "note": "T13: the Ex-Ante piece (see CL-N17); section page not opened."
+  },
+  "CL-N14": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-N20": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-T04": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-P01": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-P03": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-P05": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-P07": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-S03": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-S04": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-S05": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-S06": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-I02": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-I03": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-I04": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-E03": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-L01": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-D01": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-N15": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-N18": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-O01": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-O02": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-O03": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-N22": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-N23": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-N24": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-N26": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-N27": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-S07": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-N28": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-N29": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-S08": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
+  },
+  "CL-T06": {
+   "scanned": 0,
+   "note": "Not opened in the Friday run: the sweep was limited to site-restricted searches for the week's stories and the articles that matched; video, audio, newsletters, opinion pages and paywalled pages were not read."
   }
  },
  "requests": [
@@ -429,6 +1037,1053 @@
    "source": "CL-N13/T05",
    "item": "Hablemos en Off and De esto se habla, 21–23 Dec",
    "need": "Episode titles, guests and one or two lines each."
+  },
+  {
+   "source": "CL-S01",
+   "item": "Cadem Plaza Pública PDF of 20 Dec 2026",
+   "need": "The pages on right path or wrong path, the problems of the country, and any item on the 40-hour law, Los Bronces or the cabinet."
+  },
+  {
+   "source": "CL-O02",
+   "item": "La Tercera opinion pages and Sunday newsletter, 19–20 Dec 2026",
+   "need": "Titles and authors of the weekend columns and the paragraph of the newsletter on the week's main stories."
+  },
+  {
+   "source": "CL-D01",
+   "item": "Unholster DataDriven newsletter of the week 20–25 Dec",
+   "need": "The list of the week's most covered stories."
+  },
+  {
+   "source": "CL-N02",
+   "item": "El Mercurio, 20–25 Dec, Los Bronces and the labour package",
+   "need": "The full text of the one or two stories that matter most (Los Bronces and the labour package)."
+  },
+  {
+   "source": "CL-C01",
+   "item": "Senate Constitution Committee session of Thu 24 Dec 2026",
+   "need": "What the committee voted and whether the Senate floor dispatched the notifications bill."
   }
- ]
+ ],
+ "conceptSignals": [
+  {
+   "id": "W15-T32-Problem-focusing-event",
+   "topic": "T32",
+   "stream": "Problem",
+   "concept": "Focusing event",
+   "strength": 3,
+   "items": [
+    "D662",
+    "D678",
+    "D679"
+   ],
+   "rationale": "For: New: Why focusing event: an unexpected, visible event that drew institutional action and heavy coverage: the leach-solution discharges into the San Francisco–Mapocho system (the undisclosed discharge of 27 Nov and a second episode, per Mas), Sernageomin's order of 18 Dec and, on 23 Dec, its provisional closure of Los Bronces after four mandates went unmet, with the tailings dam near 97% and irrigation intakes kept closed. Two written sources and a minister carry it (D662 on Estado Nacional, D678 and D679). It would fall if discharges ended and the intakes reopened."
+  },
+  {
+   "id": "W15-T32-Problem-feedback",
+   "topic": "T32",
+   "stream": "Problem",
+   "concept": "Feedback",
+   "strength": 2,
+   "items": [
+    "D676",
+    "D677"
+   ],
+   "rationale": "For: New: Why feedback: the CDE complaint (D676) alleges that the company did not report the 27 Nov clarifier rupture to the regulator, and a municipality's protection action was admitted (D677): evidence that the existing oversight and permit arrangements failed, from two independent institutions. It is not a focusing event (it comes after it) and not a vote. It would rise with a regulator or Comptroller report on the oversight itself."
+  },
+  {
+   "id": "W15-T32-Politics-government-intention",
+   "topic": "T32",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 2,
+   "items": [
+    "D675",
+    "D679",
+    "D680"
+   ],
+   "rationale": "For: New: Why government intention: the President asked for maximum priority and the CEO's presence, the Mining Minister announced a technical body, the closure and the compensation talks (D675, D679, D680). It stays at 2 and not 3 because no bill, rule or permit change is in play: the executive uses existing powers. It would rise with a bill or a rule on discharges, tailings or permits."
+  },
+  {
+   "id": "W15-T32-Politics-events-within-government",
+   "topic": "T32",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "strength": 1,
+   "items": [
+    "D681"
+   ],
+   "rationale": "For: New: Why events within government: the President asked the ENAP chair, a state-company appointee, to resign on 23 Dec for joining Anglo American's defence, and the Comptroller opened a procedure (La Tercera, one source; Mas's comment is in D678 and D679). A change of people tied to the crisis, not to a policy; one source gives strength 1."
+  },
+  {
+   "id": "W15-T22-Problem-indicator-change",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Indicator change",
+   "strength": 2,
+   "items": [
+    "D669",
+    "D682",
+    "D683"
+   ],
+   "rationale": "For: New: Why indicator change: the Central Bank minutes of 23 Dec (D683) say the rate rise was non-unanimous, that weakness may prove more persistent and that convergence to 3% is pushed to mid-2028, and two government voices (Quiroz and Rincón; the same strand, counted once) put the Los Bronces halt at 0.2 to 0.3 points of GDP and about US$80 million for ten days (D682, D669). The minutes are a first-hand institutional source; the cost estimates are not published indicators. It would rise with a weak Imacec on 4 Jan and fall with a better-than-forecast figure."
+  },
+  {
+   "id": "W15-T22-Problem-salience",
+   "topic": "T22",
+   "stream": "Problem",
+   "concept": "Salience",
+   "strength": 1,
+   "items": [
+    "D674"
+   ],
+   "rationale": "For: New: Why salience: 34% name economic stagnation among the main problems in Criteria, behind lack of employment and cost of living; one poll, so strength 1. A second poll or programme ranking would raise it."
+  },
+  {
+   "id": "W15-T06-Problem-salience",
+   "topic": "T06",
+   "stream": "Problem",
+   "concept": "Salience",
+   "strength": 1,
+   "items": [
+    "D672"
+   ],
+   "rationale": "For: New: Why salience: Criteria has lack of employment as the first problem (56%) and work as the first wish for 2027 (36%). One poll this week (Cadem's ranking was not in the text read), so strength 1; the reviewer's W14 salience check of 3 (Cadem 77%, Black & White 79%) is last week's and is carried, not recounted."
+  },
+  {
+   "id": "W15-T06-Politics-government-intention",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 2,
+   "items": [
+    "D665",
+    "D668"
+   ],
+   "rationale": "For: New: Why government intention: the new Labour Minister said he was not closed to changing the 40-hour law and spoke of an employment and an income emergency (Mesa Central, D665) and Finance's plan was defended on Tolerancia Cero (D668). Both are Thursday items from written coverage of two programmes; stays at 2 as nothing is filed."
+  },
+  {
+   "id": "W15-T06-Politics-events-within-government",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "strength": 2,
+   "items": [
+    "D684"
+   ],
+   "rationale": "Against: New: Why events within government: the package announced for Mon 21 Dec was postponed and the Labour Minister reversed his 40-hour remarks within a day, calling them his error and denying a call from the President (DF, 22 Dec; one source for the denial). It signals disagreement over who decides the content, and it pulls the stream down because the timetable slipped again. A filed bill would reverse it."
+  },
+  {
+   "id": "W15-T06-Politics-coalition-or-vote",
+   "topic": "T06",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 2,
+   "items": [
+    "D685",
+    "D686"
+   ],
+   "rationale": "For: New: Why coalition or vote: the ruling UDI's 20 measures and the opposition PPD's 17 are on the minister's table and he met the Senate President, PS and DC (D685, D686): parties on both sides are bidding on content, which is what coalition arithmetic needs. No vote yet. The unemployment IFE was dropped from the pay law (D687) and is not counted here."
+  },
+  {
+   "id": "W15-T01-Problem-salience",
+   "topic": "T01",
+   "stream": "Problem",
+   "concept": "Salience",
+   "strength": 1,
+   "items": [
+    "D673"
+   ],
+   "rationale": "For: New: Why salience: Criteria has crime at 41% and drug trafficking and organised crime at 26% of mentions as problems of the country; one poll, so 1. The W14 checks (Cadem 41%, Black & White 67%) are carried."
+  },
+  {
+   "id": "W15-T03-Politics-coalition-or-vote",
+   "topic": "T03",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 3,
+   "items": [
+    "D688"
+   ],
+   "rationale": "For: Changed 2 to 3: Why coalition or vote: a floor vote that settles the arithmetic in the first chamber: 40 to 6 with 3 abstentions on 21 Dec, above both quorums discussed, with the committee chair and the government in favour. It stays at 3 and not above because the Chamber, which rejected the reform by one vote on 22 Sep, has still to vote and no date is announced. A Chamber vote or a failure would move it."
+  },
+  {
+   "id": "W15-T27-Politics-coalition-or-vote",
+   "topic": "T27",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 3,
+   "items": [
+    "D687"
+   ],
+   "rationale": "For: Changed 2 to 3: Why coalition or vote: both chambers approved the mixed-committee report on 22 Dec (133 to 1 and 37 to 0), the decision that ends the topic's legislative step; the government gave up the IFE fight and said it will not go to the Constitutional Court. The remaining step is publication of the law."
+  },
+  {
+   "id": "W15-T16-Politics-government-intention",
+   "topic": "T16",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 1,
+   "items": [
+    "D663"
+   ],
+   "rationale": "For: New: Why government intention: the Energy Minister said grid investment must not raise household bills and announced a grid bill for March (Estado Nacional, Thursday item); one source; the 4.4% cut from January is last week's evidence."
+  },
+  {
+   "id": "W15-T24-Politics-events-within-government",
+   "topic": "T24",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "strength": 1,
+   "items": [
+    "D691"
+   ],
+   "rationale": "For: New: Why events within government: Ex-Ante names the Science Minister as the likeliest departure of a second cabinet round in January; a report of a plan, one source, so 1. A resignation or a replacement would raise it."
+  },
+  {
+   "id": "W15-T33-Politics-government-intention",
+   "topic": "T33",
+   "stream": "Politics",
+   "concept": "Government intention",
+   "strength": 1,
+   "items": [
+    "D692"
+   ],
+   "rationale": "For: New: Why government intention: the Housing Minister committed to speed up reconstruction after the 2024 megafire (23 Dec) and the ministry's plan under 'Chile Despega' (16 Dec, W14) moves works to Q1 2027; no figure, bill or deadline in the item read, so 1."
+  },
+  {
+   "id": "W15-Cross-cutting-Politics-government-approval",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Government approval",
+   "strength": 2,
+   "items": [
+    "D670",
+    "D671"
+   ],
+   "rationale": "Against: Changed 3 to 2: Why government approval: Cadem (21%, 75% disapprove) and Criteria (19%, 72%) are two independent polls below 30% this week; Black & White had no new release and is not counted again. Two polls meet 2; it would rise to 3 with a third poll below 30% and end the constraint with approval above 30%."
+  },
+  {
+   "id": "W15-Cross-cutting-Politics-events-within-government",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Events within government",
+   "strength": 2,
+   "items": [
+    "D661",
+    "D690"
+   ],
+   "rationale": "Against: New: Why events within government: the Energy Minister denied a power struggle in the cabinet (D661) and Ex-Ante reports a second round of changes in January (D690, plans only): the week after a reshuffle the question of who decides is still open. The ENAP chair's exit is under T32 (D681) and the Labour Minister's reversal under T06 (D684)."
+  },
+  {
+   "id": "W15-Cross-cutting-Politics-coalition-or-vote",
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "concept": "Coalition or vote",
+   "strength": 2,
+   "items": [
+    "D664",
+    "D667",
+    "D689"
+   ],
+   "rationale": "Against: New: Why coalition or vote: the Caso Firmas friction inside Socialismo Democrático (D664) and Republicanos' public call for unity after the reshuffle (D667) show coalition strain on both sides; two programmes, but no vote. D689 adds that the President's goal of enacting all the security bills before Christmas was not met (seven dispatched; Cooperativa, one source, 1)."
+  }
+ ],
+ "signals": [
+  {
+   "topic": "T32",
+   "stream": "Problem",
+   "prev": null,
+   "proposed": 2,
+   "concepts": [
+    "Focusing event",
+    "Feedback"
+   ],
+   "items": [
+    "D662",
+    "D678",
+    "D676",
+    "D677"
+   ],
+   "rationale": "New topic, 2: proposed as a topic of its own because a policy is in play: the closure, permits and oversight of a tailings and leach-solution operation after the spill into the Mapocho. A focusing event (3) and a feedback check on failed oversight (2) from different institutions (Sernageomin, CDE, a court) support 2; there is no poll or indicator, so not 3. Context: Thursday's D662 was coded Cross-cutting; Rincón's and Quiroz's cost estimates sit under T22."
+  },
+  {
+   "topic": "T32",
+   "stream": "Politics",
+   "prev": null,
+   "proposed": 1,
+   "concepts": [
+    "Government intention",
+    "Events within government"
+   ],
+   "items": [
+    "D675",
+    "D679",
+    "D680",
+    "D681"
+   ],
+   "rationale": "New topic, 1: the executive acts with existing powers (closure, technical body, complaint, compensation talks) and removed the ENAP chair, but no bill, rule or permit change is in play; the government-intention check at 2 would suggest 2, and it is held at 1 for that reason. Question for the reviewer: whether enforcement and the nine measures Kast announced on 21 Dec (written coverage, not read) count as a policy in play; with 2 the topic would be flagged as a window (problem 2, politics 2)."
+  },
+  {
+   "topic": "T33",
+   "stream": "Politics",
+   "prev": null,
+   "proposed": 1,
+   "concepts": [
+    "Government intention"
+   ],
+   "items": [
+    "D692"
+   ],
+   "rationale": "New topic, 1: proposed after the W14 leads (Montes's figures of 650,000 families and 1,432 campamentos, Poduje's removal, the emergency plan renewed to 2029): the policy in play is the plan to accelerate housing and urban works under 'Chile Despega' (16 Dec). One item this week (D692, no figure); the W14 announcement is not coded in W15. Problem 0: no problem item in the week."
+  },
+  {
+   "topic": "T03",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 3,
+   "concepts": [
+    "Coalition or vote"
+   ],
+   "items": [
+    "D688"
+   ],
+   "rationale": "Changed 2→3: the Senate approved the 180-day detention reform on 21 Dec, 40–6–3 (check For, 3). The reform restarts its first stage in the Chamber (Cooperativa: one-third confirms the Senate's decision; to check) and the Chamber and rejected it by one vote on 22 Sep; approval is below 30%, but no poll item on this measure was read, so no downward step is applied. Problem stays at 1: the government's 2,400-expulsions figure (W14) has no official release yet. Not a window."
+  },
+  {
+   "topic": "T06",
+   "stream": "Problem",
+   "prev": 3,
+   "proposed": 3,
+   "concepts": [
+    "Salience"
+   ],
+   "items": [
+    "D672"
+   ],
+   "rationale": "Unchanged 3: the reviewer's level of 17 Dec is carried (one week since its last items, W14); Criteria adds 56% naming lack of employment (D672, 1). INE's figure for Sep–Nov, about 30 Dec, is the next test; the rate was 10.0% in Aug–Oct."
+  },
+  {
+   "topic": "T06",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Government intention",
+    "Events within government",
+    "Coalition or vote"
+   ],
+   "items": [
+    "D665",
+    "D668",
+    "D684",
+    "D685",
+    "D686"
+   ],
+   "rationale": "Unchanged 2: For: the minister consults and both coalitions and the PPD table proposals (D685, D686, D665, D668); Against: the package announced for 21 Dec was postponed and the 40-hour remark reversed (D684). A filed bill with an urgency would take politics to 3; no date. The IFE dropped from the pay law (D687) removes the opposition's main measure."
+  },
+  {
+   "topic": "T22",
+   "stream": "Problem",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Indicator change",
+    "Salience"
+   ],
+   "items": [
+    "D669",
+    "D682",
+    "D683",
+    "D674"
+   ],
+   "rationale": "Unchanged 2: the Central Bank minutes (D683) and the cost estimates of the Los Bronces halt (D669, D682) add to the 15–16 Dec forecast of GDP down 0.5%; no indicator was published this week. Imacec for November (about 4 Jan) is the next test; the halt will show in December and January."
+  },
+  {
+   "topic": "T22",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Unchanged 2: no new T22 item this week; carried from the reviewer's national-mood check of 17 Dec (one week). Policy check: no growth bill; the 'Chile Despega' employment plan of 28 Sep (about US$1.35 billion; its housing line is more than 55 million UF, per a Minvu headline of 18 Dec, not read in full) is the government's growth measure to check."
+  },
+  {
+   "topic": "T27",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 3,
+   "concepts": [
+    "Coalition or vote"
+   ],
+   "items": [
+    "D687"
+   ],
+   "rationale": "Changed 2→3: both chambers dispatched the pay bill on 22 Dec (133–1 and 37–0), the decision that closes the legislative step (check For, 3). Problem stays 1; no window was flagged for this topic. Closing reason: decision taken; publication of the law is pending."
+  },
+  {
+   "topic": "T01",
+   "stream": "Problem",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [
+    "Salience"
+   ],
+   "items": [
+    "D673"
+   ],
+   "rationale": "Unchanged 2: salience from Criteria (crime 41%, organised crime 26%, D673, 1) with the W14 polls (Cadem 41%, Black & White 67%) carried one week; no new focusing event specific to violent or organised crime was read."
+  },
+  {
+   "topic": "T01",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Unchanged 2: no new T01 item this week; carried one week (last in W14) on the executive's urgencies. The President's Christmas goal for the security bills was not met (D689, coded Cross-cutting); the 24 Dec session result was not found."
+  },
+  {
+   "topic": "T31",
+   "stream": "Problem",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Unchanged 2: no new item this week; carried one week (last items in W14). The 24 Dec Senate committee session is not on this topic's bills. Drops in W17 without one."
+  },
+  {
+   "topic": "T29",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Unchanged 2: no new item; carried one week (last in W14); the 24 Dec session dealt with another bill."
+  },
+  {
+   "topic": "T30",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 2,
+   "concepts": [],
+   "items": [],
+   "rationale": "Unchanged 2: no new item; carried one week (last in W14)."
+  },
+  {
+   "topic": "T29",
+   "stream": "Problem",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Changed 1→0: dropped under the carry rule: no new items for 3 weeks (last in W12, the Lampa killing of 1 Dec)."
+  },
+  {
+   "topic": "T07",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 1,
+   "concepts": [],
+   "items": [],
+   "rationale": "Changed 2→1: dropped under the carry rule: no new items for 3 weeks (last in W12); W14 said it would drop in W15 without one. Problem 1→0 (last in W11)."
+  },
+  {
+   "topic": "T17",
+   "stream": "Politics",
+   "prev": 2,
+   "proposed": 1,
+   "concepts": [],
+   "items": [],
+   "rationale": "Changed 2→1: dropped under the carry rule: no new items for 3 weeks (last in W12); W14 said it would drop in W15 without one."
+  },
+  {
+   "topic": "T24",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 1,
+   "concepts": [
+    "Events within government"
+   ],
+   "items": [
+    "D691"
+   ],
+   "rationale": "Unchanged 1: the reviewer's level (17 Dec) is held and Ex-Ante names the Science Minister as the likeliest departure (D691, 1). Problem 1 (reviewer) has no item for 4 weeks (last in W11): listed for the reviewer."
+  },
+  {
+   "topic": "T16",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 1,
+   "concepts": [
+    "Government intention"
+   ],
+   "items": [
+    "D663"
+   ],
+   "rationale": "Unchanged 1: the Energy Minister's grid-bill remark (D663, 1) follows the 4.4% cut from January 2027 (W14)."
+  },
+  {
+   "topic": "Cross-cutting",
+   "stream": "Politics",
+   "prev": null,
+   "proposed": null,
+   "concepts": [
+    "Government approval",
+    "Events within government",
+    "Coalition or vote"
+   ],
+   "items": [
+    "D661",
+    "D664",
+    "D667",
+    "D670",
+    "D671",
+    "D690"
+   ],
+   "rationale": "Context, not a topic level: approval is below 30% in Cadem (21%) and Criteria (19%) (Against, 2; three polls last week); the week after the reshuffle the cabinet's cohesion is questioned and a second round is reported for January (Against, 2); coalition strain on both sides (Against, 2). These constrain politics streams as in W14."
+  },
+  {
+   "topic": "T04",
+   "stream": "Problem",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Changed Problem 1→0 under the carry rule: no new items for 4 weeks (last in W11)."
+  },
+  {
+   "topic": "T09",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Changed Politics 1→0 under the carry rule: no new items for 4 weeks (last in W11)."
+  },
+  {
+   "topic": "T14",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Changed Politics 1→0 under the carry rule: no new items for 3 weeks (last in W12)."
+  },
+  {
+   "topic": "T18",
+   "stream": "Problem",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Changed Problem 1→0 under the carry rule: no new items for 3 weeks (last in W12)."
+  },
+  {
+   "topic": "T19",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Changed Politics 1→0 under the carry rule: no new items for 4 weeks (last in W11)."
+  },
+  {
+   "topic": "T21",
+   "stream": "Politics",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Changed Politics 1→0 under the carry rule: no new items for 5 weeks (last in W10)."
+  },
+  {
+   "topic": "T26",
+   "stream": "Problem",
+   "prev": 1,
+   "proposed": 0,
+   "concepts": [],
+   "items": [],
+   "rationale": "Changed Problem 1→0 under the carry rule: no new items for 4 weeks (last in W11)."
+  }
+ ],
+ "topicUpdates": {
+  "T06": {
+   "timing": "INE unemployment for Sep–Nov, about Wed 30 Dec (expected; may slip to January); the labour package, no date after the postponement of 21 Dec",
+   "changed": "Window stays open at problem 3 and politics 2. The package announced for 21 Dec was postponed and the Labour Minister (Schalper) said the 40-hour schedule stays (42 hours this year, 40 in April 2028); he met the unions, the CPC, the Senate President and the parties, and the PPD (17 measures) and UDI (20) gave him proposals. The unemployment IFE was dropped from the pay law on 22 Dec and replaced by a child bonus of $50,000 per child ($100,000 for beneficiaries unemployed between June and October)."
+  },
+  "T01": {
+   "timing": "Result of the 24 Dec Senate Constitution Committee session (not found); further security bills in January; no date for the next dispatch",
+   "changed": "Window stays open at problem 2 and politics 2. Criteria has crime at 41% of mentions (D673); politics is carried with no new T01 item (the President's Christmas goal for the security bills was not met, coded Cross-cutting)."
+  },
+  "T22": {
+   "timing": "Imacec for November, about Mon 4 Jan 2027 (expected); December CPI about Fri 8 Jan (expected)",
+   "changed": "Window stays open at problem 2 and politics 2. The Central Bank minutes (23 Dec) show a non-unanimous rise to 4.75% and a more persistent weakness; Quiroz put the Los Bronces halt at 0.2–0.3 points of GDP, with mining output falling in December and January. No growth bill is filed."
+  },
+  "T03": {
+   "status": "watch",
+   "statusLabel": "Watch: politics stream; Senate approved the 180-day detention reform on 21 Dec (40–6–3), Chamber vote pending",
+   "type": "—",
+   "timing": "Chamber vote on the reform (no date announced; the Chamber rejected it by one vote on 22 Sep)",
+   "changed": "Politics rises from 2 to 3 on the Senate vote of 21 Dec; problem stays at 1, so no window."
+  },
+  "T27": {
+   "status": "closed",
+   "statusLabel": "Closed (decision taken: pay bill dispatched 22 Dec, 133–1 and 37–0)",
+   "timing": "Publication of the pay law in the Diario Oficial and payment of the 2.3% and the child bonus (no date announced)",
+   "closeWeek": 15,
+   "closing": "decision taken",
+   "changed": "Politics rises from 2 to 3: Congress dispatched the 4.6% adjustment on 22 Dec after a mixed committee; the IFE was dropped and replaced by a child bonus; TVN capitalisation up to US$12 million in 2027. Problem 1; no window was flagged."
+  },
+  "T24": {
+   "timing": "Possible cabinet change in January 2027 (reported, no date)",
+   "changed": "Politics held at 1 (reviewer, 17 Dec); Ex-Ante names the Science Minister as the likeliest departure of a second cabinet round."
+  },
+  "T16": {
+   "timing": "Electricity bills fall 4.4% on 1 Jan 2027; subsidy deadline Sun 10 Jan; grid bill in March (stated)",
+   "changed": "Politics stays at 1: the Energy Minister said grid investment must not raise bills and announced a grid bill for March."
+  },
+  "T29": {
+   "timing": "No dated event; bills in the Senate Constitution Committee",
+   "changed": "Problem drops from 1 to 0 (no item for 3 weeks); politics stays at 2."
+  },
+  "T07": {
+   "timing": "No dated event",
+   "changed": "Problem 1→0 and politics 2→1 under the carry rule (last items in W11 and W12)."
+  },
+  "T17": {
+   "timing": "No dated event",
+   "changed": "Politics 2→1 under the carry rule (last item in W12)."
+  },
+  "T04": {
+   "timing": "No dated event",
+   "changed": "One level lower under the carry rule (see signals)."
+  },
+  "T09": {
+   "timing": "No dated event",
+   "changed": "One level lower under the carry rule (see signals)."
+  },
+  "T14": {
+   "timing": "No dated event",
+   "changed": "One level lower under the carry rule (see signals)."
+  },
+  "T18": {
+   "timing": "No dated event",
+   "changed": "One level lower under the carry rule (see signals)."
+  },
+  "T19": {
+   "timing": "No dated event",
+   "changed": "One level lower under the carry rule (see signals)."
+  },
+  "T21": {
+   "timing": "No dated event",
+   "changed": "One level lower under the carry rule (see signals)."
+  },
+  "T26": {
+   "timing": "No dated event",
+   "changed": "One level lower under the carry rule (see signals)."
+  }
+ },
+ "newTopics": [
+  {
+   "id": "T32",
+   "name": "Los Bronces and the Mapocho: oversight, permits and closure of mining discharges",
+   "short": "Los Bronces / Mapocho",
+   "ministry": "Minería / Medio Ambiente",
+   "cap": "7 Environment",
+   "status": "watch",
+   "statusLabel": "Watch: problem stream (focusing event, failed oversight); executive acts with existing powers",
+   "type": "—",
+   "coupling": "—",
+   "opened": null,
+   "timing": "Sernageomin's 18 Jan deadline for the fifth mandate (definitive relocation of a rich-solution pool, scheduled); court decision on the Talagante protection action (no date)",
+   "openWeek": null,
+   "closeWeek": null,
+   "problem": "Leach-solution discharges from Anglo American's Los Bronces into the San Francisco–Mapocho system (27 Nov and a second episode); Sernageomin's provisional closure on 23 Dec after four mandates went unmet, the tailings dam at about 97%, irrigation intakes (about 30,000 hectares) kept closed; the CDE complaint against two managers; the halt costs 0.2–0.3 points of GDP (Quiroz).",
+   "politics": "Mining Minister Mas and the President act with existing powers (closure, technical body with Codelco and others, complaint, compensation talks with the CEO); the President asked the ENAP chair to resign on 23 Dec; no bill or rule change is in play.",
+   "frames": "Serious contamination without danger to health, and the cost of the halt (Ramírez, Rincón) vs. 'the State imposes order' (Mas) and mayors' and opposition criticism of the President's schedule.",
+   "brokers": [],
+   "entrepreneurs": [
+    "Mining Minister Daniel Mas",
+    "Consejo de Defensa del Estado",
+    "Talagante mayor Sebastián Rosas"
+   ],
+   "changed": "Proposed in W15 (Thursday run candidate; Friday decision): problem 2 (focusing event 3, feedback 2), politics 1; the reviewer decides whether enforcement counts as a policy in play."
+  },
+  {
+   "id": "T33",
+   "name": "Housing: accelerating works under 'Chile Despega' and the emergency housing plan",
+   "short": "Housing works",
+   "ministry": "Vivienda y Urbanismo",
+   "cap": "14 Housing",
+   "status": "watch",
+   "statusLabel": "Watch: politics stream; plan to accelerate works announced",
+   "type": "—",
+   "coupling": "—",
+   "opened": null,
+   "timing": "Works moved up to Q1 2027 (Minvu, 16 Dec; no dated step); housing line of the 2027 budget from 1 Jan (scheduled)",
+   "openWeek": null,
+   "closeWeek": null,
+   "problem": "Former Housing Minister Montes gave 650,000 families without housing and 1,432 campamentos on Tolerancia Cero (14 Dec, W14); the Poduje–Dipres dispute went public (W14); no W15 problem item.",
+   "politics": "Housing Minister Guillermo Rolando (since 9 Dec) announced on 16 Dec a plan to accelerate housing and urban works and committed on 23 Dec to speed up reconstruction in Viña del Mar and Quilpué; Minvu's 18 Dec release speaks of more than 55 million UF (headline only; the plan 'Chile Despega' is the 28 Sep employment plan).",
+   "frames": "Housing as part of economic recovery and jobs (government) vs. campamentos and the housing deficit (former minister).",
+   "brokers": [],
+   "entrepreneurs": [
+    "Housing Minister Guillermo Rolando"
+   ],
+   "changed": "Proposed in W15 after the W14 leads: problem 0, politics 1."
+  }
+ ],
+ "approval": [
+  {
+   "poll": "Cadem",
+   "date": "2026-12-20",
+   "approve": 21,
+   "disapprove": 75
+  },
+  {
+   "poll": "Criteria",
+   "date": "2026-12-20",
+   "approve": 19,
+   "disapprove": 72
+  }
+ ],
+ "policyChecks": {
+  "T22": {
+   "ideas": [
+    "'Chile Despega' employment plan of 28 Sep (about US$1.35 billion) and its housing line (Minvu, 16–18 Dec: works moved to Q1 2027; more than 55 million UF, headline only)",
+    "Stronger hiring subsidies, shared with T06 (PPD's declining marginal subsidy, 21 Dec)",
+    "Faster public investment (opposition)"
+   ],
+   "entrepreneurs": [
+    "Finance Minister Jorge Quiroz",
+    "Central Bank Board",
+    "Housing Minister Guillermo Rolando",
+    "PPD"
+   ],
+   "bills": [
+    "No growth bill filed; the labour package announced for 21 Dec was postponed (T06)"
+   ],
+   "evidence": "Mixed evidence",
+   "applicability": "Low",
+   "evidenceNote": "Written in W15 from items D669, D682, D683, D692 and the W14 release check. The Central Bank minutes were read (D683). A government growth programme exists (Chile Despega) but its measures were read only as a Minvu announcement and a headline; no growth bill is in Congress."
+  }
+ },
+ "context": {
+  "approvalNote": "Cadem (20 Dec): 21% approve and 75% disapprove (from 22% and 73%); 73% see the cabinet change as a minor adjustment and 67% say Poduje's exit was negative; Criteria (20 Dec): 19% and 72%. Black & White (11 Dec, 12%), CEP (1 Dec) and Pulso Ciudadano (29 Nov) have no new release. Criteria problems: lack of employment 56%, cost of living 49%, crime 41%, stagnation 34%, drug trafficking and organised crime 26%.",
+  "problems": [
+   "Central Bank minutes (23 Dec): rate 4.75% (first non-unanimous decision since Oct 2024), weakness possibly more persistent, 3% target at mid-2028; GDP projected down 0.5% in 2026; next indicators: INE unemployment (Sep–Nov) about 30 Dec, Imacec (Nov) about 4 Jan, CPI (Dec) about 8 Jan.",
+   "Los Bronces: provisional closure by Sernageomin on 23 Dec; Quiroz estimates 0.2–0.3 points of GDP and lower mining output in December and January.",
+   "Employment: Criteria 56% name lack of employment; the labour package announced for 21 Dec was postponed; the IFE for the unemployed was dropped from the pay law.",
+   "Security: the President's goal to enact all security bills before Christmas was not met (seven dispatched); Criteria crime 41%."
+  ],
+  "budget": "Budget Law 2027 in force 1 Jan 2027. The public-sector pay bill was dispatched on 22 Dec (Chamber 133–1, Senate 37–0): 4.6% in two steps (2.3% from 1 Dec 2026, 2.3% from 1 Sep 2027), a child bonus ($50,000, $100,000 for those unemployed June–October) and TVN capitalisation up to US$12 million in 2027; Quiroz said the government will not go to the Constitutional Court. The law awaits publication.",
+  "cabinet": "Labour Minister Diego Schalper (RN) and Energy Minister Guillermo Ramírez (UDI) took office on 18 Dec. On 23 Dec President Kast asked ENAP chair Cristián Muga to resign for joining Anglo American's defence. Ex-Ante (20 Dec) reports a second round in January 2027 (Public Works to get its own minister; Science and Justice ministers named as possible departures); La Moneda says the calendar is not fixed."
+ },
+ "completeness": [
+  {
+   "story": "Los Bronces spill into the Mapocho, closure by Sernageomin, CDE complaint",
+   "status": "coded",
+   "items": [
+    "D662",
+    "D675",
+    "D676",
+    "D677",
+    "D678",
+    "D679",
+    "D680"
+   ]
+  },
+  {
+   "story": "Cabinet after the 18 Dec reshuffle: ENAP chair removed, second round reported for January",
+   "status": "coded",
+   "items": [
+    "D661",
+    "D681",
+    "D690",
+    "D691"
+   ]
+  },
+  {
+   "story": "Labour: the postponed package, the 40-hour schedule, the PPD and UDI proposals",
+   "status": "coded",
+   "items": [
+    "D665",
+    "D668",
+    "D684",
+    "D685",
+    "D686"
+   ]
+  },
+  {
+   "story": "Approval at record lows: Cadem 21%, Criteria 19%",
+   "status": "coded",
+   "items": [
+    "D670",
+    "D671"
+   ]
+  },
+  {
+   "story": "Public-sector pay bill dispatched; IFE dropped",
+   "status": "coded",
+   "items": [
+    "D687"
+   ]
+  },
+  {
+   "story": "Central Bank minutes and the cost of the halt for growth",
+   "status": "coded",
+   "items": [
+    "D669",
+    "D682",
+    "D683"
+   ]
+  },
+  {
+   "story": "Senate approves the migrant-detention reform",
+   "status": "coded",
+   "items": [
+    "D688"
+   ]
+  },
+  {
+   "story": "Security bills before Christmas; the Carabineros notifications bill",
+   "status": "coded",
+   "items": [
+    "D689"
+   ],
+   "reason": "The notifications bill itself is outside the monitored policies; see discovery."
+  },
+  {
+   "story": "Caso Firmas and the PS–PPD dispute",
+   "status": "coded",
+   "items": [
+    "D664"
+   ]
+  },
+  {
+   "story": "TVN capitalisation in the pay law",
+   "status": "set aside",
+   "reason": "Part of the pay law (D687); a possible topic if the reorganisation bill due within six months of publication is filed."
+  },
+  {
+   "story": "Republicanos and Chile Vamos unity",
+   "status": "coded",
+   "items": [
+    "D667"
+   ]
+  },
+  {
+   "story": "Note on the check",
+   "status": "limit",
+   "reason": "The independent round-ups (Animales Políticos, Los Columnistas, Unholster, Ex-Ante and El Mostrador newsletters, most-read lists) were not read, so the ten stories come from the written press and Thursday's programmes."
+  }
+ ],
+ "discovery": [
+  "Carabineros notifications bill (government substitute: single digital address; frees more than 300 officers): in the Senate Constitution Committee on 23–24 Dec; coded in no topic; a possible topic with T29 if it moves.",
+  "TVN: capitalisation up to US$12 million in 2027 and a reorganisation bill due within six months of the pay law's publication (The Clinic, 22 Dec): a possible topic if the bill is filed.",
+  "Illegal online betting houses: the pay law bans them and the Executive plans a separate bill (The Clinic, 22 Dec): a possible topic.",
+  "Kast's committee of 21 Dec with nine measures on Los Bronces (Thursday written coverage): content not read; check under T32.",
+  "Contraloría report on gratuidad (W14 lead 2) and the T03 official migration figures (W14 lead 3): not found this run; carried.",
+  "Nueva Arquitectura del Estado commission (120-day term ending in late December, carried from W13): not found this run."
+ ],
+ "report": {
+  "intro": "Cadem (Sun 20 Dec) put approval of the President at 21% and disapproval at 75%, and Criteria at 19% and 72%; Cadem found that 73% see the 18 Dec cabinet change as a minor adjustment. On Wed 23 Dec Sernageomin ordered the provisional closure of Anglo American's Los Bronces mine after four of its mandates, due on 22 Dec, went unmet; the Council for State Defence filed a criminal complaint against two of the mine's managers on 22 Dec, and the President asked the chair of the state oil company ENAP to resign on 23 Dec after he joined the company's defence team. On Mon 21 Dec the Senate approved, 40 to 6 with 3 abstentions, the constitutional reform that extends detention for the expulsion of irregular migrants to up to 180 days, and sent it back to the Chamber. On Tue 22 Dec Congress dispatched the public-sector pay bill (Chamber 133 to 1, Senate 37 to 0): 4.6% in two steps, a child bonus and no IFE for the unemployed. Labour Minister Diego Schalper postponed the labour package that the President had placed on 21 Dec, said the 40-hour schedule stays, and met the unions, the CPC and the parties; the PPD gave him 17 measures and the UDI 20. The Central Bank's minutes (23 Dec) showed a non-unanimous 25-point rise to 4.75%, and the Finance Minister estimated that the Los Bronces halt could subtract 0.2 to 0.3 points of GDP; the President's goal of enacting all the security bills before Christmas was not met (seven dispatched). Employment (T06), violent and organised crime (T01) and the economic slowdown (T22) remain flagged windows at the levels of W14; no window closed or opened. Two topics are proposed: Los Bronces and the Mapocho (T32, problem 2, politics 1) and housing works (T33, politics 1); the public-sector pay topic (T27) closes on a decision taken and migration (T03) politics rises to 3.",
+  "topics": {
+   "T06": "Potential window stays open at problem 3 and politics 2. Problem: the reviewer's level is carried; Criteria has lack of employment as the first problem (56%) and INE's figure for Sep–Nov is expected about 30 Dec (the last rate was 10.0%). Politics: the labour package that the President said would be announced on 21 Dec was postponed; Schalper said the 40-hour schedule stays (42 hours this year, 40 in April 2028) after saying on 20 Dec that the law should be reviewed; he met the CUT, the CPC, small-business groups, the Senate President and the UDI, PS and DC benches, and received the PPD's 17 measures and the UDI's 20. The unemployment IFE was dropped from the pay law and replaced by a child bonus of $50,000 per child ($100,000 for beneficiaries unemployed between June and October). Next: INE unemployment about 30 Dec and any filing of the package.",
+   "T22": "Potential window stays open at problem 2 and politics 2. The Central Bank minutes (23 Dec) show a rate rise to 4.75% that was not unanimous, councillors who considered holding, and a weakness that may prove more persistent; Quiroz said the Los Bronces halt could subtract 0.2 to 0.3 points of GDP and lower mining output in December and January. No growth bill is filed. Next: Imacec for November about 4 Jan and CPI for December about 8 Jan.",
+   "T01": "Potential window stays open at problem 2 and politics 2. Criteria has crime at 41% and drug trafficking and organised crime at 26% among the problems of the country. No new T01 politics item was coded; the President's goal of having all the security bills enacted before Christmas was not met (seven dispatched), and the Senate Constitution Committee's 24 Dec session was on a bill about notifications by Carabineros, whose result was not found.",
+   "T32": "New topic proposed: Los Bronces and the Mapocho, problem 2 and politics 1. Problem: discharges of leach solution into the San Francisco–Mapocho system, the Sernageomin closure of 23 Dec, the tailings dam at about 97%, irrigation intakes closed and a CDE complaint against two managers (focusing event 3, feedback 2). Politics: the Mining Minister and the President act with existing powers (closure, a technical body, compensation talks with the global CEO) and the ENAP chair resigned at the President's request; no bill or rule is in play. Next: Sernageomin's 18 Jan deadline for the fifth mandate.",
+   "T27": "Closes on a decision taken: politics rises from 2 to 3 and no window was flagged. Congress dispatched the pay bill on 22 Dec (Chamber 133 to 1, Senate 37 to 0): 4.6% in two steps (2.3% from 1 Dec 2026 and 2.3% from 1 Sep 2027), a child bonus, TVN capitalisation up to US$12 million in 2027 and no IFE. Next: publication of the law.",
+   "T03": "Politics rises from 2 to 3 on the Senate vote of 21 Dec (40 to 6 with 3 abstentions) on the 180-day detention reform; problem stays at 1, so there is no window. The Chamber, which rejected the reform by one vote on 22 Sep, has to vote again; no date is announced.",
+   "T33": "New topic proposed: housing works, problem 0 and politics 1. The Housing Minister announced on 16 Dec a plan to accelerate housing and urban works under 'Chile Despega' and on 23 Dec committed to speed up reconstruction in Viña del Mar and Quilpué; no figure or deadline in the item read."
+  },
+  "comingUp": [
+   {
+    "date": "2026-12-27",
+    "when": "Sun 27 Dec",
+    "dateStatus": "expected",
+    "event": "Cadem Plaza Pública and Criteria weekly polls (Sunday pattern)",
+    "topic": "Cross-cutting",
+    "stream": "Politics",
+    "couldMove": "Approval at or above 30% would end the approval constraint; a further fall would keep the Against check at 2 or raise it to 3 with a third poll."
+   },
+   {
+    "date": "2026-12-30",
+    "when": "Wed 30 Dec",
+    "dateStatus": "expected",
+    "event": "INE unemployment for Sep–Nov (end-of-month pattern; may slip to January)",
+    "topic": "T06",
+    "stream": "Problem",
+    "couldMove": "A rate above 10.0% would support problem 3; a fall would put the stream at 2."
+   },
+   {
+    "date": "2026-12-31",
+    "when": "Thu 31 Dec",
+    "dateStatus": "expected",
+    "event": "PNL's stated deadline for the Health Minister's decision on the gender-affirming programme (PAIG) (the PNL party's own stated deadline)",
+    "topic": "T25",
+    "stream": "Politics",
+    "couldMove": "A decision that ends the programme for minors would take T25 politics to 3; none would add an Against item."
+   },
+   {
+    "date": "2027-01-01",
+    "when": "Fri 1 Jan",
+    "dateStatus": "scheduled",
+    "event": "Budget Law 2027 enters into force; electricity bills fall 4.4% on average",
+    "topic": "T16",
+    "stream": "Politics",
+    "couldMove": "The tariff cut taking effect keeps T16 politics at 1; a new tariff decree or a grid bill item would be needed for 2."
+   },
+   {
+    "date": "2027-01-04",
+    "when": "Mon 4 Jan",
+    "dateStatus": "expected",
+    "event": "Imacec for November (Central Bank, about the 1st–4th)",
+    "topic": "T22",
+    "stream": "Problem",
+    "couldMove": "A fall would support problem 3 and the recession forecast; growth above the forecast would lower the stream. The Los Bronces halt will show in the December and January figures, not this one."
+   },
+   {
+    "date": "2027-01-08",
+    "when": "Fri 8 Jan",
+    "dateStatus": "expected",
+    "event": "December CPI (INE, about the 8th)",
+    "topic": "T22",
+    "stream": "Problem",
+    "couldMove": "A twelve-month rate above 5% would confirm the Central Bank's path; below 4.8% would lower the inflation strand."
+   },
+   {
+    "date": "2027-01-10",
+    "when": "Sun 10 Jan",
+    "dateStatus": "scheduled",
+    "event": "Deadline for households to be up to date or agree a payment plan to receive the electricity subsidy for 2027",
+    "topic": "T16",
+    "stream": "Politics",
+    "couldMove": "Application figures or an extension would show whether tariffs stay on the agenda; no change to T16 from the date alone."
+   },
+   {
+    "date": "2027-01-18",
+    "when": "Mon 18 Jan",
+    "dateStatus": "scheduled",
+    "event": "Sernageomin's deadline for Anglo American's fifth mandate (a definitive project to relocate a rich-solution pool) and the condition for reopening Los Bronces",
+    "topic": "T32",
+    "stream": "Problem",
+    "couldMove": "Compliance and reopening would lower T32 problem to 1; a new discharge or a failure would keep it at 2 or raise it to 3 with a second focusing event."
+   },
+   {
+    "date": "2027-01-31",
+    "when": "Jan 2027 (no date)",
+    "dateStatus": "expected",
+    "event": "Second round of cabinet changes reported by Ex-Ante (Public Works with its own minister; Science and Justice ministers named as possible departures); La Moneda says the calendar is not fixed",
+    "topic": "Cross-cutting",
+    "stream": "Politics",
+    "couldMove": "A resignation or appointment would be coded under events within government and checked for T24 (science) and the topics of the ministries involved."
+   }
+  ]
+ },
+ "calendar": [
+  {
+   "date": "2026-12-27",
+   "end": null,
+   "label": "Cadem Plaza Pública and Criteria weekly polls (Sunday pattern, expected)",
+   "short": "Polls",
+   "lane": "Approval",
+   "topic": "Cross-cutting"
+  },
+  {
+   "date": "2026-12-30",
+   "end": null,
+   "label": "INE unemployment for Sep–Nov (end-of-month pattern, expected; may slip to January)",
+   "short": "INE jobs",
+   "lane": "Employment",
+   "topic": "T06",
+   "key": true
+  },
+  {
+   "date": "2026-12-31",
+   "end": null,
+   "label": "PNL's deadline for the Health Minister's decision on the gender-affirming programme (stated) (stated by the PNL party)",
+   "short": "PNL deadline",
+   "lane": "Health",
+   "topic": "T25"
+  },
+  {
+   "date": "2027-01-01",
+   "end": null,
+   "label": "Budget Law 2027 in force; electricity bills fall 4.4% on average",
+   "short": "Budget",
+   "lane": "Budget",
+   "topic": "T08"
+  },
+  {
+   "date": "2027-01-04",
+   "end": null,
+   "label": "Imacec for November (expected, about the 1st–4th)",
+   "short": "Imacec",
+   "lane": "Economy",
+   "topic": "T22",
+   "key": true
+  },
+  {
+   "date": "2027-01-08",
+   "end": null,
+   "label": "December CPI (INE, about the 8th, expected)",
+   "short": "CPI",
+   "lane": "Economy",
+   "topic": "T22"
+  },
+  {
+   "date": "2027-01-10",
+   "end": null,
+   "label": "Deadline to be up to date or agree a payment plan for the electricity subsidy 2027",
+   "short": "Subsidy",
+   "lane": "Energy",
+   "topic": "T16"
+  },
+  {
+   "date": "2027-01-18",
+   "end": null,
+   "label": "Sernageomin's deadline for the fifth mandate at Los Bronces (definitive relocation of a solution pool)",
+   "short": "Los Bronces",
+   "lane": "Environment",
+   "topic": "T32",
+   "key": true
+  },
+  {
+   "date": "2027-01-31",
+   "end": null,
+   "label": "Second cabinet round reported for January (no date)",
+   "short": "Cabinet",
+   "lane": "Cabinet",
+   "topic": "Cross-cutting"
+  }
+ ],
+ "audit": {
+  "by": "second model (independent check, read-only sub-agent)",
+  "date": "2026-12-25",
+  "applied": [
+   "D680: the second Mas–Wanblad meeting was set for Wed 23 Dec, not Thu 24 Dec",
+   "D662: the 25 Nov date removed (27 Nov confirmed only for the undisclosed discharge)",
+   "T22 indicator check: 'two government voices', Quiroz's estimate counted once",
+   "D681 and the T32 events-within-government check lowered 2→1 (one source); D689 lowered 2→1",
+   "D689 moved from T01 to Cross-cutting and the T01 Against check removed (the bill is outside T01's policy); T01 politics carried with no new item",
+   "T32 focusing-event check now cites D679; D666 removed from T32 (headline-only item, moved back to Cross-cutting)",
+   "D678: removed the irrigation-intake sentence (not on that page; it is in D679)",
+   "Cross-cutting approval check: 'would rise to 3' (was 'fall')",
+   "T06 bonus wording: $50,000 per child, $100,000 for those unemployed June–October",
+   "Week in brief merged to eight sentences; PNL deadline marked expected; Chile Despega described as the 28 Sep employment plan",
+   "Confirmed against sources: Senate 40–6–3 (21 Dec), pay bill 133–1 and 37–0 (22 Dec), Sernageomin closure (23 Dec), CDE complaint, Central Bank minutes (4.75%, Naudón 50), Cadem 21/75, Criteria 19/72, Quiroz 0.2–0.3 points, Kast and ENAP, Schalper's reversal"
+  ],
+  "forReviewer": [
+   "T32 politics is held at 1 although both checks were at 2 (now: government intention 2, events within government 1); at 2 the topic would be a window (problem 2, politics 2)",
+   "D661 is coded Against (Cross-cutting events within government); its own note reads as the government's case that the change is a rearrangement",
+   "D690 (Cross-cutting) and D691 (T24) come from one Ex-Ante article",
+   "T06 government intention (For, 2) holds D665, which Schalper reversed within a day (D684, Against); D668 is a legislator defending the plan",
+   "T03 politics 3 rests on a one-chamber vote; the Chamber rejected the reform by one vote on 22 Sep; Cooperativa's one-third rule is unchecked; approval below 30% was not applied as a downward step",
+   "T27 is closed with the law awaiting publication; 'closing' is an alternative",
+   "The 'Jan 2027 (no date)' comingUp entry is stored as 31 Jan; CPI thresholds are the monitor's own",
+   "Not checked by the auditor: D667 and D668 (CNN Chile page blocked), Muga accompanying the CEO to the prosecutor (La Tercera headline only), the Cadem and Criteria Sunday pattern on 27 Dec, the 24 Dec committee result",
+   "Reviewer-set streams held at W14 levels (T08 problem, T24 problem and politics, T25 politics, T28 problem) have no new items for 3–4 weeks: confirm they should stay"
+  ]
+ }
 }
