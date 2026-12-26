@@ -7,7 +7,7 @@
   "latestWeek": "W15",
   "title": "Policy Window Monitor — Chile",
   "protocol": "v0.4",
-  "note": "Pilot run. The latest week's levels are proposed and await review. A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."
+  "note": "Pilot run. The latest week was published after a partial review: no reviewer decisions were recorded for W15 by the Saturday release (26 Dec), so every level, concept check and window is as proposed by the Friday run (25 Dec) and checked by a second model. Decisions made later on the review page will be applied to this week by the next run. A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."
  },
  "weeks": [
   {
@@ -8376,8 +8376,8 @@
   {
    "week": "W15",
    "label": "20–26 Dec",
-   "status": "proposed",
-   "reviewNote": "",
+   "status": "partly reviewed",
+   "reviewNote": "Published as proposed: no reviewer decisions were recorded for W15 by the Saturday release (26 Dec), so every level, concept check and window is as proposed by the Friday run (25 Dec) and checked by a second model. Decisions made later on the review page will be applied to this week by the next run.",
    "note": "Complete week (Friday run, part 2, Fri 25 Dec 2026): covers Sun 20 to Fri 25 Dec; anything published later on Friday or on Saturday is for the next Thursday run. Thursday's items D661–D669 are kept (D662 and D666 moved from Cross-cutting to the new topic T32). The Friday items are D670–D692, read through written coverage found by site-restricted searches and the articles that matched a topic: section pages of most outlets, every video and audio programme, the El Mercurio and La Tercera opinion pages and the data newsletters were not read (see coverage and requests). No W15 reflections, week notes, source notes or pasted items were on the review page, and the W14 decisions (49, all dated 17 Dec) were already applied at the W14 release, so nothing was added to W14. Levels are proposed under Protocol v0.5; the carry rule was applied to streams whose last item was in W12 or earlier, and the streams the reviewer set on 17 Dec were held and listed for review.",
    "signals": [
     {
