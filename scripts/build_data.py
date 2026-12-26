@@ -646,6 +646,7 @@ data = dict(
               reviewUrl="https://claude.ai/artifact/RWMPPYMYwcmQ9hfegbZtPh",
               headline=f"{len(windows)} policy windows are open in Chile: {n_prob} opened by a problem, {n_pol} by politics. The fuel-price window is likely to close this week with a law; approval fell to new lows.",
               topicsHeadline="Three windows have no evidence-based alternative in circulation yet, including the new one on fuel prices.",
+              siteNotice=W.get("siteNotice"),  # optional {"en", "es"} notice set on the latest weekly file (e.g. a holiday pause)
               interim=interim, note=("Pilot run. The latest week's levels are proposed and await review." if (reviews and reviews[-1]["status"] == "proposed") else ("Pilot run. The latest week was published after a partial review: " + reviews[-1]["reviewNote"].split(": ", 1)[-1] if reviews and reviews[-1]["status"] == "partly reviewed" and reviews[-1].get("reviewNote") else "Pilot run. Levels are reviewed by a person each week.")) + " A flagged window is a likely opening, not a certainty, and not an endorsement of any proposal."),
     weeks=weeks, statusLabels=STATUS, levels=LEVELS, topics=TOPICS, policyChecks=POLICY_CHECKS,
     calendar=calendar, approval=approval, context=context, method=METHOD, report=report, reviews=reviews, discovery=discovery, stories=stories, coverage=coverage,

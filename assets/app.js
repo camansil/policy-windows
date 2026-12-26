@@ -125,7 +125,8 @@
   $("#run-banner").innerHTML =
     `<span class="pill">${esc(D.meta.country)}</span><span>${F("latestWeek", (id, l) => `Latest week: ${id} (${l})`)(esc(LATEST.id), esc(wl(LATEST.label)))}</span><span>${t("Protocol")} ${esc(D.meta.protocol)}</span><span>${F("itemsTopics", (i, n) => `${i} coded items · ${n} topics`)(D.items.length, D.topics.length)}</span>` +
     (proposedWeek ? `<span class="warn">${F("proposedLevels", (w) => `${w} levels are proposed and still under review.`)(esc(proposedWeek))}</span>` : "") +
-    (partialNote ? `<span class="warn">${F("partlyReviewed", (w) => `${w}: partly reviewed.`)(esc(LATEST.id))}</span>` : "");
+    (partialNote ? `<span class="warn">${F("partlyReviewed", (w) => `${w}: partly reviewed.`)(esc(LATEST.id))}</span>` : "") +
+    (D.meta.siteNotice ? `<span class="notice" role="note">${esc((ES && D.meta.siteNotice.es) || D.meta.siteNotice.en || "")}</span>` : "");
   $$("[data-country]").forEach((el) => { el.textContent = D.meta.country; });
   const PREV = NW > 1 ? NW - 2 : null;
   const prevLv = (t) => (PREV != null && t.traj[PREV]) ? t.traj[PREV] : null;
